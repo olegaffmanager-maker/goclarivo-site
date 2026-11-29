@@ -35,3 +35,9 @@
 
 ## 28.11.2026 — убраны ссылки на Kavira (правило: без перекрёстных ссылок между нашими сайтами)
 - 23 файла (ar, bo, cl, ec, mx, pe, py + es в гайдах): /about/ — абзац «Nuestro otro proyecto: Kavira…» удалён целиком; гайд rollover-en-apuestas-deportivas — предложение переписано без Kavira («Calcula cuánto vale realmente tu bono con tus propios números de rollover, cuota mínima y RTP antes de reclamarlo.»); гайд rollover-x35-que-significa — последнее предложение со ссылкой на калькулятор Kavira убрано. URL, структура и остальной текст без изменений. Поиск «kavira» по всему репо — пусто.
+
+## 29.11.2026 — Search Console: показы вернулись (24 ч до 07:00 29.11)
+- 336 показов, 3 клика, ср. позиция 19,8 (с 12.11 было ~0).
+- Показы почти все с футбольного раздела (запущен 23.11, sitemap-futbol 1758 URL): /ec/futbol/equipos/emelec/ — 137 показов, поз. 9,3, 0 кликов («posiciones de emelec»); /futbol/barcelona/ 16; /ec/futbol/equipos/universidad-catalica/ 11 (+ «posiciones de … contra independiente del valle»); /es/futbol/fc-lugo-vs-valencia/ 1 клик. Пик показов ~23:00–01:00 по Киеву (вечер в Эквадоре).
+- Старые страницы: /bo/resenas/pin-up/ 32 показа поз. 30 («registro pin up»), гайды tenis/rtp — единичные.
+- Вывод: это не возврат старых страниц, а индексация нового раздела. Ничего не трогаем. После заморозки (~11.12): таблица posiciones в первый экран страниц клубов; задача Pin-Up Bolivia.
