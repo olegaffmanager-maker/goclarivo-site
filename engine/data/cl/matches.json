@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:02:56+00:00",
+ "updated": "2026-11-29T07:59:59+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,11 +7,213 @@
    "matches": [
     {
      "tournament": "Chile. Primera Division",
+     "home": "Universidad Católica Santiago",
+     "away": "Huachipato",
+     "start": 1795986000,
+     "odds": {
+      "1": 1.41,
+      "X": 4.4,
+      "2": 6.11
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/62bdeb5499afe5f3955a4ba515276ad6.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/5592.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/396792595-Universidad-Catolica-Santiago-Huachipato",
+     "eid": 773371564,
+     "tid": 28298,
+     "coupon": {
+      "1": "4NX87",
+      "X": "SNX87",
+      "2": "XNX87"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.06,
+       "12": 1.13,
+       "X2": 2.5
+      },
+      "ou25": {
+       "o": 1.55,
+       "u": 2.3
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.046
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1780254000,
+        "h": "Huachipato",
+        "a": "Universidad Católica Santiago",
+        "s": [
+         0,
+         3
+        ],
+        "t": "Chile. Primera Division",
+        "hh": false
+       },
+       {
+        "d": 1768946400,
+        "h": "Universidad Católica Santiago",
+        "a": "Huachipato",
+        "s": [
+         4,
+         2
+        ],
+        "t": "Chile. Supercopa",
+        "hh": true
+       },
+       {
+        "d": 1764428400,
+        "h": "Huachipato",
+        "a": "Universidad Católica Santiago",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Chile. Primera Division",
+        "hh": false
+       },
+       {
+        "d": 1749927600,
+        "h": "Universidad Católica Santiago",
+        "a": "Huachipato",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Chile. Primera Division",
+        "hh": true
+       },
+       {
+        "d": 1724621400,
+        "h": "Universidad Católica Santiago",
+        "a": "Huachipato",
+        "s": [
+         4,
+         0
+        ],
+        "t": "Chile. Primera Division",
+        "hh": true
+       },
+       {
+        "d": 1711810800,
+        "h": "Huachipato",
+        "a": "Universidad Católica Santiago",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Chile. Primera Division",
+        "hh": false
+       },
+       {
+        "d": 1700946000,
+        "h": "Huachipato",
+        "a": "Universidad Católica Santiago",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Chile. Primera Division",
+        "hh": false
+       },
+       {
+        "d": 1683765000,
+        "h": "Universidad Católica Santiago",
+        "a": "Huachipato",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Chile. Primera Division",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795381200,
+        "o": "Colo-Colo",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1794151800,
+        "o": "Deportes Limache",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793547000,
+        "o": "Universidad de Chile",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793230200,
+        "o": "Audax Italiano",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1792951200,
+        "o": "Unión La Calera",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795359600,
+        "o": "Club Deportes Concepcion",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794169800,
+        "o": "Unión La Calera",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793545200,
+        "o": "Deportes La Serena",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1792796400,
+        "o": "Audax Italiano",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1791664200,
+        "o": "O'Higgins",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Chile. Primera Division",
      "home": "Club Deportes Concepcion",
      "away": "Universidad de Chile",
      "start": 1795986000,
      "odds": {
-      "1": 4.06,
+      "1": 4.02,
       "X": 3.5,
       "2": 1.77
      },
@@ -21,15 +223,15 @@
      "eid": 773371562,
      "tid": 28298,
      "coupon": {
-      "1": "ZK657",
-      "X": "LL657",
-      "2": "UL657"
+      "1": "Y6X87",
+      "X": "1RX87",
+      "2": "FRX87"
      },
      "markets": {
       "dc": {
        "1X": 1.85,
        "12": 1.2,
-       "X2": 1.16
+       "X2": 1.17
       },
       "ou25": {
        "o": 1.82,
@@ -209,208 +411,6 @@
     },
     {
      "tournament": "Chile. Primera Division",
-     "home": "Universidad Católica Santiago",
-     "away": "Huachipato",
-     "start": 1795986000,
-     "odds": {
-      "1": 1.41,
-      "X": 4.4,
-      "2": 6.2
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/62bdeb5499afe5f3955a4ba515276ad6.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/5592.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/396792595-Universidad-Catolica-Santiago-Huachipato",
-     "eid": 773371564,
-     "tid": 28298,
-     "coupon": {
-      "1": "KN657",
-      "X": "SN657",
-      "2": "AP657"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.06,
-       "12": 1.13,
-       "X2": 2.5
-      },
-      "ou25": {
-       "o": 1.55,
-       "u": 2.3
-      },
-      "btts": {
-       "y": 1.67,
-       "n": 2.1
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1780254000,
-        "h": "Huachipato",
-        "a": "Universidad Católica Santiago",
-        "s": [
-         0,
-         3
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1768946400,
-        "h": "Universidad Católica Santiago",
-        "a": "Huachipato",
-        "s": [
-         4,
-         2
-        ],
-        "t": "Chile. Supercopa",
-        "hh": true
-       },
-       {
-        "d": 1764428400,
-        "h": "Huachipato",
-        "a": "Universidad Católica Santiago",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1749927600,
-        "h": "Universidad Católica Santiago",
-        "a": "Huachipato",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1724621400,
-        "h": "Universidad Católica Santiago",
-        "a": "Huachipato",
-        "s": [
-         4,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1711810800,
-        "h": "Huachipato",
-        "a": "Universidad Católica Santiago",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1700946000,
-        "h": "Huachipato",
-        "a": "Universidad Católica Santiago",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1683765000,
-        "h": "Universidad Católica Santiago",
-        "a": "Huachipato",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795381200,
-        "o": "Colo-Colo",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1794151800,
-        "o": "Deportes Limache",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793547000,
-        "o": "Universidad de Chile",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793230200,
-        "o": "Audax Italiano",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1792951200,
-        "o": "Unión La Calera",
-        "gf": 1,
-        "ga": 3,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795359600,
-        "o": "Club Deportes Concepcion",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794169800,
-        "o": "Unión La Calera",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793545200,
-        "o": "Deportes La Serena",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1792796400,
-        "o": "Audax Italiano",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1791664200,
-        "o": "O'Higgins",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Chile. Primera Division",
      "home": "Audax Italiano",
      "away": "Palestino",
      "start": 1795995000,
@@ -425,9 +425,9 @@
      "eid": 773371572,
      "tid": 28298,
      "coupon": {
-      "1": "JP657",
-      "X": "QP657",
-      "2": "TP657"
+      "1": "YRX87",
+      "X": "DSX87",
+      "2": "GSX87"
      },
      "markets": {
       "dc": {
@@ -617,9 +617,9 @@
      "away": "O'Higgins",
      "start": 1795995000,
      "odds": {
-      "1": 1.77,
-      "X": 3.6,
-      "2": 3.91
+      "1": 1.8,
+      "X": 3.55,
+      "2": 3.775
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/93b44ff614f4507fa04ba471b43b7de2.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/16a9c22c837f187650aae2fdabfaf540.png",
@@ -627,15 +627,15 @@
      "eid": 773371566,
      "tid": 28298,
      "coupon": {
-      "1": "FQ657",
-      "X": "JQ657",
-      "2": "RQ657"
+      "1": "6SX87",
+      "X": "XSX87",
+      "2": "ATX87"
      },
      "markets": {
       "dc": {
-       "1X": 1.17,
+       "1X": 1.19,
        "12": 1.2,
-       "X2": 1.85
+       "X2": 1.82
       },
       "ou25": {
        "o": 1.7,
@@ -821,7 +821,7 @@
      "odds": {
       "1": 1.75,
       "X": 3.5,
-      "2": 4.165
+      "2": 4.12
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/02d71406353d9f7bd0f543e8a2503ada.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/5626.png",
@@ -829,13 +829,13 @@
      "eid": 773371570,
      "tid": 28298,
      "coupon": {
-      "1": "16657",
-      "X": "26657",
-      "2": "H6657"
+      "1": "C7X87",
+      "X": "J7X87",
+      "2": "N7X87"
      },
      "markets": {
       "dc": {
-       "1X": 1.15,
+       "1X": 1.16,
        "12": 1.2,
        "X2": 1.88
       },
@@ -844,8 +844,8 @@
        "u": 1.9
       },
       "btts": {
-       "y": 1.78,
-       "n": 1.943
+       "y": 1.75,
+       "n": 1.975
       }
      },
      "stats": {
@@ -1031,9 +1031,9 @@
      "eid": 773371568,
      "tid": 28298,
      "coupon": {
-      "1": "MR657",
-      "X": "PR657",
-      "2": "6R657"
+      "1": "BUX87",
+      "X": "GUX87",
+      "2": "LUX87"
      },
      "markets": {
       "dc": {
@@ -1046,8 +1046,8 @@
        "u": 2.2
       },
       "btts": {
-       "y": 1.62,
-       "n": 2.179
+       "y": 1.63,
+       "n": 2.159
       }
      },
      "stats": {
