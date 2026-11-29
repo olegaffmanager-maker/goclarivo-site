@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:06:47+00:00",
+ "updated": "2026-11-29T18:25:20+00:00",
  "backfilled": [
   127733,
   1706694,
@@ -10,160 +10,6 @@
   2973812
  ],
  "matches": [
-  {
-   "id": 665172528,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "Girona FC",
-   "away": "Real Oviedo",
-   "score": [
-    3,
-    3
-   ],
-   "detail": "3:3 (0:1,3:2)",
-   "start": 1761392700,
-   "group": "liga"
-  },
-  {
-   "id": 665174776,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Algeciras CF",
-   "away": "AC Alcorcón",
-   "score": [
-    1,
-    0
-   ],
-   "detail": "1:0 (1:0,0:0)",
-   "start": 1761393600,
-   "group": "liga"
-  },
-  {
-   "id": 665223339,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "CP Cacereno",
-   "away": "Ourense",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1761400800,
-   "group": "liga"
-  },
-  {
-   "id": 665223341,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Celta Fortuna",
-   "away": "Racing de Ferrol",
-   "score": [
-    2,
-    1
-   ],
-   "detail": "2:1 (0:0,2:1)",
-   "start": 1761400800,
-   "group": "liga"
-  },
-  {
-   "id": 665223336,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Arenas Club de Getxo",
-   "away": "Guadalajara S.A.D.",
-   "score": [
-    3,
-    0
-   ],
-   "detail": "3:0 (2:0,1:0)",
-   "start": 1761400800,
-   "group": "liga"
-  },
-  {
-   "id": 665223353,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "S. D. Tarazona",
-   "away": "Real Betis B",
-   "score": [
-    1,
-    0
-   ],
-   "detail": "1:0 (0:0,1:0)",
-   "start": 1761400800,
-   "group": "liga"
-  },
-  {
-   "id": 665218044,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "RCD Espanyol",
-   "away": "Elche",
-   "score": [
-    1,
-    0
-   ],
-   "detail": "1:0 (0:0,1:0)",
-   "start": 1761401700,
-   "group": "liga"
-  },
-  {
-   "id": 665266242,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "CF Talavera",
-   "away": "Osasuna B",
-   "score": [
-    2,
-    0
-   ],
-   "detail": "2:0 (2:0,0:0)",
-   "start": 1761408900,
-   "group": "liga"
-  },
-  {
-   "id": 665266265,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "CE Sabadell",
-   "away": "Gimnàstic de Tarragona",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1761408900,
-   "group": "liga"
-  },
-  {
-   "id": 665266253,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Atletico Sanluqueno",
-   "away": "Juventud de Torremolinos",
-   "score": [
-    0,
-    2
-   ],
-   "detail": "0:2 (0:0,0:2)",
-   "start": 1761408900,
-   "group": "liga"
-  },
-  {
-   "id": 665266086,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "Athletic Club",
-   "away": "Getafe",
-   "score": [
-    0,
-    1
-   ],
-   "detail": "0:1 (0:0,0:1)",
-   "start": 1761409800,
-   "group": "liga"
-  },
   {
    "id": 665310976,
    "tid": 127733,
@@ -17690,6 +17536,34 @@
    ],
    "detail": "1:2 (0:1,1:1)",
    "start": 1795896000,
+   "group": "liga"
+  },
+  {
+   "id": 775220653,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Valencia CF",
+   "away": "Osasuna",
+   "score": [
+    1,
+    1
+   ],
+   "detail": "1:1 (0:0,1:1)",
+   "start": 1795957200,
+   "group": "liga"
+  },
+  {
+   "id": 775262735,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Deportivo de A Coruna",
+   "away": "FC Barcelona",
+   "score": [
+    1,
+    5
+   ],
+   "detail": "1:5 (1:2,0:3)",
+   "start": 1795964400,
    "group": "liga"
   }
  ]
