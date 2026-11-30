@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:22:29+00:00",
+ "updated": "2026-11-30T14:30:07+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,100 +7,640 @@
    "matches": [
     {
      "tournament": "Bolivia. Primera División",
-     "home": "Club Aurora",
-     "away": "The Strongest",
-     "start": 1795978800,
+     "home": "Real Oruro",
+     "away": "ABB",
+     "start": 1796151600,
      "odds": {
-      "1": 2.07,
-      "X": 3.48,
-      "2": 2.987
+      "1": 1.58,
+      "X": 4.33,
+      "2": 4.125
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/3627130b52ed702e9806721c019e5b99.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/73b839892f4452faeda2816428eae7ea.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/396919748-Club-Aurora-The-Strongest",
-     "eid": 773576276,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/7c17b3695b3ccfde40756fda2f98d68f.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/116172ea2beca21841c8b3c69b175d15.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398043968-Real-Oruro-ABB",
+     "eid": 775507910,
      "tid": 2869549,
      "coupon": {
-      "1": "ZEX1V",
-      "X": "CFX1V",
-      "2": "JFX1V"
+      "1": "KA1BX",
+      "X": "QA1BX",
+      "2": "UA1BX"
      },
      "markets": {
       "dc": {
-       "1X": 1.29,
-       "12": 1.21,
-       "X2": 1.59
+       "1X": 1.149,
+       "12": 1.128,
+       "X2": 2.1
       },
       "ou25": {
-       "o": 1.52,
-       "u": 2.24
+       "o": 1.22,
+       "u": 3.5
       },
       "btts": {
-       "y": 1.47,
-       "n": 2.468
+       "y": 1.3,
+       "n": 3.155
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1785533400,
-        "h": "The Strongest",
-        "a": "Club Aurora",
+        "d": 1785870000,
+        "h": "ABB",
+        "a": "Real Oruro",
         "s": [
-         1,
+         4,
          1
         ],
         "t": "Bolivia. Primera División",
         "hh": false
        },
        {
-        "d": 1763253000,
-        "h": "Club Aurora",
-        "a": "The Strongest",
+        "d": 1772229600,
+        "h": "Real Oruro",
+        "a": "ABB",
+        "s": [
+         3,
+         1
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": true
+       },
+       {
+        "d": 1771700400,
+        "h": "ABB",
+        "a": "Real Oruro",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": false
+       },
+       {
+        "d": 1761159600,
+        "h": "ABB",
+        "a": "Real Oruro",
         "s": [
          1,
          2
         ],
-        "t": "Copa de Bolivia  - Play-off",
-        "hh": true
-       },
-       {
-        "d": 1762993800,
-        "h": "The Strongest",
-        "a": "Club Aurora",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Copa de Bolivia  - Play-off",
+        "t": "Copa de Bolivia",
         "hh": false
        },
        {
-        "d": 1757806200,
-        "h": "Club Aurora",
-        "a": "The Strongest",
+        "d": 1759786200,
+        "h": "Real Oruro",
+        "a": "ABB",
         "s": [
-         2,
+         1,
+         1
+        ],
+        "t": "Copa de Bolivia",
+        "hh": true
+       },
+       {
+        "d": 1754690400,
+        "h": "ABB",
+        "a": "Real Oruro",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1743802200,
+        "h": "Real Oruro",
+        "a": "ABB",
+        "s": [
+         0,
          1
         ],
         "t": "Bolivia. Primera División",
         "hh": true
        },
        {
-        "d": 1745011800,
-        "h": "The Strongest",
-        "a": "Club Aurora",
+        "d": 1739646000,
+        "h": "Real Oruro",
+        "a": "ABB",
+        "s": [
+         3,
+         0
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795820400,
+        "o": "Independiente Petrolero",
+        "gf": 1,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1795460400,
+        "o": "Guabira",
+        "gf": 0,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1794078000,
+        "o": "Gualberto Villarroel",
+        "gf": 3,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793473200,
+        "o": "Nacional Potosí",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1792954800,
+        "o": "Always Ready",
+        "gf": 1,
+        "ga": 5,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795824000,
+        "o": "Real Tomayapo",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795295700,
+        "o": "Club Aurora",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794086100,
+        "o": "Always Ready",
+        "gf": 2,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1793481300,
+        "o": "San Antonio Bulo Bulo",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1792884600,
+        "o": "Independiente Petrolero",
+        "gf": 2,
+        "ga": 4,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
+     "home": "Real Tomayapo",
+     "away": "Guabira",
+     "start": 1796159700,
+     "odds": {
+      "1": 1.92,
+      "X": 3.68,
+      "2": 3.195
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/de83384810c1a6119c8af6515a01b76d.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/12dc2acb4625a7cdbfecc6d30af62ce5.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398044136-Real-Tomayapo-Guabira",
+     "eid": 775514432,
+     "tid": 2869549,
+     "coupon": {
+      "1": "5B1BX",
+      "X": "TB1BX",
+      "2": "ZB1BX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.26,
+       "12": 1.182,
+       "X2": 1.7
+      },
+      "ou25": {
+       "o": 1.44,
+       "u": 2.43
+      },
+      "btts": {
+       "y": 1.43,
+       "n": 2.592
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1785888000,
+        "h": "Guabira",
+        "a": "Real Tomayapo",
+        "s": [
+         3,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1762556400,
+        "h": "Guabira",
+        "a": "Real Tomayapo",
+        "s": [
+         2,
+         2
+        ],
+        "t": "Copa de Bolivia",
+        "hh": false
+       },
+       {
+        "d": 1760736600,
+        "h": "Real Tomayapo",
+        "a": "Guabira",
         "s": [
          3,
          2
         ],
         "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1757273400,
+        "h": "Real Tomayapo",
+        "a": "Guabira",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Copa de Bolivia",
+        "hh": true
+       },
+       {
+        "d": 1745616600,
+        "h": "Guabira",
+        "a": "Real Tomayapo",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Bolivia. Primera División",
         "hh": false
        },
        {
-        "d": 1738523700,
-        "h": "The Strongest",
-        "a": "Club Aurora",
+        "d": 1732663800,
+        "h": "Guabira",
+        "a": "Real Tomayapo",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1722452400,
+        "h": "Real Tomayapo",
+        "a": "Guabira",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1690138800,
+        "h": "Real Tomayapo",
+        "a": "Guabira",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795824000,
+        "o": "ABB",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795287600,
+        "o": "Nacional Potosí",
+        "gf": 1,
+        "ga": 5,
+        "dom": true
+       },
+       {
+        "d": 1794006000,
+        "o": "Independiente Petrolero",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793654100,
+        "o": "Club Blooming",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1792962900,
+        "o": "Club Aurora",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795900500,
+        "o": "Universitario de Vinto",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795460400,
+        "o": "Real Oruro",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1794094200,
+        "o": "San Antonio Bulo Bulo",
+        "gf": 5,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793567700,
+        "o": "Bolivar",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793052000,
+        "o": "Nacional Potosí",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
+     "home": "Club Real Potosí",
+     "away": "Universitario de Vinto",
+     "start": 1796167800,
+     "odds": {
+      "1": 1.55,
+      "X": 4.05,
+      "2": 4.685
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/36429.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/089b36cb795ece824e5eb5b82b8109c6.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398043353-Club-Bamin-Real-Potosi-Universitario-de-Vinto",
+     "eid": 775506683,
+     "tid": 2869549,
+     "coupon": {
+      "1": "KC1BX",
+      "X": "6C1BX",
+      "2": "ZC1BX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.111,
+       "12": 1.149,
+       "X2": 2.16
+      },
+      "ou25": {
+       "o": 1.48,
+       "u": 2.33
+      },
+      "btts": {
+       "y": 1.55,
+       "n": 2.27
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1786042800,
+        "h": "Universitario de Vinto",
+        "a": "Club Real Potosí",
+        "s": [
+         0,
+         2
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795892400,
+        "o": "Gualberto Villarroel",
+        "gf": 3,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795647600,
+        "o": "Always Ready",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795374000,
+        "o": "Bolivar",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795044600,
+        "o": "Always Ready",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1794778200,
+        "o": "Nacional Potosí",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795468500,
+        "o": "Gualberto Villarroel",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794270600,
+        "o": "Club Aurora",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793575800,
+        "o": "Always Ready",
+        "gf": 1,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1793059200,
+        "o": "Bolivar",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1792271700,
+        "o": "San Antonio Bulo Bulo",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
+     "home": "Always Ready",
+     "away": "Club Blooming",
+     "start": 1796238000,
+     "odds": {
+      "1": 1.102,
+      "X": 7.4,
+      "2": 13.2
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/7dc22f420c9442be08f3836f97f30e81.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2562.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398043351-Always-Ready-Club-Blooming",
+     "eid": 775506028,
+     "tid": 2869549,
+     "coupon": {
+      "1": "H21BX",
+      "X": "M21BX",
+      "2": "721BX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.025,
+       "12": 1.018,
+       "X2": 4.8
+      },
+      "ou25": {
+       "o": 1.26,
+       "u": 3.2
+      },
+      "btts": {
+       "y": 1.79,
+       "n": 1.898
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1786059000,
+        "h": "Club Blooming",
+        "a": "Always Ready",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1761696000,
+        "h": "Club Blooming",
+        "a": "Always Ready",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Copa de Bolivia",
+        "hh": false
+       },
+       {
+        "d": 1761073200,
+        "h": "Always Ready",
+        "a": "Club Blooming",
+        "s": [
+         4,
+         2
+        ],
+        "t": "Copa de Bolivia",
+        "hh": true
+       },
+       {
+        "d": 1754860500,
+        "h": "Club Blooming",
+        "a": "Always Ready",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1743888600,
+        "h": "Always Ready",
+        "a": "Club Blooming",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1741546800,
+        "h": "Always Ready",
+        "a": "Club Blooming",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": true
+       },
+       {
+        "d": 1741305600,
+        "h": "Club Blooming",
+        "a": "Always Ready",
         "s": [
          4,
          0
@@ -109,20 +649,9 @@
         "hh": false
        },
        {
-        "d": 1732491000,
-        "h": "Club Aurora",
-        "a": "The Strongest",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       },
-       {
-        "d": 1722115800,
-        "h": "The Strongest",
-        "a": "Club Aurora",
+        "d": 1727395200,
+        "h": "Club Blooming",
+        "a": "Always Ready",
         "s": [
          1,
          1
@@ -133,244 +662,12 @@
       ],
       "f1": [
        {
-        "d": 1795295700,
-        "o": "ABB",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794270600,
-        "o": "Universitario de Vinto",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1793746800,
-        "o": "Independiente Petrolero",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793404800,
-        "o": "Oriente Petrolero",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1792962900,
-        "o": "Real Tomayapo",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795382100,
-        "o": "Club Blooming",
-        "gf": 4,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794172500,
+        "d": 1795986900,
         "o": "Bolivar",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793838600,
-        "o": "Always Ready",
-        "gf": 1,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1793559600,
-        "o": "Gualberto Villarroel",
-        "gf": 4,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1792971000,
-        "o": "Oriente Petrolero",
-        "gf": 1,
+        "gf": 2,
         "ga": 2,
         "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Bolivia. Primera División",
-     "home": "Bolivar",
-     "away": "Always Ready",
-     "start": 1795986900,
-     "odds": {
-      "1": 1.7,
-      "X": 3.8,
-      "2": 3.925
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/6f732744cbcd74aaf662bb8b25d27687.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/7dc22f420c9442be08f3836f97f30e81.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/396919750-Bolivar-Always-Ready",
-     "eid": 773577543,
-     "tid": 2869549,
-     "coupon": {
-      "1": "53X1V",
-      "X": "S3X1V",
-      "2": "83X1V"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.168,
-       "12": 1.171,
-       "X2": 1.92
-      },
-      "ou25": {
-       "o": 1.49,
-       "u": 2.3
-      },
-      "btts": {
-       "y": 1.5,
-       "n": 2.385
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1785705300,
-        "h": "Always Ready",
-        "a": "Bolivar",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
        },
-       {
-        "d": 1773000000,
-        "h": "Bolivar",
-        "a": "Always Ready",
-        "s": [
-         3,
-         1
-        ],
-        "t": "Bolivia. Torneo de Verano",
-        "hh": true
-       },
-       {
-        "d": 1772748000,
-        "h": "Always Ready",
-        "a": "Bolivar",
-        "s": [
-         3,
-         2
-        ],
-        "t": "Bolivia. Torneo de Verano",
-        "hh": false
-       },
-       {
-        "d": 1763924400,
-        "h": "Always Ready",
-        "a": "Bolivar",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1750022100,
-        "h": "Bolivar",
-        "a": "Always Ready",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       },
-       {
-        "d": 1730318400,
-        "h": "Always Ready",
-        "a": "Bolivar",
-        "s": [
-         1,
-         5
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1721597400,
-        "h": "Bolivar",
-        "a": "Always Ready",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       },
-       {
-        "d": 1696379400,
-        "h": "Bolivar",
-        "a": "Always Ready",
-        "s": [
-         5,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795374000,
-        "o": "Club Real Potosí",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794172500,
-        "o": "The Strongest",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793919600,
-        "o": "Club Real Potosí",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793567700,
-        "o": "Guabira",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793059200,
-        "o": "Universitario de Vinto",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
        {
         "d": 1795647600,
         "o": "Club Real Potosí",
@@ -398,133 +695,16 @@
         "gf": 2,
         "ga": 0,
         "dom": true
-       },
-       {
-        "d": 1794434400,
-        "o": "Independiente Petrolero",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Bolivia. Primera División",
-     "home": "Club Blooming",
-     "away": "San Antonio Bulo Bulo",
-     "start": 1795995000,
-     "odds": {
-      "1": 1.49,
-      "X": 4.1,
-      "2": 5.25
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2562.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/7f29d24ee81612147b8ff842c2eb2852.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/396919751-Club-Blooming-San-Antonio-Bulo-Bulo",
-     "eid": 773577546,
-     "tid": 2869549,
-     "coupon": {
-      "1": "AGX1V",
-      "X": "FGX1V",
-      "2": "PGX1V"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.088,
-       "12": 1.145,
-       "X2": 2.27
-      },
-      "ou25": {
-       "o": 1.44,
-       "u": 2.43
-      },
-      "btts": {
-       "y": 1.53,
-       "n": 2.321
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1785618900,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Club Blooming",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1772661600,
-        "h": "Club Blooming",
-        "a": "San Antonio Bulo Bulo",
-        "s": [
-         3,
-         0
-        ],
-        "t": "Copa Sudamericana. Clasificación",
-        "hh": true
-       },
-       {
-        "d": 1759102200,
-        "h": "Club Blooming",
-        "a": "San Antonio Bulo Bulo",
-        "s": [
-         0,
-         3
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       },
-       {
-        "d": 1747594800,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Club Blooming",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1727722800,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Club Blooming",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1727712000,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Club Blooming",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1715990400,
-        "h": "Club Blooming",
-        "a": "San Antonio Bulo Bulo",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
        }
       ],
-      "f1": [
+      "f2": [
+       {
+        "d": 1795995000,
+        "o": "San Antonio Bulo Bulo",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
        {
         "d": 1795382100,
         "o": "The Strongest",
@@ -552,50 +732,410 @@
         "gf": 1,
         "ga": 2,
         "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
+     "home": "The Strongest",
+     "away": "Nacional Potosí",
+     "start": 1796250600,
+     "odds": {
+      "1": 1.373,
+      "X": 4.7,
+      "2": 6.05
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/73b839892f4452faeda2816428eae7ea.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/51069.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398043352-The-Strongest-Nacional-Potosi",
+     "eid": 775506686,
+     "tid": 2869549,
+     "coupon": {
+      "1": "FD1BX",
+      "X": "KD1BX",
+      "2": "RD1BX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.058,
+       "12": 1.105,
+       "X2": 2.61
+      },
+      "ou25": {
+       "o": 1.36,
+       "u": 2.7
+      },
+      "btts": {
+       "y": 1.52,
+       "n": 2.342
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1785967200,
+        "h": "Nacional Potosí",
+        "a": "The Strongest",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
        },
        {
-        "d": 1792279800,
-        "o": "Independiente Petrolero",
-        "gf": 0,
+        "d": 1772667000,
+        "h": "The Strongest",
+        "a": "Nacional Potosí",
+        "s": [
+         5,
+         1
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": true
+       },
+       {
+        "d": 1772400600,
+        "h": "Nacional Potosí",
+        "a": "The Strongest",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Partidos amistosos de clubes",
+        "hh": false
+       },
+       {
+        "d": 1766095200,
+        "h": "Nacional Potosí",
+        "a": "The Strongest",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Copa de Bolivia  - Play-off",
+        "hh": false
+       },
+       {
+        "d": 1765926000,
+        "h": "The Strongest",
+        "a": "Nacional Potosí",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Copa de Bolivia  - Play-off",
+        "hh": true
+       },
+       {
+        "d": 1754775000,
+        "h": "Nacional Potosí",
+        "a": "The Strongest",
+        "s": [
+         0,
+         2
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1743974100,
+        "h": "The Strongest",
+        "a": "Nacional Potosí",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1727301600,
+        "h": "Nacional Potosí",
+        "a": "The Strongest",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795978800,
+        "o": "Club Aurora",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795382100,
+        "o": "Club Blooming",
+        "gf": 4,
         "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794172500,
+        "o": "Bolivar",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793838600,
+        "o": "Always Ready",
+        "gf": 1,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1793559600,
+        "o": "Gualberto Villarroel",
+        "gf": 4,
+        "ga": 2,
         "dom": true
        }
       ],
       "f2": [
        {
-        "d": 1795390200,
-        "o": "Always Ready",
-        "gf": 0,
-        "ga": 3,
+        "d": 1795908600,
+        "o": "Oriente Petrolero",
+        "gf": 5,
+        "ga": 0,
         "dom": true
        },
        {
-        "d": 1794094200,
-        "o": "Guabira",
-        "gf": 1,
+        "d": 1795287600,
+        "o": "Real Tomayapo",
+        "gf": 5,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794778200,
+        "o": "Club Real Potosí",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794524400,
+        "o": "Club Real Potosí",
+        "gf": 5,
         "ga": 5,
         "dom": false
        },
        {
-        "d": 1793481300,
-        "o": "ABB",
-        "gf": 3,
-        "ga": 2,
-        "dom": false
+        "d": 1794164400,
+        "o": "Club Real Potosí",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
+     "home": "Club Aurora",
+     "away": "Independiente Petrolero",
+     "start": 1796342400,
+     "odds": {
+      "1": 1.41,
+      "X": 4.45,
+      "2": 5.83
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/3627130b52ed702e9806721c019e5b99.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/1969529.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398043970-Club-Aurora-Independiente-Petrolero",
+     "eid": 775507907,
+     "tid": 2869549,
+     "coupon": {
+      "1": "DE1BX",
+      "X": "4E1BX",
+      "2": "5E1BX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.065,
+       "12": 1.12,
+       "X2": 2.48
+      },
+      "ou25": {
+       "o": 1.42,
+       "u": 2.49
+      },
+      "btts": {
+       "y": 1.57,
+       "n": 2.229
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1793746800,
+        "h": "Club Aurora",
+        "a": "Independiente Petrolero",
+        "s": [
+         3,
+         2
+        ],
+        "t": "Copa de Bolivia  - Play-off",
+        "hh": true
        },
        {
-        "d": 1792876500,
-        "o": "Club Real Potosí",
+        "d": 1792537200,
+        "h": "Independiente Petrolero",
+        "a": "Club Aurora",
+        "s": [
+         4,
+         0
+        ],
+        "t": "Copa de Bolivia  - Play-off",
+        "hh": false
+       },
+       {
+        "d": 1785880800,
+        "h": "Independiente Petrolero",
+        "a": "Club Aurora",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1762212600,
+        "h": "Club Aurora",
+        "a": "Independiente Petrolero",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1748295000,
+        "h": "Independiente Petrolero",
+        "a": "Club Aurora",
+        "s": [
+         2,
+         4
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1730401200,
+        "h": "Club Aurora",
+        "a": "Independiente Petrolero",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1721577600,
+        "h": "Independiente Petrolero",
+        "a": "Club Aurora",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1713474000,
+        "h": "Club Aurora",
+        "a": "Independiente Petrolero",
+        "s": [
+         2,
+         4
+        ],
+        "t": "Bolivia. Primera División - Apertura - Play-off",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795978800,
+        "o": "The Strongest",
         "gf": 2,
         "ga": 1,
         "dom": true
        },
        {
-        "d": 1792271700,
+        "d": 1795295700,
+        "o": "ABB",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794270600,
         "o": "Universitario de Vinto",
         "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793746800,
+        "o": "Independiente Petrolero",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793404800,
+        "o": "Oriente Petrolero",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795820400,
+        "o": "Real Oruro",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795303800,
+        "o": "Oriente Petrolero",
+        "gf": 2,
         "ga": 2,
         "dom": false
+       },
+       {
+        "d": 1794769200,
+        "o": "Always Ready",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794434400,
+        "o": "Always Ready",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794006000,
+        "o": "Real Tomayapo",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
        }
       ]
      }

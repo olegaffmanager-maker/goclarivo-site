@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:17:00+00:00",
+ "updated": "2026-11-30T14:24:17+00:00",
  "groups": [
   {
    "key": "liga",
@@ -8,130 +8,137 @@
     {
      "tournament": "Argentina. Liga Profesional",
      "home": "Rosario Central",
-     "away": "Barracas Central",
-     "start": 1795982400,
+     "away": "Boca Juniors",
+     "start": 1796569200,
      "odds": {
-      "1": 1.492,
-      "X": 4.025,
-      "2": 7.46
+      "1": 2.891,
+      "X": 2.952,
+      "2": 2.717
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/0a193e9e519da3c57ba35af02a7d2a57.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/2422.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/396829742-Rosario-Central-Barracas-Central",
-     "eid": 774492195,
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2346.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/397992263-Rosario-Central-Boca-Juniors",
+     "eid": 775423114,
      "tid": 119599,
      "coupon": {
-      "1": "1LR1V",
-      "X": "CLR1V",
-      "2": "FLR1V"
+      "1": "AUUAX",
+      "X": "GUUAX",
+      "2": "MUUAX"
      },
      "markets": {
       "dc": {
-       "1X": 1.082,
-       "12": 1.235,
-       "X2": 2.577
+       "1X": 1.449,
+       "12": 1.39,
+       "X2": 1.404
       },
       "ou25": {
-       "o": 2.143,
-       "u": 1.706
+       "o": 2.289,
+       "u": 1.556
       },
       "btts": {
-       "y": 2.26,
-       "n": 1.567
+       "y": 1.92,
+       "n": 1.791
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1786922100,
-        "h": "Barracas Central",
+        "d": 1757881800,
+        "h": "Rosario Central",
+        "a": "Boca Juniors",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Argentina. Primera División - Clausura",
+        "hh": true
+       },
+       {
+        "d": 1740783600,
+        "h": "Boca Juniors",
         "a": "Rosario Central",
         "s": [
-         0,
+         1,
+         0
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": false
+       },
+       {
+        "d": 1725148800,
+        "h": "Boca Juniors",
+        "a": "Rosario Central",
+        "s": [
+         2,
          1
         ],
         "t": "Argentina. Liga Profesional",
         "hh": false
        },
        {
-        "d": 1771203600,
+        "d": 1682274600,
         "h": "Rosario Central",
-        "a": "Barracas Central",
+        "a": "Boca Juniors",
         "s": [
          2,
-         0
-        ],
-        "t": "Argentina. Primera División - Apertura",
-        "hh": true
-       },
-       {
-        "d": 1730420100,
-        "h": "Rosario Central",
-        "a": "Barracas Central",
-        "s": [
-         0,
-         1
+         2
         ],
         "t": "Argentina. Liga Profesional",
         "hh": true
        },
        {
-        "d": 1720465200,
-        "h": "Rosario Central",
-        "a": "Barracas Central",
+        "d": 1660782600,
+        "h": "Boca Juniors",
+        "a": "Rosario Central",
         "s": [
          0,
-         1
+         0
         ],
-        "t": "Argentina. Copa Argentina",
-        "hh": true
+        "t": "Argentina. Liga Profesional",
+        "hh": false
        },
        {
-        "d": 1711666800,
+        "d": 1645402235,
+        "h": "Boca Juniors",
+        "a": "Rosario Central",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Argentina. Copa de la Liga",
+        "hh": false
+       },
+       {
+        "d": 1630804142,
         "h": "Rosario Central",
-        "a": "Barracas Central",
+        "a": "Boca Juniors",
         "s": [
          1,
          2
         ],
-        "t": "Argentina. Copa de la Liga",
+        "t": "Argentina. Liga Profesional",
         "hh": true
        },
        {
-        "d": 1699306200,
-        "h": "Barracas Central",
-        "a": "Rosario Central",
+        "d": 1575844800,
+        "h": "Rosario Central",
+        "a": "Boca Juniors",
         "s": [
          1,
-         1
-        ],
-        "t": "Argentina. Copa de la Liga",
-        "hh": false
-       },
-       {
-        "d": 1686335400,
-        "h": "Barracas Central",
-        "a": "Rosario Central",
-        "s": [
-         0,
          0
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": false
-       },
-       {
-        "d": 1660415400,
-        "h": "Rosario Central",
-        "a": "Barracas Central",
-        "s": [
-         3,
-         1
         ],
         "t": "Argentina. Liga Profesional",
         "hh": true
        }
       ],
       "f1": [
+       {
+        "d": 1795982400,
+        "o": "Barracas Central",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
+       },
        {
         "d": 1795374000,
         "o": "Club Atlético Gimnasia y Esgrima",
@@ -159,181 +166,16 @@
         "gf": 2,
         "ga": 0,
         "dom": true
-       },
-       {
-        "d": 1792278000,
-        "o": "Club Atlético Tucumán",
-        "gf": 3,
-        "ga": 2,
-        "dom": false
        }
       ],
       "f2": [
        {
-        "d": 1795284000,
-        "o": "Defensa y Justicia",
+        "d": 1795995000,
+        "o": "Gimnasia y Esgrima La Plata",
         "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1793988000,
-        "o": "Racing Club de Avellaneda",
-        "gf": 2,
         "ga": 0,
         "dom": true
        },
-       {
-        "d": 1793568600,
-        "o": "Belgrano",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1792974600,
-        "o": "Estudiantes de Rio Cuarto",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1792447200,
-        "o": "CA Sarmiento",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Argentina. Liga Profesional",
-     "home": "Boca Juniors",
-     "away": "Gimnasia y Esgrima La Plata",
-     "start": 1795995000,
-     "odds": {
-      "1": 1.44,
-      "X": 4.495,
-      "2": 7.35
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2346.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/30a08fcb32e2385d1e14210923ca3bff.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/397366153-Boca-Juniors-Gimnasia-y-Esgrima-La-Plata",
-     "eid": 774492189,
-     "tid": 119599,
-     "coupon": {
-      "1": "MLR1V",
-      "X": "7LR1V",
-      "2": "8LR1V"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.084,
-       "12": 1.196,
-       "X2": 2.747
-      },
-      "ou25": {
-       "o": 1.799,
-       "u": 2.013
-      },
-      "btts": {
-       "y": 1.95,
-       "n": 1.761
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1733100300,
-        "h": "Boca Juniors",
-        "a": "Gimnasia y Esgrima La Plata",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": true
-       },
-       {
-        "d": 1729728600,
-        "h": "Boca Juniors",
-        "a": "Gimnasia y Esgrima La Plata",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Argentina. Copa Argentina",
-        "hh": true
-       },
-       {
-        "d": 1689535800,
-        "h": "Gimnasia y Esgrima La Plata",
-        "a": "Boca Juniors",
-        "s": [
-         1,
-         3
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": false
-       },
-       {
-        "d": 1666288800,
-        "h": "Gimnasia y Esgrima La Plata",
-        "a": "Boca Juniors",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": false
-       },
-       {
-        "d": 1635635700,
-        "h": "Boca Juniors",
-        "a": "Gimnasia y Esgrima La Plata",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": true
-       },
-       {
-        "d": 1613341200,
-        "h": "Boca Juniors",
-        "a": "Gimnasia y Esgrima La Plata",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Argentina. Copa de la Liga",
-        "hh": true
-       },
-       {
-        "d": 1583625600,
-        "h": "Boca Juniors",
-        "a": "Gimnasia y Esgrima La Plata",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": true
-       },
-       {
-        "d": 1540671300,
-        "h": "Gimnasia y Esgrima La Plata",
-        "a": "Boca Juniors",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Argentina. Liga Profesional",
-        "hh": false
-       }
-      ],
-      "f1": [
        {
         "d": 1795651200,
         "o": "Independiente Rivadavia",
@@ -361,10 +203,168 @@
         "gf": 1,
         "ga": 0,
         "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Argentina. Liga Profesional",
+     "home": "River Plate Buenos Aires",
+     "away": "Independiente",
+     "start": 1796590800,
+     "odds": {
+      "1": 1.522,
+      "X": 4.085,
+      "2": 6.63
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/9781db74f335e6456ecb6aa37ac25b55.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2518129.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/398057122-River-Plate-Buenos-Aires-CA-Independiente-Avellaneda",
+     "eid": 775525814,
+     "tid": 119599,
+     "coupon": {
+      "1": "3VUAX",
+      "X": "7VUAX",
+      "2": "AXUAX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.102,
+       "12": 1.229,
+       "X2": 2.494
+      },
+      "ou25": {
+       "o": 2.041,
+       "u": 1.777
+      },
+      "btts": {
+       "y": 2.1,
+       "n": 1.658
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1754775000,
+        "h": "Independiente",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Argentina. Primera División - Clausura",
+        "hh": false
+       },
+       {
+        "d": 1739056500,
+        "h": "River Plate Buenos Aires",
+        "a": "Independiente",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": true
+       },
+       {
+        "d": 1725220800,
+        "h": "Independiente",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": false
+       },
+       {
+        "d": 1710022500,
+        "h": "Independiente",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Argentina. Copa de la Liga",
+        "hh": false
+       },
+       {
+        "d": 1698278400,
+        "h": "River Plate Buenos Aires",
+        "a": "Independiente",
+        "s": [
+         3,
+         0
+        ],
+        "t": "Argentina. Copa de la Liga",
+        "hh": true
+       },
+       {
+        "d": 1682292600,
+        "h": "River Plate Buenos Aires",
+        "a": "Independiente",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": true
+       },
+       {
+        "d": 1659904200,
+        "h": "Independiente",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": false
+       },
+       {
+        "d": 1654475400,
+        "h": "Independiente",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Argentina. Liga Profesional",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795914000,
+        "o": "Instituto Córdoba",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795384800,
+        "o": "Lanus",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793901600,
+        "o": "CA Aldosivi",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
        },
        {
         "d": 1793556000,
-        "o": "River Plate Buenos Aires",
+        "o": "Boca Juniors",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1792966500,
+        "o": "Racing Club de Avellaneda",
         "gf": 1,
         "ga": 0,
         "dom": true
@@ -372,39 +372,39 @@
       ],
       "f2": [
        {
-        "d": 1795464000,
-        "o": "Newell's Old Boys",
-        "gf": 4,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793916900,
-        "o": "Belgrano",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1793397600,
-        "o": "Estudiantes de Rio Cuarto",
+        "d": 1795906800,
+        "o": "Vélez Sarsfield",
         "gf": 2,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1792789200,
-        "o": "CA Sarmiento",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1792105200,
-        "o": "Club Atletico Huracan",
+        "d": 1795291200,
+        "o": "Argentinos Juniors",
         "gf": 2,
         "ga": 1,
         "dom": false
+       },
+       {
+        "d": 1794003300,
+        "o": "Deportivo Riestra",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793656800,
+        "o": "Defensa y Justicia",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1792958400,
+        "o": "Boca Juniors",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
        }
       ]
      }
