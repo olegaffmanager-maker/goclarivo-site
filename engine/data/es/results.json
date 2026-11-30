@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:25:20+00:00",
+ "updated": "2026-11-30T00:53:35+00:00",
  "backfilled": [
   127733,
   1706694,
@@ -10,34 +10,6 @@
   2973812
  ],
  "matches": [
-  {
-   "id": 665310976,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "Valencia CF",
-   "away": "Villarreal",
-   "score": [
-    0,
-    2
-   ],
-   "detail": "0:2 (0:1,0:1)",
-   "start": 1761418800,
-   "group": "liga"
-  },
-  {
-   "id": 665312615,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Real Madrid Castilla",
-   "away": "Real Avilés",
-   "score": [
-    2,
-    0
-   ],
-   "detail": "2:0 (2:0,0:0)",
-   "start": 1761418800,
-   "group": "liga"
-  },
   {
    "id": 665483333,
    "tid": 2282746,
@@ -17564,6 +17536,34 @@
    ],
    "detail": "1:5 (1:2,0:3)",
    "start": 1795964400,
+   "group": "liga"
+  },
+  {
+   "id": 775304027,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Celta de Vigo",
+   "away": "Villarreal",
+   "score": [
+    1,
+    2
+   ],
+   "detail": "1:2 (1:1,0:1)",
+   "start": 1795973400,
+   "group": "liga"
+  },
+  {
+   "id": 775338976,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Real Sociedad",
+   "away": "Sevilla",
+   "score": [
+    2,
+    4
+   ],
+   "detail": "2:4 (0:2,2:2)",
+   "start": 1795982400,
    "group": "liga"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:16:31+00:00",
+ "updated": "2026-11-30T00:46:17+00:00",
  "backfilled": [
   142091,
   118587,
@@ -8406,6 +8406,48 @@
    ],
    "detail": "1:5 (1:2,0:3)",
    "start": 1795964400,
+   "group": "laliga"
+  },
+  {
+   "id": 775285446,
+   "tid": 88637,
+   "tname": "Inglaterra. Premier League",
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "score": [
+    2,
+    2
+   ],
+   "detail": "2:2 (1:1,1:1)",
+   "start": 1795968900,
+   "group": "premier-league"
+  },
+  {
+   "id": 775304027,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Celta de Vigo",
+   "away": "Villarreal",
+   "score": [
+    1,
+    2
+   ],
+   "detail": "1:2 (1:1,0:1)",
+   "start": 1795973400,
+   "group": "laliga"
+  },
+  {
+   "id": 775338976,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Real Sociedad",
+   "away": "Sevilla",
+   "score": [
+    2,
+    4
+   ],
+   "detail": "2:4 (0:2,2:2)",
+   "start": 1795982400,
    "group": "laliga"
   }
  ]

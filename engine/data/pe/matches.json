@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:20:21+00:00",
+ "updated": "2026-11-30T00:48:23+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,37 +7,37 @@
    "matches": [
     {
      "tournament": "Perú. Liga 1",
-     "home": "Sport Huancayo",
-     "away": "Club Universitario de Deportes",
-     "start": 1795982400,
+     "home": "Club Universitario de Deportes",
+     "away": "Sport Huancayo",
+     "start": 1796434200,
      "odds": {
-      "1": 1.81,
-      "X": 3.54,
-      "2": 4.105
+      "1": 1.5,
+      "X": 4.25,
+      "2": 5.62
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/181f4ec0d7f6b90c01644d6768833e3a.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/397095669-Sport-Huancayo-Club-Universitario-de-Deportes",
-     "eid": 775048027,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/181f4ec0d7f6b90c01644d6768833e3a.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/397949808-Club-Universitario-de-Deportes-Sport-Huancayo",
+     "eid": 775367123,
      "tid": 2892390,
      "coupon": {
-      "1": "D971V",
-      "X": "4971V",
-      "2": "N971V"
+      "1": "82RLV",
+      "X": "Z2RLV",
+      "2": "1DRLV"
      },
      "markets": {
       "dc": {
-       "1X": 1.189,
-       "12": 1.25,
-       "X2": 1.9
+       "1X": 1.105,
+       "12": 1.176,
+       "X2": 2.42
       },
       "ou25": {
        "o": 1.66,
        "u": 2.12
       },
       "btts": {
-       "y": 1.6,
-       "n": 2.194
+       "y": 1.75,
+       "n": 1.966
       }
      },
      "stats": {
@@ -51,7 +51,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1780189200,
@@ -62,7 +62,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1755450000,
@@ -73,7 +73,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1743210000,
@@ -84,7 +84,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1723407300,
@@ -95,7 +95,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1709343000,
@@ -106,7 +106,7 @@
          0
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1698609600,
@@ -117,7 +117,7 @@
          0
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1686524400,
@@ -128,47 +128,10 @@
          0
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": true
+        "hh": false
        }
       ],
       "f1": [
-       {
-        "d": 1795377600,
-        "o": "Club Universitario de Deportes",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794101400,
-        "o": "Cienciano",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793635200,
-        "o": "Melgar",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793131200,
-        "o": "Juan Pablo II",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1792863900,
-        "o": "Alianza Atletico Sullana",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
        {
         "d": 1795377600,
         "o": "Sport Huancayo",
@@ -204,6 +167,43 @@
         "ga": 0,
         "dom": true
        }
+      ],
+      "f2": [
+       {
+        "d": 1795377600,
+        "o": "Club Universitario de Deportes",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794101400,
+        "o": "Cienciano",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793635200,
+        "o": "Melgar",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793131200,
+        "o": "Juan Pablo II",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1792863900,
+        "o": "Alianza Atletico Sullana",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       }
       ]
      }
     }
@@ -229,9 +229,9 @@
      "eid": 773542009,
      "tid": 125983,
      "coupon": {
-      "1": "3HU1V",
-      "X": "5HU1V",
-      "2": "XHU1V"
+      "1": "HLRLV",
+      "X": "MLRLV",
+      "2": "5LRLV"
      },
      "markets": {
       "dc": {
