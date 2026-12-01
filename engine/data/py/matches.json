@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:31:55+00:00",
+ "updated": "2026-12-01T06:15:52+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "Sportivo Luqueño",
      "start": 1796248800,
      "odds": {
-      "1": 2.363,
-      "X": 3.555,
-      "2": 2.739
+      "1": 2.77,
+      "X": 3.575,
+      "2": 2.331
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/8a15a9a99e322f46e5c6cdd376f33d7d.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/65ea19b1e953a546421a581d06629619.png",
@@ -21,23 +21,23 @@
      "eid": 775493647,
      "tid": 55479,
      "coupon": {
-      "1": "CEBBX",
-      "X": "3EBBX",
-      "2": "MEBBX"
+      "1": "DYKYX",
+      "X": "3YKYX",
+      "2": "4YKYX"
      },
      "markets": {
       "dc": {
-       "1X": 1.408,
-       "12": 1.259,
-       "X2": 1.533
+       "1X": 1.547,
+       "12": 1.257,
+       "X2": 1.4
       },
       "ou25": {
-       "o": 1.653,
-       "u": 2.153
+       "o": 1.62,
+       "u": 2.211
       },
       "btts": {
-       "y": 1.52,
-       "n": 2.342
+       "y": 1.5,
+       "n": 2.385
       }
      },
      "stats": {
@@ -213,9 +213,9 @@
      "away": "Cerro Porteno",
      "start": 1796335200,
      "odds": {
-      "1": 4.755,
-      "X": 4.055,
-      "2": 1.631
+      "1": 4.525,
+      "X": 4.115,
+      "2": 1.651
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/1de3bb5d2e1e2872bc2e3373dffb5a16.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/b4f83cfb661f7099da53af2a2b70c54d.png",
@@ -223,23 +223,23 @@
      "eid": 775493650,
      "tid": 55479,
      "coupon": {
-      "1": "EFBBX",
-      "X": "HFBBX",
-      "2": "5FBBX"
+      "1": "CZKYX",
+      "X": "FZKYX",
+      "2": "JZKYX"
      },
      "markets": {
       "dc": {
-       "1X": 2.163,
-       "12": 1.206,
-       "X2": 1.156
+       "1X": 2.13,
+       "12": 1.201,
+       "X2": 1.17
       },
       "ou25": {
-       "o": 1.734,
-       "u": 2.029
+       "o": 1.692,
+       "u": 2.09
       },
       "btts": {
-       "y": 1.72,
-       "n": 1.983
+       "y": 1.68,
+       "n": 2.042
       }
      },
      "stats": {
@@ -403,6 +403,607 @@
         "d": 1794168000,
         "o": "Recoleta",
         "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Paraguay. Primera División",
+     "home": "Club Olimpia",
+     "away": "Club Sportivo San Lorenzo",
+     "start": 1796416200,
+     "odds": {
+      "1": 1.148,
+      "X": 7.9,
+      "2": 13.7
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/e3650f3cc0c84333b4ee1a24c5c7ebf3.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/402c7bd111e293859387a1a428dfada8.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/55479-Paraguay-Primera-Division/398079827-Club-Olimpia-Club-Sportivo-San-Lorenzo",
+     "eid": 775571053,
+     "tid": 55479,
+     "coupon": {
+      "1": "QZKYX",
+      "X": "RZKYX",
+      "2": "VZKYX"
+     },
+     "markets": {
+      "ou25": {
+       "o": 1.309,
+       "u": 2.99
+      },
+      "btts": {
+       "y": 1.81,
+       "n": 1.877
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1789930800,
+        "h": "Club Sportivo San Lorenzo",
+        "a": "Club Olimpia",
+        "s": [
+         0,
+         3
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       },
+       {
+        "d": 1778445900,
+        "h": "Club Sportivo San Lorenzo",
+        "a": "Club Olimpia",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       },
+       {
+        "d": 1773005400,
+        "h": "Club Olimpia",
+        "a": "Club Sportivo San Lorenzo",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1689805800,
+        "h": "Club Sportivo San Lorenzo",
+        "a": "Club Olimpia",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Paraguay. Copa de Paraguay",
+        "hh": false
+       },
+       {
+        "d": 1604273400,
+        "h": "Club Olimpia",
+        "a": "Club Sportivo San Lorenzo",
+        "s": [
+         3,
+         1
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": true
+       },
+       {
+        "d": 1597694400,
+        "h": "Club Sportivo San Lorenzo",
+        "a": "Club Olimpia",
+        "s": [
+         2,
+         2
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       },
+       {
+        "d": 1580598900,
+        "h": "Club Olimpia",
+        "a": "Club Sportivo San Lorenzo",
+        "s": [
+         4,
+         2
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1575241200,
+        "h": "Club Sportivo San Lorenzo",
+        "a": "Club Olimpia",
+        "s": [
+         1,
+         4
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795820400,
+        "o": "Sportivo Luqueño",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795381200,
+        "o": "Sportivo Trinidense",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794081600,
+        "o": "Club Guaraní",
+        "gf": 3,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793837700,
+        "o": "Recoleta",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793563200,
+        "o": "Cerro Porteno",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795993200,
+        "o": "Sportivo Ameliano",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795467600,
+        "o": "2 de Mayo",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794254400,
+        "o": "Club Rubio Nu",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793745000,
+        "o": "Club Nacional Asunción",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793485800,
+        "o": "Club Libertad",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Paraguay. Primera División",
+     "home": "Club Guaraní",
+     "away": "Sportivo Trinidense",
+     "start": 1796425200,
+     "odds": {
+      "1": 2.445,
+      "X": 3.235,
+      "2": 2.842
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/f6aa6ad3e6570bd2e4f7ce1d1cd12dd3.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/9031de2b12369d64676efc58cb4993c1.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/55479-Paraguay-Primera-Division/398078450-Club-Guarani-Sportivo-Trinidense",
+     "eid": 775565008,
+     "tid": 55479,
+     "coupon": {
+      "1": "A9KYX",
+      "X": "E9KYX",
+      "2": "G9KYX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.382,
+       "12": 1.304,
+       "X2": 1.501
+      },
+      "ou25": {
+       "o": 1.928,
+       "u": 1.815
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.012
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1789758000,
+        "h": "Sportivo Trinidense",
+        "a": "Club Guaraní",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       },
+       {
+        "d": 1774821600,
+        "h": "Club Guaraní",
+        "a": "Sportivo Trinidense",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1769720400,
+        "h": "Sportivo Trinidense",
+        "a": "Club Guaraní",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       },
+       {
+        "d": 1758924000,
+        "h": "Sportivo Trinidense",
+        "a": "Club Guaraní",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       },
+       {
+        "d": 1753047000,
+        "h": "Club Guaraní",
+        "a": "Sportivo Trinidense",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": true
+       },
+       {
+        "d": 1748793600,
+        "h": "Sportivo Trinidense",
+        "a": "Club Guaraní",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       },
+       {
+        "d": 1743103800,
+        "h": "Club Guaraní",
+        "a": "Sportivo Trinidense",
+        "s": [
+         1,
+         3
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1727481600,
+        "h": "Club Guaraní",
+        "a": "Sportivo Trinidense",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795984200,
+        "o": "Cerro Porteno",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795215600,
+        "o": "Recoleta",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794081600,
+        "o": "Club Olimpia",
+        "gf": 1,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1793829600,
+        "o": "Sportivo Ameliano",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793399400,
+        "o": "2 de Mayo",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795906800,
+        "o": "Recoleta",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795381200,
+        "o": "Club Olimpia",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794177000,
+        "o": "Sportivo Ameliano",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793736000,
+        "o": "2 de Mayo",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793399400,
+        "o": "Club Rubio Nu",
+        "gf": 2,
+        "ga": 4,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Paraguay. Primera División",
+     "home": "Sportivo Ameliano",
+     "away": "Club Libertad",
+     "start": 1796504400,
+     "odds": {
+      "1": 3.05,
+      "X": 3.465,
+      "2": 2.205
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/95c61c6cc1173ef0299a45ced6a9bed8.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/4a5a8d6e5e87b7ce7adb4182cd7ddcb7.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/55479-Paraguay-Primera-Division/398079825-Sportivo-Ameliano-Club-Libertad",
+     "eid": 775571050,
+     "tid": 55479,
+     "coupon": {
+      "1": "L9KYX",
+      "X": "M9KYX",
+      "2": "P9KYX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.608,
+       "12": 1.271,
+       "X2": 1.338
+      },
+      "ou25": {
+       "o": 1.825,
+       "u": 1.917
+      },
+      "btts": {
+       "y": 1.65,
+       "n": 2.084
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1789844400,
+        "h": "Club Libertad",
+        "a": "Sportivo Ameliano",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       },
+       {
+        "d": 1774654200,
+        "h": "Sportivo Ameliano",
+        "a": "Club Libertad",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1769634000,
+        "h": "Club Libertad",
+        "a": "Sportivo Ameliano",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       },
+       {
+        "d": 1760819400,
+        "h": "Club Libertad",
+        "a": "Sportivo Ameliano",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": false
+       },
+       {
+        "d": 1754334000,
+        "h": "Sportivo Ameliano",
+        "a": "Club Libertad",
+        "s": [
+         0,
+         4
+        ],
+        "t": "Paraguay. Primera División (Clausura)",
+        "hh": true
+       },
+       {
+        "d": 1745784900,
+        "h": "Sportivo Ameliano",
+        "a": "Club Libertad",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": true
+       },
+       {
+        "d": 1741134600,
+        "h": "Club Libertad",
+        "a": "Sportivo Ameliano",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Copa Sudamericana. Clasificación",
+        "hh": false
+       },
+       {
+        "d": 1739737800,
+        "h": "Club Libertad",
+        "a": "Sportivo Ameliano",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Paraguay. Primera División (Apertura)",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795206600,
+        "o": "Sportivo Luqueño",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794177000,
+        "o": "Sportivo Trinidense",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1793829600,
+        "o": "Club Guaraní",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793476800,
+        "o": "Recoleta",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1792933200,
+        "o": "Club Olimpia",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795732200,
+        "o": "Cerro Porteno",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795381200,
+        "o": "Club Rubio Nu",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794690000,
+        "o": "Recoleta",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794090600,
+        "o": "Club Nacional Asunción",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793829600,
+        "o": "Cerro Porteno",
+        "gf": 0,
         "ga": 1,
         "dom": true
        }

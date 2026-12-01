@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:29:25+00:00",
+ "updated": "2026-12-01T06:13:07+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,131 +7,175 @@
    "matches": [
     {
      "tournament": "Ecuador. Serie A",
-     "home": "Mushuc Runa",
-     "away": "Técnico Universitario",
-     "start": 1796070600,
+     "home": "Manta",
+     "away": "Mushuc Runa",
+     "start": 1796497200,
      "odds": {
-      "1": 2.519,
-      "X": 3.28,
-      "2": 2.718
+      "1": 2.563,
+      "X": 3.345,
+      "2": 2.626
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/9019cdf68a0451d2d6638a5441822864.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/103979.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/396798897-Mushuc-Runa-Tecnico-Universitario",
-     "eid": 773464074,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/e9289c846044467509962956b78b8121.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/9019cdf68a0451d2d6638a5441822864.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/398066022-Manta-Mushuc-Runa",
+     "eid": 775662064,
      "tid": 276999,
      "coupon": {
-      "1": "JE9AX",
-      "X": "NE9AX",
-      "2": "TE9AX"
+      "1": "AR4YX",
+      "X": "HR4YX",
+      "2": "LR4YX"
      },
      "markets": {
       "dc": {
-       "1X": 1.414,
-       "12": 1.298,
-       "X2": 1.474
+       "1X": 1.44,
+       "12": 1.288,
+       "X2": 1.459
       },
       "ou25": {
-       "o": 2.102,
-       "u": 1.684
+       "o": 1.835,
+       "u": 1.906
       },
       "btts": {
-       "y": 1.82,
-       "n": 1.867
+       "y": 1.63,
+       "n": 2.124
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1793046600,
-        "h": "Técnico Universitario",
+        "d": 1793737800,
+        "h": "Mushuc Runa",
+        "a": "Manta",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Ecuador. Serie A (Grupo de descenso)",
+        "hh": false
+       },
+       {
+        "d": 1785610800,
+        "h": "Manta",
+        "a": "Mushuc Runa",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1775934000,
+        "h": "Mushuc Runa",
+        "a": "Manta",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1762628400,
+        "h": "Manta",
         "a": "Mushuc Runa",
         "s": [
          3,
          0
         ],
         "t": "Ecuador. Serie A (Grupo de descenso)",
-        "hh": false
-       },
-       {
-        "d": 1786388400,
-        "h": "Técnico Universitario",
-        "a": "Mushuc Runa",
-        "s": [
-         0,
-         3
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": false
-       },
-       {
-        "d": 1776538800,
-        "h": "Mushuc Runa",
-        "a": "Técnico Universitario",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ecuador. Serie A",
         "hh": true
        },
        {
-        "d": 1763838000,
+        "d": 1761418800,
         "h": "Mushuc Runa",
-        "a": "Técnico Universitario",
+        "a": "Manta",
         "s": [
          1,
-         0
-        ],
-        "t": "Ecuador. Serie A (Grupo de descenso)",
-        "hh": true
-       },
-       {
-        "d": 1762023600,
-        "h": "Técnico Universitario",
-        "a": "Mushuc Runa",
-        "s": [
-         0,
-         0
+         1
         ],
         "t": "Ecuador. Serie A (Grupo de descenso)",
         "hh": false
        },
        {
-        "d": 1753639200,
+        "d": 1756589400,
         "h": "Mushuc Runa",
-        "a": "Técnico Universitario",
+        "a": "Manta",
         "s": [
-         0,
-         1
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": true
-       },
-       {
-        "d": 1743962400,
-        "h": "Técnico Universitario",
-        "a": "Mushuc Runa",
-        "s": [
-         1,
-         1
+         2,
+         0
         ],
         "t": "Ecuador. Serie A",
         "hh": false
        },
        {
-        "d": 1727728200,
-        "h": "Técnico Universitario",
+        "d": 1746900000,
+        "h": "Manta",
         "a": "Mushuc Runa",
         "s": [
          2,
-         2
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1629050400,
+        "h": "Manta",
+        "a": "Mushuc Runa",
+        "s": [
+         0,
+         0
         ],
         "t": "Ecuador. Serie A - Segunda etapa",
-        "hh": false
+        "hh": true
        }
       ],
       "f1": [
+       {
+        "d": 1795815000,
+        "o": "Deportivo Cuenca",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795365000,
+        "o": "Delfin",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794256200,
+        "o": "Técnico Universitario",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793737800,
+        "o": "Mushuc Runa",
+        "gf": 3,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1792859400,
+        "o": "Deportivo Cuenca",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796070600,
+        "o": "Técnico Universitario",
+        "gf": 1,
+        "ga": 3,
+        "dom": true
+       },
        {
         "d": 1795374000,
         "o": "Orense Sporting Club",
@@ -159,50 +203,6 @@
         "gf": 0,
         "ga": 3,
         "dom": false
-       },
-       {
-        "d": 1792441800,
-        "o": "Orense Sporting Club",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795287600,
-        "o": "Deportivo Cuenca",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794256200,
-        "o": "Manta",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793651400,
-        "o": "Orense Sporting Club",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793046600,
-        "o": "Mushuc Runa",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1792182600,
-        "o": "Deportivo Cuenca",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
        }
       ]
      }
@@ -213,9 +213,9 @@
      "away": "Independiente del Valle",
      "start": 1796506200,
      "odds": {
-      "1": 2.331,
+      "1": 2.413,
       "X": 3.385,
-      "2": 2.896
+      "2": 2.779
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/80bc59fa00517165321a0838c775f4d1.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/d999af4b2bfdae0838fe911450dfa1a7.png",
@@ -223,23 +223,23 @@
      "eid": 775447140,
      "tid": 276999,
      "coupon": {
-      "1": "KF9AX",
-      "X": "NF9AX",
-      "2": "TF9AX"
+      "1": "6R4YX",
+      "X": "SR4YX",
+      "2": "UR4YX"
      },
      "markets": {
       "dc": {
-       "1X": 1.37,
+       "1X": 1.398,
        "12": 1.282,
-       "X2": 1.547
+       "X2": 1.513
       },
       "ou25": {
-       "o": 1.906,
-       "u": 1.835
+       "o": 1.885,
+       "u": 1.855
       },
       "btts": {
-       "y": 1.7,
-       "n": 2.012
+       "y": 1.68,
+       "n": 2.042
       }
      },
      "stats": {
@@ -425,9 +425,9 @@
      "eid": 775447144,
      "tid": 276999,
      "coupon": {
-      "1": "339AX",
-      "X": "J39AX",
-      "2": "639AX"
+      "1": "8R4YX",
+      "X": "9R4YX",
+      "2": "ES4YX"
      },
      "markets": {
       "dc": {
@@ -613,6 +613,208 @@
     },
     {
      "tournament": "Ecuador. Serie A",
+     "home": "Técnico Universitario",
+     "away": "Orense Sporting Club",
+     "start": 1796583600,
+     "odds": {
+      "1": 2.058,
+      "X": 3.29,
+      "2": 3.57
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/103979.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/986d2be05544877ecebeaf44cd71a54d.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/398066020-Tecnico-Universitario-Orense-Sporting-Club",
+     "eid": 775547380,
+     "tid": 276999,
+     "coupon": {
+      "1": "4S4YX",
+      "X": "6S4YX",
+      "2": "RS4YX"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.257,
+       "12": 1.296,
+       "X2": 1.696
+      },
+      "ou25": {
+       "o": 2.14,
+       "u": 1.661
+      },
+      "btts": {
+       "y": 1.86,
+       "n": 1.826
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1793651400,
+        "h": "Orense Sporting Club",
+        "a": "Técnico Universitario",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Ecuador. Serie A (Grupo de descenso)",
+        "hh": false
+       },
+       {
+        "d": 1783382400,
+        "h": "Orense Sporting Club",
+        "a": "Técnico Universitario",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1772238600,
+        "h": "Técnico Universitario",
+        "a": "Orense Sporting Club",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1751932800,
+        "h": "Técnico Universitario",
+        "a": "Orense Sporting Club",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1741651200,
+        "h": "Orense Sporting Club",
+        "a": "Técnico Universitario",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1731261600,
+        "h": "Orense Sporting Club",
+        "a": "Técnico Universitario",
+        "s": [
+         0,
+         2
+        ],
+        "t": "Ecuador. Serie A - Segunda etapa",
+        "hh": false
+       },
+       {
+        "d": 1716249600,
+        "h": "Técnico Universitario",
+        "a": "Orense Sporting Club",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Ecuador. Serie A - Primera etapa",
+        "hh": true
+       },
+       {
+        "d": 1696701600,
+        "h": "Técnico Universitario",
+        "a": "Orense Sporting Club",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie A - Segunda etapa",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796070600,
+        "o": "Mushuc Runa",
+        "gf": 3,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795287600,
+        "o": "Deportivo Cuenca",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794256200,
+        "o": "Manta",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793651400,
+        "o": "Orense Sporting Club",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793046600,
+        "o": "Mushuc Runa",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1795806000,
+        "o": "Delfin",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795374000,
+        "o": "Mushuc Runa",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1794155400,
+        "o": "Deportivo Cuenca",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1793651400,
+        "o": "Técnico Universitario",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1792868400,
+        "o": "Delfin",
+        "gf": 4,
+        "ga": 0,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Ecuador. Serie A",
      "home": "Deportivo Cuenca",
      "away": "Delfin",
      "start": 1796590800,
@@ -627,9 +829,9 @@
      "eid": 775373095,
      "tid": 276999,
      "coupon": {
-      "1": "KG9AX",
-      "X": "TG9AX",
-      "2": "8G9AX"
+      "1": "YS4YX",
+      "X": "ZS4YX",
+      "2": "BT4YX"
      },
      "markets": {
       "dc": {
@@ -817,11 +1019,11 @@
      "tournament": "Ecuador. Serie A",
      "home": "Barcelona Sporting Club",
      "away": "Club Social y Deportivo Macará",
-     "start": 1796590800,
+     "start": 1796592600,
      "odds": {
-      "1": 2.197,
-      "X": 3.24,
-      "2": 3.265
+      "1": 2.081,
+      "X": 3.29,
+      "2": 3.5
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/5754.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/02b84a457d39fda9f75da1a3154d4b2b.png",
@@ -829,23 +1031,23 @@
      "eid": 775373086,
      "tid": 276999,
      "coupon": {
-      "1": "GH9AX",
-      "X": "KH9AX",
-      "2": "6H9AX"
+      "1": "JT4YX",
+      "X": "4T4YX",
+      "2": "MT4YX"
      },
      "markets": {
       "dc": {
-       "1X": 1.3,
-       "12": 1.304,
-       "X2": 1.613
+       "1X": 1.266,
+       "12": 1.296,
+       "X2": 1.681
       },
       "ou25": {
-       "o": 2.09,
-       "u": 1.692
+       "o": 2.047,
+       "u": 1.721
       },
       "btts": {
-       "y": 1.83,
-       "n": 1.857
+       "y": 1.81,
+       "n": 1.877
       }
      },
      "stats": {
