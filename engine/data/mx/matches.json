@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:07:27+00:00",
+ "updated": "2026-12-04T04:49:52+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,89 +7,78 @@
    "matches": [
     {
      "tournament": "México. Liga MX",
-     "home": "FC Monterrey",
-     "away": "Guadalajara",
-     "start": 1796353200,
+     "home": "Cruz Azul",
+     "away": "FC Toluca",
+     "start": 1796526000,
      "odds": {
-      "1": 2.48,
-      "X": 3.14,
-      "2": 2.74
+      "1": 1.39,
+      "X": 4.7,
+      "2": 6.77
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/f2acb9c3aa8aeab977bdc0a8f7e0597d.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/8e41fcba66e9b6b895099f8668af25d0.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2306111-Mexico-Liga-MX/398158123-Monterrey-Guadalajara",
-     "eid": 775678952,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/f6386c379c3a6ad7129f7a0adecc0629.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2306111-Mexico-Liga-MX/398525480-Cruz-Azul-Deportivo-Toluca",
+     "eid": 776327188,
      "tid": 2306111,
      "coupon": {
-      "1": "VZYV9",
-      "X": "8ZYV9",
-      "2": "YZYV9"
+      "1": "YYMZA",
+      "X": "9YMZA",
+      "2": "CZMZA"
      },
      "markets": {
       "dc": {
-       "1X": 1.39,
-       "12": 1.31,
-       "X2": 1.47
+       "1X": 1.068,
+       "12": 1.146,
+       "X2": 2.78
       },
       "ou25": {
-       "o": 1.99,
-       "u": 1.75
+       "o": 1.43,
+       "u": 2.46
       },
       "btts": {
-       "y": 1.75,
-       "n": 1.966
+       "y": 1.64,
+       "n": 2.13
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1792886400,
-        "h": "FC Monterrey",
-        "a": "Guadalajara",
-        "s": [
-         0,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1774141500,
-        "h": "FC Monterrey",
-        "a": "Guadalajara",
+        "d": 1796263200,
+        "h": "FC Toluca",
+        "a": "Cruz Azul",
         "s": [
          2,
+         1
+        ],
+        "t": "México. Liga MX (Play-off)",
+        "hh": false
+       },
+       {
+        "d": 1790463000,
+        "h": "Cruz Azul",
+        "a": "FC Toluca",
+        "s": [
+         3,
          3
         ],
         "t": "México. Liga MX",
         "hh": true
        },
        {
-        "d": 1762643220,
-        "h": "Guadalajara",
-        "a": "FC Monterrey",
+        "d": 1785025800,
+        "h": "FC Toluca",
+        "a": "Cruz Azul",
         "s": [
-         4,
-         2
+         1,
+         3
         ],
-        "t": "México. Liga MX",
+        "t": "Supercopa de México",
         "hh": false
        },
        {
-        "d": 1743901500,
-        "h": "FC Monterrey",
-        "a": "Guadalajara",
-        "s": [
-         3,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1727579100,
-        "h": "Guadalajara",
-        "a": "FC Monterrey",
+        "d": 1770505200,
+        "h": "FC Toluca",
+        "a": "Cruz Azul",
         "s": [
          1,
          1
@@ -98,110 +87,121 @@
         "hh": false
        },
        {
-        "d": 1711846800,
-        "h": "FC Monterrey",
-        "a": "Guadalajara",
+        "d": 1756004700,
+        "h": "Cruz Azul",
+        "a": "FC Toluca",
         "s": [
-         0,
-         2
+         1,
+         0
         ],
         "t": "México. Liga MX",
         "hh": true
        },
        {
-        "d": 1693782300,
-        "h": "Guadalajara",
-        "a": "FC Monterrey",
+        "d": 1745100300,
+        "h": "FC Toluca",
+        "a": "Cruz Azul",
         "s": [
-         1,
+         2,
          2
         ],
         "t": "México. Liga MX",
         "hh": false
        },
        {
-        "d": 1673147400,
-        "h": "FC Monterrey",
-        "a": "Guadalajara",
+        "d": 1721531100,
+        "h": "Cruz Azul",
+        "a": "FC Toluca",
+        "s": [
+         1,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1714266000,
+        "h": "FC Toluca",
+        "a": "Cruz Azul",
         "s": [
          0,
          1
         ],
-        "t": "Liga MX - Klausura",
-        "hh": true
+        "t": "México. Liga MX",
+        "hh": false
        }
       ],
       "f1": [
        {
-        "d": 1795921800,
-        "o": "Club America",
-        "gf": 2,
-        "ga": 0,
+        "d": 1796263200,
+        "o": "FC Toluca",
+        "gf": 1,
+        "ga": 2,
         "dom": false
        },
        {
-        "d": 1795662600,
-        "o": "Club America",
-        "gf": 0,
-        "ga": 0,
+        "d": 1796007600,
+        "o": "Leon",
+        "gf": 2,
+        "ga": 2,
         "dom": true
        },
        {
-        "d": 1795309200,
-        "o": "Pumas UNAM",
-        "gf": 2,
+        "d": 1795749000,
+        "o": "Leon",
+        "gf": 4,
         "ga": 0,
         "dom": false
        },
        {
-        "d": 1794697200,
-        "o": "Queretaro",
-        "gf": 1,
-        "ga": 0,
+        "d": 1795388820,
+        "o": "Guadalajara",
+        "gf": 0,
+        "ga": 1,
         "dom": false
        },
        {
         "d": 1794099600,
-        "o": "FC Toluca",
-        "gf": 0,
-        "ga": 4,
+        "o": "Tigres de la UANL",
+        "gf": 3,
+        "ga": 2,
         "dom": false
        }
       ],
       "f2": [
        {
-        "d": 1796000820,
-        "o": "Pachuca FC",
-        "gf": 4,
+        "d": 1796263200,
+        "o": "Cruz Azul",
+        "gf": 2,
         "ga": 1,
         "dom": true
        },
        {
-        "d": 1795741200,
-        "o": "Pachuca FC",
-        "gf": 1,
+        "d": 1795914000,
+        "o": "Atlas Guadalajara",
+        "gf": 2,
         "ga": 2,
         "dom": false
        },
        {
-        "d": 1795388820,
-        "o": "Cruz Azul",
-        "gf": 1,
+        "d": 1795654800,
+        "o": "Atlas Guadalajara",
+        "gf": 2,
         "ga": 0,
         "dom": true
        },
        {
-        "d": 1794190200,
-        "o": "Leon",
-        "gf": 1,
-        "ga": 1,
+        "d": 1795301400,
+        "o": "Pachuca FC",
+        "gf": 0,
+        "ga": 2,
         "dom": false
        },
        {
-        "d": 1793495220,
-        "o": "Atlante",
+        "d": 1794099600,
+        "o": "FC Monterrey",
         "gf": 4,
-        "ga": 2,
+        "ga": 0,
         "dom": true
        }
       ]
