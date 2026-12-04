@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:31:43+00:00",
+ "updated": "2026-12-04T22:57:09+00:00",
  "groups": [
   {
    "key": "liga",
@@ -20,11 +20,6 @@
      "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668938-Kenya-Commercial-Bank-SC-Mara-Sugar",
      "eid": 776540726,
      "tid": 1174103,
-     "coupon": {
-      "1": "G2XUB",
-      "X": "L2XUB",
-      "2": "Q2XUB"
-     },
      "markets": {
       "dc": {
        "1X": 1.171,
@@ -387,9 +382,9 @@
      "eid": 776488358,
      "tid": 1786993,
      "coupon": {
-      "1": "VDXUB",
-      "X": "HEXUB",
-      "2": "NEXUB"
+      "1": "7LPNC",
+      "X": "55PNC",
+      "2": "RPPNC"
      },
      "markets": {
       "dc": {
@@ -708,11 +703,6 @@
      "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668947-Muranga-Seal-Shabana",
      "eid": 776542545,
      "tid": 1174103,
-     "coupon": {
-      "1": "BFXUB",
-      "X": "4FXUB",
-      "2": "6FXUB"
-     },
      "markets": {
       "dc": {
        "1X": 1.43,
@@ -1118,11 +1108,6 @@
      "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668949-3K-Mathare-United",
      "eid": 776541396,
      "tid": 1174103,
-     "coupon": {
-      "1": "C3XUB",
-      "X": "F3XUB",
-      "2": "K3XUB"
-     },
      "markets": {
       "dc": {
        "1X": 1.31,
@@ -1426,134 +1411,106 @@
     },
     {
      "tournament": "Kenya. Premier League",
-     "home": "Nairobi United",
-     "away": "Ulinzi Stars",
+     "home": "Kakamega Homeboyz",
+     "away": "Migori Youth",
      "start": 1796558400,
      "odds": {
-      "1": 1.9,
-      "X": 2.98,
-      "2": 4.04
+      "1": 2.01,
+      "X": 2.91,
+      "2": 3.73
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/361023ec8d1f6da5d8a17974ec4c2347.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/f0894364cd0e74408d012bd90e408f56.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398713467-Nairobi-United-Ulinzi-Stars",
-     "eid": 776621819,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/33cc3b6d1778392019f548cb285556dd.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/f23b564208c3ea8fa9cf8fe4cf75875a.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668941-Kakamega-Homeboyz-Migori-Youth",
+     "eid": 776541940,
      "tid": 1174103,
-     "coupon": {
-      "1": "83XUB",
-      "X": "3GXUB",
-      "2": "KGXUB"
-     },
      "markets": {
       "dc": {
-       "1X": 1.155,
-       "12": 1.28,
-       "X2": 1.7
+       "1X": 1.183,
+       "12": 1.29,
+       "X2": 1.62
       },
       "ou25": {
-       "o": 2.44,
-       "u": 1.47
+       "o": 2.52,
+       "u": 1.41
       },
       "btts": {
-       "y": 2.11,
-       "n": 1.623
+       "y": 2.16,
+       "n": 1.593
       }
      },
      "stats": {
-      "h2h": [
-       {
-        "d": 1774182600,
-        "h": "Nairobi United",
-        "a": "Ulinzi Stars",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1768132800,
-        "h": "Ulinzi Stars",
-        "a": "Nairobi United",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": false
-       }
-      ],
+      "h2h": [],
       "f1": [
        {
-        "d": 1796216400,
-        "o": "Tusker",
+        "d": 1796040000,
+        "o": "Mara Sugar",
         "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795602600,
+        "o": "Shabana",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795172400,
+        "o": "Mathare United",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794744000,
+        "o": "Kenya Commercial Bank SC",
+        "gf": 0,
         "ga": 0,
         "dom": true
        },
        {
-        "d": 1795953600,
-        "o": "Posta Rangers",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795608000,
-        "o": "3K",
+        "d": 1794139200,
+        "o": "Kenya Police",
         "gf": 2,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1794143700,
-        "o": "Gor Mahia",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793534400,
-        "o": "Bandari Kenya",
-        "gf": 1,
-        "ga": 1,
+        "ga": 2,
         "dom": true
        }
       ],
       "f2": [
        {
-        "d": 1795948200,
-        "o": "Shabana",
+        "d": 1796209200,
+        "o": "3K",
         "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795609800,
-        "o": "AFC Leopards",
-        "gf": 0,
-        "ga": 0,
+        "ga": 1,
         "dom": true
        },
        {
-        "d": 1795262400,
-        "o": "Mombasa United",
-        "gf": 1,
-        "ga": 1,
+        "d": 1795608000,
+        "o": "APS Bomet",
+        "gf": 0,
+        "ga": 0,
         "dom": false
+       },
+       {
+        "d": 1795257000,
+        "o": "AFC Leopards",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
        },
        {
         "d": 1794652200,
-        "o": "Migori Youth",
+        "o": "Ulinzi Stars",
         "gf": 1,
         "ga": 1,
-        "dom": true
+        "dom": false
        },
        {
-        "d": 1794139200,
-        "o": "Muranga Seal",
-        "gf": 2,
+        "d": 1794052800,
+        "o": "Mara Sugar",
+        "gf": 1,
         "ga": 2,
         "dom": false
        }
@@ -1784,9 +1741,7 @@
      "eid": 776540723,
      "tid": 1174103,
      "coupon": {
-      "1": "UGXUB",
-      "X": "8GXUB",
-      "2": "ZGXUB"
+      "2": "5XQNC"
      },
      "markets": {
       "dc": {
@@ -2180,111 +2135,133 @@
     },
     {
      "tournament": "Kenya. Premier League",
-     "home": "Kakamega Homeboyz",
-     "away": "Migori Youth",
+     "home": "Nairobi United",
+     "away": "Ulinzi Stars",
      "start": 1796558400,
      "odds": {
-      "1": 2.01,
-      "X": 2.91,
-      "2": 3.73
+      "1": 1.9,
+      "X": 2.98,
+      "2": 4.04
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/33cc3b6d1778392019f548cb285556dd.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/f23b564208c3ea8fa9cf8fe4cf75875a.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668941-Kakamega-Homeboyz-Migori-Youth",
-     "eid": 776541940,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/361023ec8d1f6da5d8a17974ec4c2347.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/f0894364cd0e74408d012bd90e408f56.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398713467-Nairobi-United-Ulinzi-Stars",
+     "eid": 776621819,
      "tid": 1174103,
      "coupon": {
-      "1": "NHXUB",
-      "X": "THXUB",
-      "2": "8HXUB"
+      "1": "NA6NC",
+      "X": "PB6NC"
      },
      "markets": {
       "dc": {
-       "1X": 1.183,
-       "12": 1.29,
-       "X2": 1.62
+       "1X": 1.155,
+       "12": 1.28,
+       "X2": 1.7
       },
       "ou25": {
-       "o": 2.52,
-       "u": 1.41
+       "o": 2.44,
+       "u": 1.47
       },
       "btts": {
-       "y": 2.16,
-       "n": 1.593
+       "y": 2.11,
+       "n": 1.623
       }
      },
      "stats": {
-      "h2h": [],
-      "f1": [
+      "h2h": [
        {
-        "d": 1796040000,
-        "o": "Mara Sugar",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
+        "d": 1774182600,
+        "h": "Nairobi United",
+        "a": "Ulinzi Stars",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Kenya. Premier League",
+        "hh": true
        },
        {
-        "d": 1795602600,
-        "o": "Shabana",
-        "gf": 3,
-        "ga": 2,
+        "d": 1768132800,
+        "h": "Ulinzi Stars",
+        "a": "Nairobi United",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Kenya. Premier League",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796216400,
+        "o": "Tusker",
+        "gf": 2,
+        "ga": 0,
         "dom": true
        },
        {
-        "d": 1795172400,
-        "o": "Mathare United",
+        "d": 1795953600,
+        "o": "Posta Rangers",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795608000,
+        "o": "3K",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1794143700,
+        "o": "Gor Mahia",
         "gf": 1,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1794744000,
-        "o": "Kenya Commercial Bank SC",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794139200,
-        "o": "Kenya Police",
-        "gf": 2,
-        "ga": 2,
+        "d": 1793534400,
+        "o": "Bandari Kenya",
+        "gf": 1,
+        "ga": 1,
         "dom": true
        }
       ],
       "f2": [
        {
-        "d": 1796209200,
-        "o": "3K",
+        "d": 1795948200,
+        "o": "Shabana",
         "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795608000,
-        "o": "APS Bomet",
-        "gf": 0,
-        "ga": 0,
+        "ga": 2,
         "dom": false
        },
        {
-        "d": 1795257000,
+        "d": 1795609800,
         "o": "AFC Leopards",
         "gf": 0,
-        "ga": 1,
+        "ga": 0,
         "dom": true
+       },
+       {
+        "d": 1795262400,
+        "o": "Mombasa United",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
        },
        {
         "d": 1794652200,
-        "o": "Ulinzi Stars",
+        "o": "Migori Youth",
         "gf": 1,
         "ga": 1,
-        "dom": false
+        "dom": true
        },
        {
-        "d": 1794052800,
-        "o": "Mara Sugar",
-        "gf": 1,
+        "d": 1794139200,
+        "o": "Muranga Seal",
+        "gf": 2,
         "ga": 2,
         "dom": false
        }
@@ -2514,11 +2491,6 @@
      "link": "https://1xlite-32085.pro/en/line/Football/1174103-Kenya-Premier-League/398668943-Gor-Mahia-AFC-Leopards",
      "eid": 776541393,
      "tid": 1174103,
-     "coupon": {
-      "1": "14XUB",
-      "X": "G4XUB",
-      "2": "L4XUB"
-     },
      "markets": {
       "dc": {
        "1X": 1.125,
