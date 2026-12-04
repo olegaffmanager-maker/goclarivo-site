@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:49:52+00:00",
+ "updated": "2026-12-04T15:21:56+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "FC Toluca",
      "start": 1796526000,
      "odds": {
-      "1": 1.39,
-      "X": 4.7,
-      "2": 6.77
+      "1": 1.43,
+      "X": 4.55,
+      "2": 6.22
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/f6386c379c3a6ad7129f7a0adecc0629.png",
@@ -21,23 +21,23 @@
      "eid": 776327188,
      "tid": 2306111,
      "coupon": {
-      "1": "YYMZA",
-      "X": "9YMZA",
-      "2": "CZMZA"
+      "1": "MHLUB",
+      "X": "7HLUB",
+      "2": "9HLUB"
      },
      "markets": {
       "dc": {
-       "1X": 1.068,
-       "12": 1.146,
-       "X2": 2.78
+       "1X": 1.084,
+       "12": 1.155,
+       "X2": 2.625
       },
       "ou25": {
-       "o": 1.43,
-       "u": 2.46
+       "o": 1.44,
+       "u": 2.43
       },
       "btts": {
-       "y": 1.64,
-       "n": 2.13
+       "y": 1.615,
+       "n": 2.172
       }
      },
      "stats": {
@@ -203,6 +203,208 @@
         "gf": 4,
         "ga": 0,
         "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "México. Liga MX",
+     "home": "Guadalajara",
+     "away": "FC Monterrey",
+     "start": 1796609100,
+     "odds": {
+      "1": 2.07,
+      "X": 3.5,
+      "2": 3.395
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/8e41fcba66e9b6b895099f8668af25d0.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/f2acb9c3aa8aeab977bdc0a8f7e0597d.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2306111-Mexico-Liga-MX/398728835-Guadalajara-Monterrey",
+     "eid": 776650463,
+     "tid": 2306111,
+     "coupon": {
+      "1": "5JLUB",
+      "X": "7JLUB",
+      "2": "ZJLUB"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.29,
+       "12": 1.28,
+       "X2": 1.72
+      },
+      "ou25": {
+       "o": 1.82,
+       "u": 1.92
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.054
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1796353200,
+        "h": "FC Monterrey",
+        "a": "Guadalajara",
+        "s": [
+         0,
+         0
+        ],
+        "t": "México. Liga MX (Play-off)",
+        "hh": false
+       },
+       {
+        "d": 1792886400,
+        "h": "FC Monterrey",
+        "a": "Guadalajara",
+        "s": [
+         0,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1774141500,
+        "h": "FC Monterrey",
+        "a": "Guadalajara",
+        "s": [
+         2,
+         3
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1762643220,
+        "h": "Guadalajara",
+        "a": "FC Monterrey",
+        "s": [
+         4,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1743901500,
+        "h": "FC Monterrey",
+        "a": "Guadalajara",
+        "s": [
+         3,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1727579100,
+        "h": "Guadalajara",
+        "a": "FC Monterrey",
+        "s": [
+         1,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1711846800,
+        "h": "FC Monterrey",
+        "a": "Guadalajara",
+        "s": [
+         0,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1693782300,
+        "h": "Guadalajara",
+        "a": "FC Monterrey",
+        "s": [
+         1,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796353200,
+        "o": "FC Monterrey",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796000820,
+        "o": "Pachuca FC",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795741200,
+        "o": "Pachuca FC",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795388820,
+        "o": "Cruz Azul",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794190200,
+        "o": "Leon",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796353200,
+        "o": "Guadalajara",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795921800,
+        "o": "Club America",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795662600,
+        "o": "Club America",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795309200,
+        "o": "Pumas UNAM",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1794697200,
+        "o": "Queretaro",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
        }
       ]
      }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:00:00+00:00",
+ "updated": "2026-12-04T15:35:18+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "Liverpool",
      "start": 1796473800,
      "odds": {
-      "1": 3.325,
-      "X": 3.945,
-      "2": 2.168
+      "1": 3.535,
+      "X": 3.96,
+      "2": 2.083
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/4d19a56f7c6e34c48f0f5e0f07bf9ac5.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/d3916206204ffc91b0471ff9484066d6.png",
@@ -21,23 +21,23 @@
      "eid": 774995239,
      "tid": 88637,
      "coupon": {
-      "1": "11E9A",
-      "X": "21E9A",
-      "2": "E1E9A"
+      "1": "SQ9UB",
+      "X": "8Q9UB",
+      "2": "169UB"
      },
      "markets": {
       "dc": {
-       "1X": 1.772,
-       "12": 1.295,
-       "X2": 1.379
+       "1X": 1.833,
+       "12": 1.293,
+       "X2": 1.346
       },
       "ou25": {
-       "o": 1.489,
-       "u": 2.61
+       "o": 1.502,
+       "u": 2.572
       },
       "btts": {
-       "y": 1.42,
-       "n": 2.694
+       "y": 1.43,
+       "n": 2.662
       }
      },
      "stats": {
@@ -454,9 +454,9 @@
      "eid": 774999959,
      "tid": 88637,
      "coupon": {
-      "1": "M1E9A",
-      "X": "N1E9A",
-      "2": "P1E9A"
+      "1": "669UB",
+      "X": "869UB",
+      "2": "AR9UB"
      },
      "markets": {
       "dc": {
@@ -873,6 +873,439 @@
     },
     {
      "tournament": "England. Premier League",
+     "home": "Manchester United",
+     "away": "Coventry City",
+     "start": 1796482800,
+     "odds": {
+      "1": 1.574,
+      "X": 4.82,
+      "2": 5.78
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/1996.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2074.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397743105-Manchester-United-Coventry-City",
+     "eid": 774999367,
+     "tid": 88637,
+     "coupon": {
+      "1": "4R9UB",
+      "X": "RR9UB",
+      "2": "ZR9UB"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.172,
+       "12": 1.222,
+       "X2": 2.561
+      },
+      "ou25": {
+       "o": 1.473,
+       "u": 2.662
+      },
+      "btts": {
+       "y": 1.54,
+       "n": 2.349
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1713709800,
+        "h": "Coventry City",
+        "a": "Manchester United",
+        "s": [
+         3,
+         4
+        ],
+        "t": "England. FA Cup",
+        "hh": false
+       },
+       {
+        "d": 1190832300,
+        "h": "Manchester United",
+        "a": "Coventry City",
+        "s": [
+         0,
+         2
+        ],
+        "t": "England. League Cup",
+        "hh": true
+       },
+       {
+        "d": 987246000,
+        "h": "Manchester United",
+        "a": "Coventry City",
+        "s": [
+         4,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 973350000,
+        "h": "Coventry City",
+        "a": "Manchester United",
+        "s": [
+         1,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 949762800,
+        "h": "Manchester United",
+        "a": "Coventry City",
+        "s": [
+         3,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 935589600,
+        "h": "Coventry City",
+        "a": "Manchester United",
+        "s": [
+         1,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 919522800,
+        "h": "Coventry City",
+        "a": "Manchester United",
+        "s": [
+         0,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 905551200,
+        "h": "Manchester United",
+        "a": "Coventry City",
+        "s": [
+         2,
+         0
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796242500,
+        "o": "Newcastle United",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795878000,
+        "o": "Brentford",
+        "gf": 0,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1795636800,
+        "o": "Sporting Clube de Portugal",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795365000,
+        "o": "Liverpool",
+        "gf": 0,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1794155400,
+        "o": "Aston Villa",
+        "gf": 4,
+        "ga": 4,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796155200,
+        "o": "Ipswich Town",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795878000,
+        "o": "Leeds United",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795273200,
+        "o": "Crystal Palace",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793995200,
+        "o": "Everton",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1793458800,
+        "o": "Sunderland",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "England. Premier League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Arsenal",
+        "pj": 13,
+        "g": 9,
+        "p": 1,
+        "n": 3,
+        "bp": 20,
+        "bc": 10,
+        "pts": 30
+       },
+       {
+        "pos": 2,
+        "team": "Manchester City",
+        "pj": 13,
+        "g": 8,
+        "p": 3,
+        "n": 2,
+        "bp": 26,
+        "bc": 16,
+        "pts": 26
+       },
+       {
+        "pos": 3,
+        "team": "Liverpool",
+        "pj": 13,
+        "g": 7,
+        "p": 2,
+        "n": 4,
+        "bp": 21,
+        "bc": 12,
+        "pts": 25
+       },
+       {
+        "pos": 4,
+        "team": "Brighton & Hove Albion",
+        "pj": 13,
+        "g": 7,
+        "p": 4,
+        "n": 2,
+        "bp": 26,
+        "bc": 10,
+        "pts": 23
+       },
+       {
+        "pos": 5,
+        "team": "Bournemouth",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 20,
+        "bc": 15,
+        "pts": 22
+       },
+       {
+        "pos": 6,
+        "team": "Brentford",
+        "pj": 13,
+        "g": 5,
+        "p": 2,
+        "n": 6,
+        "bp": 25,
+        "bc": 12,
+        "pts": 21
+       },
+       {
+        "pos": 7,
+        "team": "Leeds United",
+        "pj": 13,
+        "g": 5,
+        "p": 3,
+        "n": 5,
+        "bp": 17,
+        "bc": 11,
+        "pts": 20
+       },
+       {
+        "pos": 8,
+        "team": "Tottenham Hotspur",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 15,
+        "bc": 12,
+        "pts": 19
+       },
+       {
+        "pos": 9,
+        "team": "Chelsea",
+        "pj": 13,
+        "g": 6,
+        "p": 6,
+        "n": 1,
+        "bp": 24,
+        "bc": 24,
+        "pts": 19
+       },
+       {
+        "pos": 10,
+        "team": "Newcastle United",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 18,
+        "bc": 19,
+        "pts": 19
+       },
+       {
+        "pos": 11,
+        "team": "Hull City",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 17,
+        "bc": 14,
+        "pts": 18
+       },
+       {
+        "pos": 12,
+        "team": "Aston Villa",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 18,
+        "bc": 20,
+        "pts": 18
+       },
+       {
+        "pos": 13,
+        "team": "Everton",
+        "pj": 13,
+        "g": 4,
+        "p": 4,
+        "n": 5,
+        "bp": 14,
+        "bc": 17,
+        "pts": 17
+       },
+       {
+        "pos": 14,
+        "team": "Coventry City",
+        "pj": 13,
+        "g": 5,
+        "p": 8,
+        "n": 0,
+        "bp": 15,
+        "bc": 24,
+        "pts": 15
+       },
+       {
+        "pos": 15,
+        "team": "Nottingham Forest",
+        "pj": 13,
+        "g": 3,
+        "p": 6,
+        "n": 4,
+        "bp": 13,
+        "bc": 18,
+        "pts": 13
+       },
+       {
+        "pos": 16,
+        "team": "Fulham",
+        "pj": 13,
+        "g": 2,
+        "p": 5,
+        "n": 6,
+        "bp": 13,
+        "bc": 16,
+        "pts": 12
+       },
+       {
+        "pos": 17,
+        "team": "Ipswich Town",
+        "pj": 13,
+        "g": 3,
+        "p": 7,
+        "n": 3,
+        "bp": 17,
+        "bc": 26,
+        "pts": 12
+       },
+       {
+        "pos": 18,
+        "team": "Sunderland",
+        "pj": 13,
+        "g": 2,
+        "p": 8,
+        "n": 3,
+        "bp": 9,
+        "bc": 21,
+        "pts": 9
+       },
+       {
+        "pos": 19,
+        "team": "Manchester United",
+        "pj": 13,
+        "g": 1,
+        "p": 7,
+        "n": 5,
+        "bp": 15,
+        "bc": 29,
+        "pts": 8
+       },
+       {
+        "pos": 20,
+        "team": "Crystal Palace",
+        "pj": 13,
+        "g": 2,
+        "p": 10,
+        "n": 1,
+        "bp": 15,
+        "bc": 32,
+        "pts": 7
+       }
+      ],
+      "foot": [
+       "Promotion - Champions League (League stage)",
+       "Promotion - Europa League (League stage)",
+       "Relegation - Championship"
+      ]
+     }
+    },
+    {
+     "tournament": "England. Premier League",
      "home": "Aston Villa",
      "away": "Crystal Palace",
      "start": 1796482800,
@@ -887,9 +1320,9 @@
      "eid": 774999963,
      "tid": 88637,
      "coupon": {
-      "1": "S1E9A",
-      "X": "71E9A",
-      "2": "U1E9A"
+      "1": "JS9UB",
+      "X": "NS9UB",
+      "2": "TS9UB"
      },
      "markets": {
       "dc": {
@@ -1306,439 +1739,6 @@
     },
     {
      "tournament": "England. Premier League",
-     "home": "Manchester United",
-     "away": "Coventry City",
-     "start": 1796482800,
-     "odds": {
-      "1": 1.576,
-      "X": 4.83,
-      "2": 5.75
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/1996.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/2074.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397743105-Manchester-United-Coventry-City",
-     "eid": 774999367,
-     "tid": 88637,
-     "coupon": {
-      "1": "81E9A",
-      "X": "Y1E9A",
-      "2": "91E9A"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.174,
-       "12": 1.221,
-       "X2": 2.557
-      },
-      "ou25": {
-       "o": 1.474,
-       "u": 2.659
-      },
-      "btts": {
-       "y": 1.54,
-       "n": 2.349
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1713709800,
-        "h": "Coventry City",
-        "a": "Manchester United",
-        "s": [
-         3,
-         4
-        ],
-        "t": "England. FA Cup",
-        "hh": false
-       },
-       {
-        "d": 1190832300,
-        "h": "Manchester United",
-        "a": "Coventry City",
-        "s": [
-         0,
-         2
-        ],
-        "t": "England. League Cup",
-        "hh": true
-       },
-       {
-        "d": 987246000,
-        "h": "Manchester United",
-        "a": "Coventry City",
-        "s": [
-         4,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 973350000,
-        "h": "Coventry City",
-        "a": "Manchester United",
-        "s": [
-         1,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 949762800,
-        "h": "Manchester United",
-        "a": "Coventry City",
-        "s": [
-         3,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 935589600,
-        "h": "Coventry City",
-        "a": "Manchester United",
-        "s": [
-         1,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 919522800,
-        "h": "Coventry City",
-        "a": "Manchester United",
-        "s": [
-         0,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 905551200,
-        "h": "Manchester United",
-        "a": "Coventry City",
-        "s": [
-         2,
-         0
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796242500,
-        "o": "Newcastle United",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795878000,
-        "o": "Brentford",
-        "gf": 0,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1795636800,
-        "o": "Sporting Clube de Portugal",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795365000,
-        "o": "Liverpool",
-        "gf": 0,
-        "ga": 4,
-        "dom": false
-       },
-       {
-        "d": 1794155400,
-        "o": "Aston Villa",
-        "gf": 4,
-        "ga": 4,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796155200,
-        "o": "Ipswich Town",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795878000,
-        "o": "Leeds United",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1795273200,
-        "o": "Crystal Palace",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793995200,
-        "o": "Everton",
-        "gf": 1,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1793458800,
-        "o": "Sunderland",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "England. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Arsenal",
-        "pj": 13,
-        "g": 9,
-        "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 10,
-        "pts": 30
-       },
-       {
-        "pos": 2,
-        "team": "Manchester City",
-        "pj": 13,
-        "g": 8,
-        "p": 3,
-        "n": 2,
-        "bp": 26,
-        "bc": 16,
-        "pts": 26
-       },
-       {
-        "pos": 3,
-        "team": "Liverpool",
-        "pj": 13,
-        "g": 7,
-        "p": 2,
-        "n": 4,
-        "bp": 21,
-        "bc": 12,
-        "pts": 25
-       },
-       {
-        "pos": 4,
-        "team": "Brighton & Hove Albion",
-        "pj": 13,
-        "g": 7,
-        "p": 4,
-        "n": 2,
-        "bp": 26,
-        "bc": 10,
-        "pts": 23
-       },
-       {
-        "pos": 5,
-        "team": "Bournemouth",
-        "pj": 13,
-        "g": 6,
-        "p": 3,
-        "n": 4,
-        "bp": 20,
-        "bc": 15,
-        "pts": 22
-       },
-       {
-        "pos": 6,
-        "team": "Brentford",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 25,
-        "bc": 12,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Leeds United",
-        "pj": 13,
-        "g": 5,
-        "p": 3,
-        "n": 5,
-        "bp": 17,
-        "bc": 11,
-        "pts": 20
-       },
-       {
-        "pos": 8,
-        "team": "Tottenham Hotspur",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 19
-       },
-       {
-        "pos": 9,
-        "team": "Chelsea",
-        "pj": 13,
-        "g": 6,
-        "p": 6,
-        "n": 1,
-        "bp": 24,
-        "bc": 24,
-        "pts": 19
-       },
-       {
-        "pos": 10,
-        "team": "Newcastle United",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 18,
-        "bc": 19,
-        "pts": 19
-       },
-       {
-        "pos": 11,
-        "team": "Hull City",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 17,
-        "bc": 14,
-        "pts": 18
-       },
-       {
-        "pos": 12,
-        "team": "Aston Villa",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 18,
-        "bc": 20,
-        "pts": 18
-       },
-       {
-        "pos": 13,
-        "team": "Everton",
-        "pj": 13,
-        "g": 4,
-        "p": 4,
-        "n": 5,
-        "bp": 14,
-        "bc": 17,
-        "pts": 17
-       },
-       {
-        "pos": 14,
-        "team": "Coventry City",
-        "pj": 13,
-        "g": 5,
-        "p": 8,
-        "n": 0,
-        "bp": 15,
-        "bc": 24,
-        "pts": 15
-       },
-       {
-        "pos": 15,
-        "team": "Nottingham Forest",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Fulham",
-        "pj": 13,
-        "g": 2,
-        "p": 5,
-        "n": 6,
-        "bp": 13,
-        "bc": 16,
-        "pts": 12
-       },
-       {
-        "pos": 17,
-        "team": "Ipswich Town",
-        "pj": 13,
-        "g": 3,
-        "p": 7,
-        "n": 3,
-        "bp": 17,
-        "bc": 26,
-        "pts": 12
-       },
-       {
-        "pos": 18,
-        "team": "Sunderland",
-        "pj": 13,
-        "g": 2,
-        "p": 8,
-        "n": 3,
-        "bp": 9,
-        "bc": 21,
-        "pts": 9
-       },
-       {
-        "pos": 19,
-        "team": "Manchester United",
-        "pj": 13,
-        "g": 1,
-        "p": 7,
-        "n": 5,
-        "bp": 15,
-        "bc": 29,
-        "pts": 8
-       },
-       {
-        "pos": 20,
-        "team": "Crystal Palace",
-        "pj": 13,
-        "g": 2,
-        "p": 10,
-        "n": 1,
-        "bp": 15,
-        "bc": 32,
-        "pts": 7
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (League stage)",
-       "Promotion - Europa League (League stage)",
-       "Relegation - Championship"
-      ]
-     }
-    },
-    {
-     "tournament": "England. Premier League",
      "home": "Leeds United",
      "away": "Ipswich Town",
      "start": 1796482800,
@@ -1753,9 +1753,9 @@
      "eid": 775002010,
      "tid": 88637,
      "coupon": {
-      "1": "EAE9A",
-      "X": "4AE9A",
-      "2": "LAE9A"
+      "1": "4T9UB",
+      "X": "NT9UB",
+      "2": "UT9UB"
      },
      "markets": {
       "dc": {
@@ -2176,9 +2176,9 @@
      "away": "Brighton & Hove Albion",
      "start": 1796491800,
      "odds": {
-      "1": 2.928,
-      "X": 3.555,
-      "2": 2.548
+      "1": 3.07,
+      "X": 3.515,
+      "2": 2.467
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/449f7ee435140e62e75fb7268da87d8e.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/2026.png",
@@ -2186,23 +2186,23 @@
      "eid": 774993046,
      "tid": 88637,
      "coupon": {
-      "1": "QAE9A",
-      "X": "RAE9A",
-      "2": "7AE9A"
+      "1": "F79UB",
+      "X": "579UB",
+      "2": "T79UB"
      },
      "markets": {
       "dc": {
-       "1X": 1.579,
-       "12": 1.343,
-       "X2": 1.462
+       "1X": 1.612,
+       "12": 1.349,
+       "X2": 1.428
       },
       "ou25": {
-       "o": 1.867,
-       "u": 2.084
+       "o": 1.92,
+       "u": 2.023
       },
       "btts": {
-       "y": 1.61,
-       "n": 2.2
+       "y": 1.65,
+       "n": 2.132
       }
      },
      "stats": {
@@ -2610,8 +2610,8 @@
      "start": 1796500800,
      "odds": {
       "1": 3.575,
-      "X": 4.05,
-      "2": 2.046
+      "X": 4.065,
+      "2": 2.042
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/d39e5e934e338e9802b4cbe851da4359.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/57060f6368da70fbdfff37cb4b0280a5.png",
@@ -2619,19 +2619,19 @@
      "eid": 775002007,
      "tid": 88637,
      "coupon": {
-      "1": "VAE9A",
-      "X": "XAE9A",
-      "2": "YAE9A"
+      "1": "PU9UB",
+      "X": "XU9UB",
+      "2": "1V9UB"
      },
      "markets": {
       "dc": {
-       "1X": 1.863,
-       "12": 1.284,
+       "1X": 1.865,
+       "12": 1.283,
        "X2": 1.34
       },
       "ou25": {
-       "o": 1.526,
-       "u": 2.505
+       "o": 1.52,
+       "u": 2.52
       },
       "btts": {
        "y": 1.46,
@@ -3052,9 +3052,9 @@
      "eid": 775002013,
      "tid": 88637,
      "coupon": {
-      "1": "1BE9A",
-      "X": "ABE9A",
-      "2": "BBE9A"
+      "1": "CX9UB",
+      "X": "3X9UB",
+      "2": "MX9UB"
      },
      "markets": {
       "dc": {
@@ -3485,9 +3485,9 @@
      "eid": 774992311,
      "tid": 88637,
      "coupon": {
-      "1": "3BE9A",
-      "X": "JBE9A",
-      "2": "KBE9A"
+      "1": "ZX9UB",
+      "X": "289UB",
+      "2": "H89UB"
      },
      "markets": {
       "dc": {
@@ -3918,9 +3918,9 @@
      "eid": 774993638,
      "tid": 88637,
      "coupon": {
-      "1": "QBE9A",
-      "X": "6BE9A",
-      "2": "RBE9A"
+      "1": "S89UB",
+      "X": "Y89UB",
+      "2": "DY9UB"
      },
      "markets": {
       "dc": {
@@ -4337,439 +4337,6 @@
     },
     {
      "tournament": "England. Premier League",
-     "home": "Ipswich Town",
-     "away": "Newcastle United",
-     "start": 1797087600,
-     "odds": {
-      "1": 3.12,
-      "X": 3.9,
-      "2": 2.28
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2050.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/0bf42d98b2c9de5d475be0b765ddb81a.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397893590-Ipswich-Town-Newcastle-United",
-     "eid": 775264334,
-     "tid": 88637,
-     "coupon": {
-      "1": "ZBE9A",
-      "X": "ACE9A",
-      "2": "BCE9A"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.703,
-       "12": 1.3,
-       "X2": 1.418
-      },
-      "ou25": {
-       "o": 1.64,
-       "u": 2.465
-      },
-      "btts": {
-       "y": 1.49,
-       "n": 2.476
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1745665200,
-        "h": "Newcastle United",
-        "a": "Ipswich Town",
-        "s": [
-         3,
-         0
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1734793200,
-        "h": "Ipswich Town",
-        "a": "Newcastle United",
-        "s": [
-         0,
-         4
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1492437600,
-        "h": "Ipswich Town",
-        "a": "Newcastle United",
-        "s": [
-         3,
-         1
-        ],
-        "t": "England. Championship",
-        "hh": true
-       },
-       {
-        "d": 1477144800,
-        "h": "Newcastle United",
-        "a": "Ipswich Town",
-        "s": [
-         3,
-         0
-        ],
-        "t": "England. Championship",
-        "hh": false
-       },
-       {
-        "d": 1272117600,
-        "h": "Newcastle United",
-        "a": "Ipswich Town",
-        "s": [
-         2,
-         2
-        ],
-        "t": "England. Championship",
-        "hh": false
-       },
-       {
-        "d": 1253982600,
-        "h": "Ipswich Town",
-        "a": "Newcastle United",
-        "s": [
-         0,
-         4
-        ],
-        "t": "England. Championship",
-        "hh": true
-       },
-       {
-        "d": 1016290800,
-        "h": "Newcastle United",
-        "a": "Ipswich Town",
-        "s": [
-         2,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1007852400,
-        "h": "Ipswich Town",
-        "a": "Newcastle United",
-        "s": [
-         0,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796155200,
-        "o": "Coventry City",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795887000,
-        "o": "Aston Villa",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795273200,
-        "o": "Tottenham Hotspur",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1794146400,
-        "o": "Bournemouth",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793458800,
-        "o": "Hull City",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796242500,
-        "o": "Manchester United",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795282200,
-        "o": "Arsenal",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794063600,
-        "o": "Fulham",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793649600,
-        "o": "Everton",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1793303100,
-        "o": "Everton",
-        "gf": 1,
-        "ga": 3,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "England. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Arsenal",
-        "pj": 13,
-        "g": 9,
-        "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 10,
-        "pts": 30
-       },
-       {
-        "pos": 2,
-        "team": "Manchester City",
-        "pj": 13,
-        "g": 8,
-        "p": 3,
-        "n": 2,
-        "bp": 26,
-        "bc": 16,
-        "pts": 26
-       },
-       {
-        "pos": 3,
-        "team": "Liverpool",
-        "pj": 13,
-        "g": 7,
-        "p": 2,
-        "n": 4,
-        "bp": 21,
-        "bc": 12,
-        "pts": 25
-       },
-       {
-        "pos": 4,
-        "team": "Brighton & Hove Albion",
-        "pj": 13,
-        "g": 7,
-        "p": 4,
-        "n": 2,
-        "bp": 26,
-        "bc": 10,
-        "pts": 23
-       },
-       {
-        "pos": 5,
-        "team": "Bournemouth",
-        "pj": 13,
-        "g": 6,
-        "p": 3,
-        "n": 4,
-        "bp": 20,
-        "bc": 15,
-        "pts": 22
-       },
-       {
-        "pos": 6,
-        "team": "Brentford",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 25,
-        "bc": 12,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Leeds United",
-        "pj": 13,
-        "g": 5,
-        "p": 3,
-        "n": 5,
-        "bp": 17,
-        "bc": 11,
-        "pts": 20
-       },
-       {
-        "pos": 8,
-        "team": "Tottenham Hotspur",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 19
-       },
-       {
-        "pos": 9,
-        "team": "Chelsea",
-        "pj": 13,
-        "g": 6,
-        "p": 6,
-        "n": 1,
-        "bp": 24,
-        "bc": 24,
-        "pts": 19
-       },
-       {
-        "pos": 10,
-        "team": "Newcastle United",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 18,
-        "bc": 19,
-        "pts": 19
-       },
-       {
-        "pos": 11,
-        "team": "Hull City",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 17,
-        "bc": 14,
-        "pts": 18
-       },
-       {
-        "pos": 12,
-        "team": "Aston Villa",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 18,
-        "bc": 20,
-        "pts": 18
-       },
-       {
-        "pos": 13,
-        "team": "Everton",
-        "pj": 13,
-        "g": 4,
-        "p": 4,
-        "n": 5,
-        "bp": 14,
-        "bc": 17,
-        "pts": 17
-       },
-       {
-        "pos": 14,
-        "team": "Coventry City",
-        "pj": 13,
-        "g": 5,
-        "p": 8,
-        "n": 0,
-        "bp": 15,
-        "bc": 24,
-        "pts": 15
-       },
-       {
-        "pos": 15,
-        "team": "Nottingham Forest",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Fulham",
-        "pj": 13,
-        "g": 2,
-        "p": 5,
-        "n": 6,
-        "bp": 13,
-        "bc": 16,
-        "pts": 12
-       },
-       {
-        "pos": 17,
-        "team": "Ipswich Town",
-        "pj": 13,
-        "g": 3,
-        "p": 7,
-        "n": 3,
-        "bp": 17,
-        "bc": 26,
-        "pts": 12
-       },
-       {
-        "pos": 18,
-        "team": "Sunderland",
-        "pj": 13,
-        "g": 2,
-        "p": 8,
-        "n": 3,
-        "bp": 9,
-        "bc": 21,
-        "pts": 9
-       },
-       {
-        "pos": 19,
-        "team": "Manchester United",
-        "pj": 13,
-        "g": 1,
-        "p": 7,
-        "n": 5,
-        "bp": 15,
-        "bc": 29,
-        "pts": 8
-       },
-       {
-        "pos": 20,
-        "team": "Crystal Palace",
-        "pj": 13,
-        "g": 2,
-        "p": 10,
-        "n": 1,
-        "bp": 15,
-        "bc": 32,
-        "pts": 7
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (League stage)",
-       "Promotion - Europa League (League stage)",
-       "Relegation - Championship"
-      ]
-     }
-    },
-    {
-     "tournament": "England. Premier League",
      "home": "Liverpool",
      "away": "Leeds United",
      "start": 1797087600,
@@ -4784,9 +4351,9 @@
      "eid": 775265480,
      "tid": 88637,
      "coupon": {
-      "1": "HCE9A",
-      "X": "4CE9A",
-      "2": "KCE9A"
+      "1": "7Y9UB",
+      "X": "ZY9UB",
+      "2": "CZ9UB"
      },
      "markets": {
       "dc": {
@@ -5217,9 +4784,9 @@
      "eid": 775265473,
      "tid": 88637,
      "coupon": {
-      "1": "MCE9A",
-      "X": "NCE9A",
-      "2": "PCE9A"
+      "1": "PZ9UB",
+      "X": "SZ9UB",
+      "2": "YZ9UB"
      },
      "markets": {
       "dc": {
@@ -5636,6 +5203,439 @@
     },
     {
      "tournament": "England. Premier League",
+     "home": "Ipswich Town",
+     "away": "Newcastle United",
+     "start": 1797087600,
+     "odds": {
+      "1": 3.12,
+      "X": 3.9,
+      "2": 2.28
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/2050.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/0bf42d98b2c9de5d475be0b765ddb81a.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397893590-Ipswich-Town-Newcastle-United",
+     "eid": 775264334,
+     "tid": 88637,
+     "coupon": {
+      "1": "M99UB",
+      "X": "S99UB",
+      "2": "U99UB"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.703,
+       "12": 1.3,
+       "X2": 1.418
+      },
+      "ou25": {
+       "o": 1.64,
+       "u": 2.465
+      },
+      "btts": {
+       "y": 1.49,
+       "n": 2.476
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1745665200,
+        "h": "Newcastle United",
+        "a": "Ipswich Town",
+        "s": [
+         3,
+         0
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1734793200,
+        "h": "Ipswich Town",
+        "a": "Newcastle United",
+        "s": [
+         0,
+         4
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1492437600,
+        "h": "Ipswich Town",
+        "a": "Newcastle United",
+        "s": [
+         3,
+         1
+        ],
+        "t": "England. Championship",
+        "hh": true
+       },
+       {
+        "d": 1477144800,
+        "h": "Newcastle United",
+        "a": "Ipswich Town",
+        "s": [
+         3,
+         0
+        ],
+        "t": "England. Championship",
+        "hh": false
+       },
+       {
+        "d": 1272117600,
+        "h": "Newcastle United",
+        "a": "Ipswich Town",
+        "s": [
+         2,
+         2
+        ],
+        "t": "England. Championship",
+        "hh": false
+       },
+       {
+        "d": 1253982600,
+        "h": "Ipswich Town",
+        "a": "Newcastle United",
+        "s": [
+         0,
+         4
+        ],
+        "t": "England. Championship",
+        "hh": true
+       },
+       {
+        "d": 1016290800,
+        "h": "Newcastle United",
+        "a": "Ipswich Town",
+        "s": [
+         2,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1007852400,
+        "h": "Ipswich Town",
+        "a": "Newcastle United",
+        "s": [
+         0,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796155200,
+        "o": "Coventry City",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795887000,
+        "o": "Aston Villa",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795273200,
+        "o": "Tottenham Hotspur",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794146400,
+        "o": "Bournemouth",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793458800,
+        "o": "Hull City",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796242500,
+        "o": "Manchester United",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795282200,
+        "o": "Arsenal",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794063600,
+        "o": "Fulham",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793649600,
+        "o": "Everton",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793303100,
+        "o": "Everton",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       }
+      ]
+     },
+     "table": {
+      "title": "England. Premier League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Arsenal",
+        "pj": 13,
+        "g": 9,
+        "p": 1,
+        "n": 3,
+        "bp": 20,
+        "bc": 10,
+        "pts": 30
+       },
+       {
+        "pos": 2,
+        "team": "Manchester City",
+        "pj": 13,
+        "g": 8,
+        "p": 3,
+        "n": 2,
+        "bp": 26,
+        "bc": 16,
+        "pts": 26
+       },
+       {
+        "pos": 3,
+        "team": "Liverpool",
+        "pj": 13,
+        "g": 7,
+        "p": 2,
+        "n": 4,
+        "bp": 21,
+        "bc": 12,
+        "pts": 25
+       },
+       {
+        "pos": 4,
+        "team": "Brighton & Hove Albion",
+        "pj": 13,
+        "g": 7,
+        "p": 4,
+        "n": 2,
+        "bp": 26,
+        "bc": 10,
+        "pts": 23
+       },
+       {
+        "pos": 5,
+        "team": "Bournemouth",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 20,
+        "bc": 15,
+        "pts": 22
+       },
+       {
+        "pos": 6,
+        "team": "Brentford",
+        "pj": 13,
+        "g": 5,
+        "p": 2,
+        "n": 6,
+        "bp": 25,
+        "bc": 12,
+        "pts": 21
+       },
+       {
+        "pos": 7,
+        "team": "Leeds United",
+        "pj": 13,
+        "g": 5,
+        "p": 3,
+        "n": 5,
+        "bp": 17,
+        "bc": 11,
+        "pts": 20
+       },
+       {
+        "pos": 8,
+        "team": "Tottenham Hotspur",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 15,
+        "bc": 12,
+        "pts": 19
+       },
+       {
+        "pos": 9,
+        "team": "Chelsea",
+        "pj": 13,
+        "g": 6,
+        "p": 6,
+        "n": 1,
+        "bp": 24,
+        "bc": 24,
+        "pts": 19
+       },
+       {
+        "pos": 10,
+        "team": "Newcastle United",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 18,
+        "bc": 19,
+        "pts": 19
+       },
+       {
+        "pos": 11,
+        "team": "Hull City",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 17,
+        "bc": 14,
+        "pts": 18
+       },
+       {
+        "pos": 12,
+        "team": "Aston Villa",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 18,
+        "bc": 20,
+        "pts": 18
+       },
+       {
+        "pos": 13,
+        "team": "Everton",
+        "pj": 13,
+        "g": 4,
+        "p": 4,
+        "n": 5,
+        "bp": 14,
+        "bc": 17,
+        "pts": 17
+       },
+       {
+        "pos": 14,
+        "team": "Coventry City",
+        "pj": 13,
+        "g": 5,
+        "p": 8,
+        "n": 0,
+        "bp": 15,
+        "bc": 24,
+        "pts": 15
+       },
+       {
+        "pos": 15,
+        "team": "Nottingham Forest",
+        "pj": 13,
+        "g": 3,
+        "p": 6,
+        "n": 4,
+        "bp": 13,
+        "bc": 18,
+        "pts": 13
+       },
+       {
+        "pos": 16,
+        "team": "Fulham",
+        "pj": 13,
+        "g": 2,
+        "p": 5,
+        "n": 6,
+        "bp": 13,
+        "bc": 16,
+        "pts": 12
+       },
+       {
+        "pos": 17,
+        "team": "Ipswich Town",
+        "pj": 13,
+        "g": 3,
+        "p": 7,
+        "n": 3,
+        "bp": 17,
+        "bc": 26,
+        "pts": 12
+       },
+       {
+        "pos": 18,
+        "team": "Sunderland",
+        "pj": 13,
+        "g": 2,
+        "p": 8,
+        "n": 3,
+        "bp": 9,
+        "bc": 21,
+        "pts": 9
+       },
+       {
+        "pos": 19,
+        "team": "Manchester United",
+        "pj": 13,
+        "g": 1,
+        "p": 7,
+        "n": 5,
+        "bp": 15,
+        "bc": 29,
+        "pts": 8
+       },
+       {
+        "pos": 20,
+        "team": "Crystal Palace",
+        "pj": 13,
+        "g": 2,
+        "p": 10,
+        "n": 1,
+        "bp": 15,
+        "bc": 32,
+        "pts": 7
+       }
+      ],
+      "foot": [
+       "Promotion - Champions League (League stage)",
+       "Promotion - Europa League (League stage)",
+       "Relegation - Championship"
+      ]
+     }
+    },
+    {
+     "tournament": "England. Premier League",
      "home": "Manchester City",
      "away": "Chelsea",
      "start": 1797096600,
@@ -5650,9 +5650,9 @@
      "eid": 775273708,
      "tid": 88637,
      "coupon": {
-      "1": "RCE9A",
-      "X": "7CE9A",
-      "2": "XCE9A"
+      "1": "2B1VB",
+      "X": "LB1VB",
+      "2": "RB1VB"
      },
      "markets": {
       "dc": {
@@ -6069,439 +6069,6 @@
     },
     {
      "tournament": "England. Premier League",
-     "home": "Brighton & Hove Albion",
-     "away": "Everton",
-     "start": 1797170400,
-     "odds": {
-      "1": 1.685,
-      "X": 4.26,
-      "2": 5.34
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2026.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/1992.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397893608-Brighton-&-Hove-Albion-Everton",
-     "eid": 775273711,
-     "tid": 88637,
-     "coupon": {
-      "1": "ZCE9A",
-      "X": "12E9A",
-      "2": "B2E9A"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.193,
-       "12": 1.264,
-       "X2": 2.314
-      },
-      "ou25": {
-       "o": 1.773,
-       "u": 2.216
-      },
-      "btts": {
-       "y": 1.7,
-       "n": 2.054
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1769871600,
-        "h": "Brighton & Hove Albion",
-        "a": "Everton",
-        "s": [
-         1,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1756040400,
-        "h": "Everton",
-        "a": "Brighton & Hove Albion",
-        "s": [
-         2,
-         0
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1737817200,
-        "h": "Brighton & Hove Albion",
-        "a": "Everton",
-        "s": [
-         0,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1723903200,
-        "h": "Everton",
-        "a": "Brighton & Hove Albion",
-        "s": [
-         0,
-         3
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1708786800,
-        "h": "Brighton & Hove Albion",
-        "a": "Everton",
-        "s": [
-         1,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1699110000,
-        "h": "Everton",
-        "a": "Brighton & Hove Albion",
-        "s": [
-         1,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1683563400,
-        "h": "Brighton & Hove Albion",
-        "a": "Everton",
-        "s": [
-         1,
-         5
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1672775100,
-        "h": "Everton",
-        "a": "Brighton & Hove Albion",
-        "s": [
-         1,
-         4
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796242500,
-        "o": "Bournemouth",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795715100,
-        "o": "CS Universitatea Craiova",
-        "gf": 4,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795356000,
-        "o": "Hull City",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1794146400,
-        "o": "Brentford",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793908800,
-        "o": "Getafe",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796242500,
-        "o": "Aston Villa",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795953600,
-        "o": "Liverpool",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795464000,
-        "o": "Brentford",
-        "gf": 0,
-        "ga": 4,
-        "dom": false
-       },
-       {
-        "d": 1793995200,
-        "o": "Coventry City",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1793649600,
-        "o": "Newcastle United",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "England. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Arsenal",
-        "pj": 13,
-        "g": 9,
-        "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 10,
-        "pts": 30
-       },
-       {
-        "pos": 2,
-        "team": "Manchester City",
-        "pj": 13,
-        "g": 8,
-        "p": 3,
-        "n": 2,
-        "bp": 26,
-        "bc": 16,
-        "pts": 26
-       },
-       {
-        "pos": 3,
-        "team": "Liverpool",
-        "pj": 13,
-        "g": 7,
-        "p": 2,
-        "n": 4,
-        "bp": 21,
-        "bc": 12,
-        "pts": 25
-       },
-       {
-        "pos": 4,
-        "team": "Brighton & Hove Albion",
-        "pj": 13,
-        "g": 7,
-        "p": 4,
-        "n": 2,
-        "bp": 26,
-        "bc": 10,
-        "pts": 23
-       },
-       {
-        "pos": 5,
-        "team": "Bournemouth",
-        "pj": 13,
-        "g": 6,
-        "p": 3,
-        "n": 4,
-        "bp": 20,
-        "bc": 15,
-        "pts": 22
-       },
-       {
-        "pos": 6,
-        "team": "Brentford",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 25,
-        "bc": 12,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Leeds United",
-        "pj": 13,
-        "g": 5,
-        "p": 3,
-        "n": 5,
-        "bp": 17,
-        "bc": 11,
-        "pts": 20
-       },
-       {
-        "pos": 8,
-        "team": "Tottenham Hotspur",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 19
-       },
-       {
-        "pos": 9,
-        "team": "Chelsea",
-        "pj": 13,
-        "g": 6,
-        "p": 6,
-        "n": 1,
-        "bp": 24,
-        "bc": 24,
-        "pts": 19
-       },
-       {
-        "pos": 10,
-        "team": "Newcastle United",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 18,
-        "bc": 19,
-        "pts": 19
-       },
-       {
-        "pos": 11,
-        "team": "Hull City",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 17,
-        "bc": 14,
-        "pts": 18
-       },
-       {
-        "pos": 12,
-        "team": "Aston Villa",
-        "pj": 13,
-        "g": 4,
-        "p": 3,
-        "n": 6,
-        "bp": 18,
-        "bc": 20,
-        "pts": 18
-       },
-       {
-        "pos": 13,
-        "team": "Everton",
-        "pj": 13,
-        "g": 4,
-        "p": 4,
-        "n": 5,
-        "bp": 14,
-        "bc": 17,
-        "pts": 17
-       },
-       {
-        "pos": 14,
-        "team": "Coventry City",
-        "pj": 13,
-        "g": 5,
-        "p": 8,
-        "n": 0,
-        "bp": 15,
-        "bc": 24,
-        "pts": 15
-       },
-       {
-        "pos": 15,
-        "team": "Nottingham Forest",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Fulham",
-        "pj": 13,
-        "g": 2,
-        "p": 5,
-        "n": 6,
-        "bp": 13,
-        "bc": 16,
-        "pts": 12
-       },
-       {
-        "pos": 17,
-        "team": "Ipswich Town",
-        "pj": 13,
-        "g": 3,
-        "p": 7,
-        "n": 3,
-        "bp": 17,
-        "bc": 26,
-        "pts": 12
-       },
-       {
-        "pos": 18,
-        "team": "Sunderland",
-        "pj": 13,
-        "g": 2,
-        "p": 8,
-        "n": 3,
-        "bp": 9,
-        "bc": 21,
-        "pts": 9
-       },
-       {
-        "pos": 19,
-        "team": "Manchester United",
-        "pj": 13,
-        "g": 1,
-        "p": 7,
-        "n": 5,
-        "bp": 15,
-        "bc": 29,
-        "pts": 8
-       },
-       {
-        "pos": 20,
-        "team": "Crystal Palace",
-        "pj": 13,
-        "g": 2,
-        "p": 10,
-        "n": 1,
-        "bp": 15,
-        "bc": 32,
-        "pts": 7
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (League stage)",
-       "Promotion - Europa League (League stage)",
-       "Relegation - Championship"
-      ]
-     }
-    },
-    {
-     "tournament": "England. Premier League",
      "home": "Sunderland",
      "away": "Nottingham Forest",
      "start": 1797170400,
@@ -6516,9 +6083,9 @@
      "eid": 775265476,
      "tid": 88637,
      "coupon": {
-      "1": "F2E9A",
-      "X": "32E9A",
-      "2": "H2E9A"
+      "1": "C21VB",
+      "X": "321VB",
+      "2": "G21VB"
      },
      "markets": {
       "dc": {
@@ -6949,9 +6516,9 @@
      "eid": 775267965,
      "tid": 88637,
      "coupon": {
-      "1": "L2E9A",
-      "X": "52E9A",
-      "2": "62E9A"
+      "1": "BD1VB",
+      "X": "GD1VB",
+      "2": "MD1VB"
      },
      "markets": {
       "dc": {
@@ -7368,6 +6935,439 @@
     },
     {
      "tournament": "England. Premier League",
+     "home": "Brighton & Hove Albion",
+     "away": "Everton",
+     "start": 1797170400,
+     "odds": {
+      "1": 1.685,
+      "X": 4.26,
+      "2": 5.34
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/2026.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/1992.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/88637-England-Premier-League/397893608-Brighton-&-Hove-Albion-Everton",
+     "eid": 775273711,
+     "tid": 88637,
+     "coupon": {
+      "1": "CE1VB",
+      "X": "GE1VB",
+      "2": "6E1VB"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.193,
+       "12": 1.264,
+       "X2": 2.314
+      },
+      "ou25": {
+       "o": 1.773,
+       "u": 2.216
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.054
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1769871600,
+        "h": "Brighton & Hove Albion",
+        "a": "Everton",
+        "s": [
+         1,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1756040400,
+        "h": "Everton",
+        "a": "Brighton & Hove Albion",
+        "s": [
+         2,
+         0
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1737817200,
+        "h": "Brighton & Hove Albion",
+        "a": "Everton",
+        "s": [
+         0,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1723903200,
+        "h": "Everton",
+        "a": "Brighton & Hove Albion",
+        "s": [
+         0,
+         3
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1708786800,
+        "h": "Brighton & Hove Albion",
+        "a": "Everton",
+        "s": [
+         1,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1699110000,
+        "h": "Everton",
+        "a": "Brighton & Hove Albion",
+        "s": [
+         1,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1683563400,
+        "h": "Brighton & Hove Albion",
+        "a": "Everton",
+        "s": [
+         1,
+         5
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1672775100,
+        "h": "Everton",
+        "a": "Brighton & Hove Albion",
+        "s": [
+         1,
+         4
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796242500,
+        "o": "Bournemouth",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795715100,
+        "o": "CS Universitatea Craiova",
+        "gf": 4,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795356000,
+        "o": "Hull City",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794146400,
+        "o": "Brentford",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793908800,
+        "o": "Getafe",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796242500,
+        "o": "Aston Villa",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795953600,
+        "o": "Liverpool",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795464000,
+        "o": "Brentford",
+        "gf": 0,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1793995200,
+        "o": "Coventry City",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793649600,
+        "o": "Newcastle United",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       }
+      ]
+     },
+     "table": {
+      "title": "England. Premier League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Arsenal",
+        "pj": 13,
+        "g": 9,
+        "p": 1,
+        "n": 3,
+        "bp": 20,
+        "bc": 10,
+        "pts": 30
+       },
+       {
+        "pos": 2,
+        "team": "Manchester City",
+        "pj": 13,
+        "g": 8,
+        "p": 3,
+        "n": 2,
+        "bp": 26,
+        "bc": 16,
+        "pts": 26
+       },
+       {
+        "pos": 3,
+        "team": "Liverpool",
+        "pj": 13,
+        "g": 7,
+        "p": 2,
+        "n": 4,
+        "bp": 21,
+        "bc": 12,
+        "pts": 25
+       },
+       {
+        "pos": 4,
+        "team": "Brighton & Hove Albion",
+        "pj": 13,
+        "g": 7,
+        "p": 4,
+        "n": 2,
+        "bp": 26,
+        "bc": 10,
+        "pts": 23
+       },
+       {
+        "pos": 5,
+        "team": "Bournemouth",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 20,
+        "bc": 15,
+        "pts": 22
+       },
+       {
+        "pos": 6,
+        "team": "Brentford",
+        "pj": 13,
+        "g": 5,
+        "p": 2,
+        "n": 6,
+        "bp": 25,
+        "bc": 12,
+        "pts": 21
+       },
+       {
+        "pos": 7,
+        "team": "Leeds United",
+        "pj": 13,
+        "g": 5,
+        "p": 3,
+        "n": 5,
+        "bp": 17,
+        "bc": 11,
+        "pts": 20
+       },
+       {
+        "pos": 8,
+        "team": "Tottenham Hotspur",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 15,
+        "bc": 12,
+        "pts": 19
+       },
+       {
+        "pos": 9,
+        "team": "Chelsea",
+        "pj": 13,
+        "g": 6,
+        "p": 6,
+        "n": 1,
+        "bp": 24,
+        "bc": 24,
+        "pts": 19
+       },
+       {
+        "pos": 10,
+        "team": "Newcastle United",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 18,
+        "bc": 19,
+        "pts": 19
+       },
+       {
+        "pos": 11,
+        "team": "Hull City",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 17,
+        "bc": 14,
+        "pts": 18
+       },
+       {
+        "pos": 12,
+        "team": "Aston Villa",
+        "pj": 13,
+        "g": 4,
+        "p": 3,
+        "n": 6,
+        "bp": 18,
+        "bc": 20,
+        "pts": 18
+       },
+       {
+        "pos": 13,
+        "team": "Everton",
+        "pj": 13,
+        "g": 4,
+        "p": 4,
+        "n": 5,
+        "bp": 14,
+        "bc": 17,
+        "pts": 17
+       },
+       {
+        "pos": 14,
+        "team": "Coventry City",
+        "pj": 13,
+        "g": 5,
+        "p": 8,
+        "n": 0,
+        "bp": 15,
+        "bc": 24,
+        "pts": 15
+       },
+       {
+        "pos": 15,
+        "team": "Nottingham Forest",
+        "pj": 13,
+        "g": 3,
+        "p": 6,
+        "n": 4,
+        "bp": 13,
+        "bc": 18,
+        "pts": 13
+       },
+       {
+        "pos": 16,
+        "team": "Fulham",
+        "pj": 13,
+        "g": 2,
+        "p": 5,
+        "n": 6,
+        "bp": 13,
+        "bc": 16,
+        "pts": 12
+       },
+       {
+        "pos": 17,
+        "team": "Ipswich Town",
+        "pj": 13,
+        "g": 3,
+        "p": 7,
+        "n": 3,
+        "bp": 17,
+        "bc": 26,
+        "pts": 12
+       },
+       {
+        "pos": 18,
+        "team": "Sunderland",
+        "pj": 13,
+        "g": 2,
+        "p": 8,
+        "n": 3,
+        "bp": 9,
+        "bc": 21,
+        "pts": 9
+       },
+       {
+        "pos": 19,
+        "team": "Manchester United",
+        "pj": 13,
+        "g": 1,
+        "p": 7,
+        "n": 5,
+        "bp": 15,
+        "bc": 29,
+        "pts": 8
+       },
+       {
+        "pos": 20,
+        "team": "Crystal Palace",
+        "pj": 13,
+        "g": 2,
+        "p": 10,
+        "n": 1,
+        "bp": 15,
+        "bc": 32,
+        "pts": 7
+       }
+      ],
+      "foot": [
+       "Promotion - Champions League (League stage)",
+       "Promotion - Europa League (League stage)",
+       "Relegation - Championship"
+      ]
+     }
+    },
+    {
+     "tournament": "England. Premier League",
      "home": "Coventry City",
      "away": "Aston Villa",
      "start": 1797179400,
@@ -7382,9 +7382,9 @@
      "eid": 775273705,
      "tid": 88637,
      "coupon": {
-      "1": "72E9A",
-      "X": "X2E9A",
-      "2": "82E9A"
+      "1": "SH1VB",
+      "X": "ZH1VB",
+      "2": "3J1VB"
      },
      "markets": {
       "dc": {
@@ -7815,9 +7815,9 @@
      "eid": 775263243,
      "tid": 88637,
      "coupon": {
-      "1": "92E9A",
-      "X": "BDE9A",
-      "2": "DDE9A"
+      "1": "JL1VB",
+      "X": "ML1VB",
+      "2": "TL1VB"
      },
      "markets": {
       "dc": {
@@ -8248,9 +8248,9 @@
      "eid": 775276293,
      "tid": 88637,
      "coupon": {
-      "1": "QDE9A",
-      "X": "SDE9A",
-      "2": "TDE9A"
+      "1": "GM1VB",
+      "X": "NM1VB",
+      "2": "VM1VB"
      },
      "markets": {
       "dc": {
