@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:36:15+00:00",
+ "updated": "2026-12-05T18:32:50+00:00",
  "backfilled": [
   1706694,
   2905343,
@@ -12,20 +12,6 @@
   2582178
  ],
  "matches": [
-  {
-   "id": 666948004,
-   "tid": 27371,
-   "tname": "Ghana. Premier League",
-   "home": "Bechem United",
-   "away": "Nations",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1761923700,
-   "group": "liga"
-  },
   {
    "id": 667264460,
    "tid": 27371,
@@ -4602,6 +4588,48 @@
    ],
    "detail": "2:0 (0:0,2:0)",
    "start": 1795359600,
+   "group": "liga"
+  },
+  {
+   "id": 776993151,
+   "tid": 27371,
+   "tname": "Ghana. Premier League",
+   "home": "Aduana",
+   "away": "Dreams",
+   "score": [
+    2,
+    1
+   ],
+   "detail": "2:1 (1:1,1:0)",
+   "start": 1796482800,
+   "group": "liga"
+  },
+  {
+   "id": 776993204,
+   "tid": 27371,
+   "tname": "Ghana. Premier League",
+   "home": "Young Apostles",
+   "away": "Bibiani Gold Stars",
+   "score": [
+    0,
+    0
+   ],
+   "detail": "0:0 (0:0,0:0)",
+   "start": 1796482800,
+   "group": "liga"
+  },
+  {
+   "id": 776993201,
+   "tid": 27371,
+   "tname": "Ghana. Premier League",
+   "home": "Swedru All Blacks",
+   "away": "Bechem United",
+   "score": [
+    2,
+    0
+   ],
+   "detail": "2:0 (1:0,1:0)",
+   "start": 1796482800,
    "group": "liga"
   }
  ]
