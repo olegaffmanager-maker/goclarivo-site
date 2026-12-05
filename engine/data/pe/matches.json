@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:49:48+00:00",
+ "updated": "2026-12-05T08:29:25+00:00",
  "groups": [
   {
    "key": "liga",
@@ -8,130 +8,137 @@
     {
      "tournament": "Perú. Liga 1",
      "home": "Club Universitario de Deportes",
-     "away": "Sport Huancayo",
-     "start": 1796434200,
+     "away": "Alianza Lima",
+     "start": 1796770800,
      "odds": {
-      "1": 1.55,
-      "X": 4.0,
-      "2": 5.44
+      "1": 1.98,
+      "X": 3.34,
+      "2": 3.64
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/181f4ec0d7f6b90c01644d6768833e3a.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/397949808-Club-Universitario-de-Deportes-Sport-Huancayo",
-     "eid": 775367123,
+     "img2": "https://nimblecd.com/sfiles/logo_teams/11461.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/398846739-Club-Universitario-de-Deportes-Alianza-Lima",
+     "eid": 776873305,
      "tid": 2892390,
      "coupon": {
-      "1": "FQ85C",
-      "X": "5Q85C",
-      "2": "YQ85C"
+      "1": "DKEF2",
+      "X": "9KEF2",
+      "2": "TLEF2"
      },
      "markets": {
       "dc": {
-       "1X": 1.107,
-       "12": 1.197,
-       "X2": 2.32
+       "1X": 1.24,
+       "12": 1.28,
+       "X2": 1.74
       },
       "ou25": {
-       "o": 1.8,
-       "u": 1.93
+       "o": 2.09,
+       "u": 1.68
       },
       "btts": {
-       "y": 1.84,
-       "n": 1.864
+       "y": 1.87,
+       "n": 1.833
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1795982400,
-        "h": "Sport Huancayo",
+        "d": 1789261200,
+        "h": "Alianza Lima",
         "a": "Club Universitario de Deportes",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Perú. Liga 1 - Clausura",
+        "hh": false
+       },
+       {
+        "d": 1775350800,
+        "h": "Club Universitario de Deportes",
+        "a": "Alianza Lima",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Perú. Liga 1 - Apertura",
+        "hh": true
+       },
+       {
+        "d": 1756074600,
+        "h": "Club Universitario de Deportes",
+        "a": "Alianza Lima",
         "s": [
          0,
          0
+        ],
+        "t": "Perú. Liga 1 - Clausura",
+        "hh": true
+       },
+       {
+        "d": 1743886800,
+        "h": "Alianza Lima",
+        "a": "Club Universitario de Deportes",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Perú. Liga 1 - Apertura",
+        "hh": false
+       },
+       {
+        "d": 1722043800,
+        "h": "Club Universitario de Deportes",
+        "a": "Alianza Lima",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Perú. Liga 1 - Clausura",
+        "hh": true
+       },
+       {
+        "d": 1707613200,
+        "h": "Alianza Lima",
+        "a": "Club Universitario de Deportes",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Perú. Liga 1 - Apertura",
+        "hh": false
+       },
+       {
+        "d": 1699491600,
+        "h": "Alianza Lima",
+        "a": "Club Universitario de Deportes",
+        "s": [
+         0,
+         2
         ],
         "t": "Perú. Liga 1 - Play-off",
         "hh": false
        },
        {
-        "d": 1795377600,
-        "h": "Sport Huancayo",
-        "a": "Club Universitario de Deportes",
-        "s": [
-         4,
-         1
-        ],
-        "t": "Perú. Liga 1 - Clausura",
-        "hh": false
-       },
-       {
-        "d": 1780189200,
+        "d": 1699146000,
         "h": "Club Universitario de Deportes",
-        "a": "Sport Huancayo",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Perú. Liga 1 - Apertura",
-        "hh": true
-       },
-       {
-        "d": 1755450000,
-        "h": "Sport Huancayo",
-        "a": "Club Universitario de Deportes",
+        "a": "Alianza Lima",
         "s": [
          1,
          1
         ],
-        "t": "Perú. Liga 1 - Clausura",
-        "hh": false
-       },
-       {
-        "d": 1743210000,
-        "h": "Club Universitario de Deportes",
-        "a": "Sport Huancayo",
-        "s": [
-         3,
-         1
-        ],
-        "t": "Perú. Liga 1 - Apertura",
-        "hh": true
-       },
-       {
-        "d": 1723407300,
-        "h": "Sport Huancayo",
-        "a": "Club Universitario de Deportes",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Perú. Liga 1 - Clausura",
-        "hh": false
-       },
-       {
-        "d": 1709343000,
-        "h": "Club Universitario de Deportes",
-        "a": "Sport Huancayo",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Perú. Liga 1 - Apertura",
-        "hh": true
-       },
-       {
-        "d": 1698609600,
-        "h": "Club Universitario de Deportes",
-        "a": "Sport Huancayo",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Perú. Liga 1 - Clausura",
+        "t": "Perú. Liga 1 - Play-off",
         "hh": true
        }
       ],
       "f1": [
+       {
+        "d": 1796434200,
+        "o": "Sport Huancayo",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
        {
         "d": 1795982400,
         "o": "Sport Huancayo",
@@ -159,49 +166,42 @@
         "gf": 2,
         "ga": 2,
         "dom": true
-       },
-       {
-        "d": 1793565000,
-        "o": "Atlético Grau",
-        "gf": 3,
-        "ga": 1,
-        "dom": false
        }
       ],
       "f2": [
        {
-        "d": 1795982400,
-        "o": "Club Universitario de Deportes",
-        "gf": 0,
+        "d": 1795293000,
+        "o": "Cajamarca FC",
+        "gf": 5,
         "ga": 0,
         "dom": true
        },
        {
-        "d": 1795377600,
-        "o": "Club Universitario de Deportes",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794101400,
-        "o": "Cienciano",
-        "gf": 2,
+        "d": 1794160800,
+        "o": "Deportivo Los Chankas",
+        "gf": 1,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1793635200,
-        "o": "Melgar",
-        "gf": 2,
+        "d": 1793754000,
+        "o": "Cienciano",
+        "gf": 1,
         "ga": 0,
         "dom": true
        },
        {
-        "d": 1793131200,
-        "o": "Juan Pablo II",
-        "gf": 0,
-        "ga": 2,
+        "d": 1793305800,
+        "o": "Sporting Cristal",
+        "gf": 2,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1792952100,
+        "o": "Deportivo Moquegua",
+        "gf": 1,
+        "ga": 0,
         "dom": false
        }
       ]
@@ -229,9 +229,9 @@
      "eid": 773542009,
      "tid": 125983,
      "coupon": {
-      "1": "MAY5C",
-      "X": "1BY5C",
-      "2": "LBY5C"
+      "1": "13FF2",
+      "X": "G3FF2",
+      "2": "X3FF2"
      },
      "markets": {
       "dc": {
