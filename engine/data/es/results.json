@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:32:19+00:00",
+ "updated": "2026-12-06T00:43:04+00:00",
  "backfilled": [
   127733,
   1706694,
@@ -11,34 +11,6 @@
   2582178
  ],
  "matches": [
-  {
-   "id": 667017848,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "Getafe",
-   "away": "Girona FC",
-   "score": [
-    2,
-    1
-   ],
-   "detail": "2:1 (0:0,2:1)",
-   "start": 1761940800,
-   "group": "liga"
-  },
-  {
-   "id": 667022344,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "AC Alcorcón",
-   "away": "Sevilla Atlético",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1761941700,
-   "group": "liga"
-  },
   {
    "id": 667212842,
    "tid": 127733,
@@ -17439,6 +17411,34 @@
    ],
    "detail": "2:1 (1:0,1:1)",
    "start": 1796482800,
+   "group": "liga"
+  },
+  {
+   "id": 777044711,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "score": [
+    3,
+    1
+   ],
+   "detail": "3:1 (0:0,3:1)",
+   "start": 1796491800,
+   "group": "liga"
+  },
+  {
+   "id": 777088405,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "FC Barcelona",
+   "away": "Celta de Vigo",
+   "score": [
+    4,
+    1
+   ],
+   "detail": "4:1 (1:0,3:1)",
+   "start": 1796500800,
    "group": "liga"
   }
  ]

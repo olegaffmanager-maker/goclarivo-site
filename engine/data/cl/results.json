@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:28:16+00:00",
+ "updated": "2026-12-06T00:36:42+00:00",
  "backfilled": [
   28298,
   1706694,
@@ -9,20 +9,6 @@
   2582178
  ],
  "matches": [
-  {
-   "id": 667024028,
-   "tid": 28298,
-   "tname": "Chile. Primera Division",
-   "home": "Deportes Iquique",
-   "away": "Deportes La Serena",
-   "score": [
-    1,
-    2
-   ],
-   "detail": "1:2 (0:1,1:1)",
-   "start": 1761942600,
-   "group": "liga"
-  },
   {
    "id": 667359961,
    "tid": 28298,
@@ -4095,6 +4081,62 @@
    ],
    "detail": "2:0 (1:0,1:0)",
    "start": 1795995000,
+   "group": "liga"
+  },
+  {
+   "id": 777104107,
+   "tid": 28298,
+   "tname": "Chile. Primera Division",
+   "home": "Huachipato",
+   "away": "FC Nublense",
+   "score": [
+    1,
+    1
+   ],
+   "detail": "1:1 (0:0,1:1)",
+   "start": 1796504400,
+   "group": "liga"
+  },
+  {
+   "id": 777104098,
+   "tid": 28298,
+   "tname": "Chile. Primera Division",
+   "home": "Deportes Limache",
+   "away": "Club Deportes Concepcion",
+   "score": [
+    1,
+    0
+   ],
+   "detail": "1:0 (0:0,1:0)",
+   "start": 1796504400,
+   "group": "liga"
+  },
+  {
+   "id": 777104113,
+   "tid": 28298,
+   "tname": "Chile. Primera Division",
+   "home": "Palestino",
+   "away": "Everton de Vina del Mar",
+   "score": [
+    0,
+    3
+   ],
+   "detail": "0:3 (0:1,0:2)",
+   "start": 1796504400,
+   "group": "liga"
+  },
+  {
+   "id": 777104119,
+   "tid": 28298,
+   "tname": "Chile. Primera Division",
+   "home": "Deportes La Serena",
+   "away": "Audax Italiano",
+   "score": [
+    0,
+    0
+   ],
+   "detail": "0:0 (0:0,0:0)",
+   "start": 1796504400,
    "group": "liga"
   }
  ]
