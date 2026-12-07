@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:57:16+00:00",
+ "updated": "2026-12-07T23:17:03+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,35 +7,37 @@
    "matches": [
     {
      "tournament": "México. Liga MX",
-     "home": "Guadalajara",
-     "away": "Cruz Azul",
-     "start": 1797202800,
+     "home": "Cruz Azul",
+     "away": "Guadalajara",
+     "start": 1796871600,
      "odds": {
-      "1": 2.12,
-      "X": 3.2,
-      "2": 3.88
+      "1": 2.45,
+      "X": 2.99,
+      "2": 2.97
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/8e41fcba66e9b6b895099f8668af25d0.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2306111-Mexico-Liga-MX/399200835-Guadalajara-Cruz-Azul",
-     "eid": 777519793,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/8e41fcba66e9b6b895099f8668af25d0.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2306111-Mexico-Liga-MX/399220623-Cruz-Azul-Guadalajara",
+     "eid": 777571102,
      "tid": 2306111,
      "coupon": {
-      "2": "7XMT3"
+      "1": "ASFEH",
+      "X": "HSFEH",
+      "2": "TSFEH"
      },
      "markets": {
       "dc": {
-       "1X": 1.26,
-       "12": 1.35,
-       "X2": 1.73
+       "1X": 1.35,
+       "12": 1.333,
+       "X2": 1.49
       },
       "ou25": {
-       "o": 1.88,
-       "u": 1.92
+       "o": 2.03,
+       "u": 1.72
       },
       "btts": {
-       "y": 1.71,
-       "n": 2.04
+       "y": 1.76,
+       "n": 1.956
       }
      },
      "stats": {
@@ -49,7 +51,7 @@
          0
         ],
         "t": "México. Liga MX",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1778980020,
@@ -60,7 +62,7 @@
          2
         ],
         "t": "México. Liga MX (Play-off)",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1778724000,
@@ -71,7 +73,7 @@
          2
         ],
         "t": "México. Liga MX (Play-off)",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1771729500,
@@ -82,7 +84,7 @@
          1
         ],
         "t": "México. Liga MX",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1764550800,
@@ -93,7 +95,7 @@
          2
         ],
         "t": "México. Liga MX (Play-off)",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1764295620,
@@ -104,7 +106,7 @@
          0
         ],
         "t": "México. Liga MX (Play-off)",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1756602420,
@@ -115,7 +117,7 @@
          2
         ],
         "t": "México. Liga MX",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1743303900,
@@ -126,47 +128,10 @@
          1
         ],
         "t": "México. Liga MX",
-        "hh": true
+        "hh": false
        }
       ],
       "f1": [
-       {
-        "d": 1796609220,
-        "o": "FC Monterrey",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796353200,
-        "o": "FC Monterrey",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796000820,
-        "o": "Pachuca FC",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795741200,
-        "o": "Pachuca FC",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795388820,
-        "o": "Cruz Azul",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
        {
         "d": 1796526000,
         "o": "FC Toluca",
@@ -201,6 +166,43 @@
         "gf": 0,
         "ga": 1,
         "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796609220,
+        "o": "FC Monterrey",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1796353200,
+        "o": "FC Monterrey",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796000820,
+        "o": "Pachuca FC",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795741200,
+        "o": "Pachuca FC",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795388820,
+        "o": "Cruz Azul",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
        }
       ]
      }
