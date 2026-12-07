@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:42:43+00:00",
+ "updated": "2026-12-07T09:01:08+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,13 +7,182 @@
    "matches": [
     {
      "tournament": "Bolivia. Primera División",
+     "home": "Nacional Potosí",
+     "away": "San Antonio Bulo Bulo",
+     "start": 1796684400,
+     "odds": {
+      "1": 1.13,
+      "X": 6.75,
+      "2": 11.7
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/51069.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/7f29d24ee81612147b8ff842c2eb2852.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398722291-Nacional-Potosi-San-Antonio-Bulo-Bulo",
+     "eid": 776643905,
+     "tid": 2869549,
+     "coupon": {
+      "1": "CMRT3",
+      "X": "KMRT3",
+      "2": "TMRT3"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.04,
+       "12": 1.032,
+       "X2": 4.3
+      },
+      "ou25": {
+       "o": 1.17,
+       "u": 3.98
+      },
+      "btts": {
+       "y": 1.55,
+       "n": 2.27
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1786215600,
+        "h": "San Antonio Bulo Bulo",
+        "a": "Nacional Potosí",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1757799000,
+        "h": "Nacional Potosí",
+        "a": "San Antonio Bulo Bulo",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       },
+       {
+        "d": 1745002800,
+        "h": "San Antonio Bulo Bulo",
+        "a": "Nacional Potosí",
+        "s": [
+         2,
+         2
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1733256000,
+        "h": "San Antonio Bulo Bulo",
+        "a": "Nacional Potosí",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": false
+       },
+       {
+        "d": 1723240800,
+        "h": "Nacional Potosí",
+        "a": "San Antonio Bulo Bulo",
+        "s": [
+         3,
+         1
+        ],
+        "t": "Bolivia. Primera División",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1795908600,
+        "o": "Oriente Petrolero",
+        "gf": 5,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795287600,
+        "o": "Real Tomayapo",
+        "gf": 5,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794778200,
+        "o": "Club Real Potosí",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794524400,
+        "o": "Club Real Potosí",
+        "gf": 5,
+        "ga": 5,
+        "dom": false
+       },
+       {
+        "d": 1794164400,
+        "o": "Club Real Potosí",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796324400,
+        "o": "Gualberto Villarroel",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795995000,
+        "o": "Club Blooming",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795390200,
+        "o": "Always Ready",
+        "gf": 0,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1794094200,
+        "o": "Guabira",
+        "gf": 1,
+        "ga": 5,
+        "dom": false
+       },
+       {
+        "d": 1793481300,
+        "o": "ABB",
+        "gf": 3,
+        "ga": 2,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Bolivia. Primera División",
      "home": "Club Blooming",
      "away": "Club Real Potosí",
      "start": 1796684400,
      "odds": {
-      "1": 2.3,
-      "X": 3.28,
-      "2": 2.64
+      "1": 2.64,
+      "X": 2.93,
+      "2": 2.51
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/2562.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/36429.png",
@@ -21,23 +190,23 @@
      "eid": 776639613,
      "tid": 2869549,
      "coupon": {
-      "1": "PLCK3",
-      "X": "6LCK3",
-      "2": "RLCK3"
+      "1": "ANRT3",
+      "X": "3NRT3",
+      "2": "NNRT3"
      },
      "markets": {
       "dc": {
-       "1X": 1.36,
-       "12": 1.24,
-       "X2": 1.47
+       "1X": 1.4,
+       "12": 1.29,
+       "X2": 1.36
       },
       "ou25": {
-       "o": 1.62,
-       "u": 2.11
+       "o": 1.64,
+       "u": 2.08
       },
       "btts": {
-       "y": 1.51,
-       "n": 2.364
+       "y": 1.49,
+       "n": 2.42
       }
      },
      "stats": {
@@ -213,9 +382,9 @@
      "away": "The Strongest",
      "start": 1796684400,
      "odds": {
-      "1": 1.51,
-      "X": 4.45,
-      "2": 4.56
+      "1": 1.45,
+      "X": 4.7,
+      "2": 4.925
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/1969529.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/73b839892f4452faeda2816428eae7ea.png",
@@ -223,23 +392,23 @@
      "eid": 776638846,
      "tid": 2869549,
      "coupon": {
-      "1": "FMCK3",
-      "X": "GMCK3",
-      "2": "KMCK3"
+      "1": "2PRT3",
+      "X": "JPRT3",
+      "2": "PPRT3"
      },
      "markets": {
       "dc": {
-       "1X": 1.123,
-       "12": 1.12,
-       "X2": 2.22
+       "1X": 1.103,
+       "12": 1.105,
+       "X2": 2.375
       },
       "ou25": {
-       "o": 1.36,
-       "u": 2.7
+       "o": 1.35,
+       "u": 2.74
       },
       "btts": {
-       "y": 1.45,
-       "n": 2.529
+       "y": 1.46,
+       "n": 2.498
       }
      },
      "stats": {
@@ -405,175 +574,6 @@
         "gf": 4,
         "ga": 2,
         "dom": true
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Bolivia. Primera División",
-     "home": "Nacional Potosí",
-     "away": "San Antonio Bulo Bulo",
-     "start": 1796684400,
-     "odds": {
-      "1": 1.166,
-      "X": 6.3,
-      "2": 11.3
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/51069.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/7f29d24ee81612147b8ff842c2eb2852.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2869549-Bolivia-Primera-Division/398722291-Nacional-Potosi-San-Antonio-Bulo-Bulo",
-     "eid": 776643905,
-     "tid": 2869549,
-     "coupon": {
-      "1": "6MCK3",
-      "X": "XMCK3",
-      "2": "ZMCK3"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.012,
-       "12": 1.043,
-       "X2": 3.96
-      },
-      "ou25": {
-       "o": 1.185,
-       "u": 3.82
-      },
-      "btts": {
-       "y": 1.53,
-       "n": 2.321
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1786215600,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Nacional Potosí",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1757799000,
-        "h": "Nacional Potosí",
-        "a": "San Antonio Bulo Bulo",
-        "s": [
-         2,
-         3
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       },
-       {
-        "d": 1745002800,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Nacional Potosí",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1733256000,
-        "h": "San Antonio Bulo Bulo",
-        "a": "Nacional Potosí",
-        "s": [
-         2,
-         3
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": false
-       },
-       {
-        "d": 1723240800,
-        "h": "Nacional Potosí",
-        "a": "San Antonio Bulo Bulo",
-        "s": [
-         3,
-         1
-        ],
-        "t": "Bolivia. Primera División",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795908600,
-        "o": "Oriente Petrolero",
-        "gf": 5,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795287600,
-        "o": "Real Tomayapo",
-        "gf": 5,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794778200,
-        "o": "Club Real Potosí",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794524400,
-        "o": "Club Real Potosí",
-        "gf": 5,
-        "ga": 5,
-        "dom": false
-       },
-       {
-        "d": 1794164400,
-        "o": "Club Real Potosí",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796324400,
-        "o": "Gualberto Villarroel",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795995000,
-        "o": "Club Blooming",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795390200,
-        "o": "Always Ready",
-        "gf": 0,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1794094200,
-        "o": "Guabira",
-        "gf": 1,
-        "ga": 5,
-        "dom": false
-       },
-       {
-        "d": 1793481300,
-        "o": "ABB",
-        "gf": 3,
-        "ga": 2,
-        "dom": false
        }
       ]
      }

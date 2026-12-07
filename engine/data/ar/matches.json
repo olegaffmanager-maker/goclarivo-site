@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:38:35+00:00",
+ "updated": "2026-12-07T08:55:39+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,78 +7,84 @@
    "matches": [
     {
      "tournament": "Argentina. Liga Profesional",
-     "home": "Rosario Central",
-     "away": "Boca Juniors",
-     "start": 1796605200,
+     "home": "River Plate Buenos Aires",
+     "away": "Rosario Central",
+     "start": 1797098400,
      "odds": {
-      "1": 3.59,
-      "X": 3.02,
-      "2": 2.256
+      "1": 2.48,
+      "X": 2.935,
+      "2": 3.235
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/0a193e9e519da3c57ba35af02a7d2a57.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/2346.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/398323905-Rosario-Central-Boca-Juniors",
-     "eid": 775961907,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/9781db74f335e6456ecb6aa37ac25b55.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/0a193e9e519da3c57ba35af02a7d2a57.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/119599-Argentina-Primera-Division/399183137-River-Plate-Buenos-Aires-Rosario-Central",
+     "eid": 777496467,
      "tid": 119599,
-     "coupon": {
-      "1": "PYAK3",
-      "X": "RYAK3",
-      "2": "7YAK3"
-     },
      "markets": {
       "dc": {
-       "1X": 1.626,
-       "12": 1.375,
-       "X2": 1.282
+       "1X": 1.334,
+       "12": 1.394,
+       "X2": 1.527
       },
       "ou25": {
-       "o": 2.375,
-       "u": 1.514
+       "o": 2.31,
+       "u": 1.54
       },
       "btts": {
-       "y": 2.01,
-       "n": 1.72
+       "y": 2.0,
+       "n": 1.739
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1757881800,
-        "h": "Rosario Central",
-        "a": "Boca Juniors",
+        "d": 1785708900,
+        "h": "River Plate Buenos Aires",
+        "a": "Rosario Central",
         "s": [
-         1,
+         0,
          1
         ],
-        "t": "Argentina. Primera División - Clausura",
+        "t": "Argentina. Liga Profesional",
         "hh": true
        },
        {
-        "d": 1740783600,
-        "h": "Boca Juniors",
+        "d": 1778970600,
+        "h": "River Plate Buenos Aires",
         "a": "Rosario Central",
         "s": [
          1,
          0
         ],
-        "t": "Argentina. Liga Profesional",
+        "t": "Argentina. Primera División (Apertura - Play-off)",
+        "hh": true
+       },
+       {
+        "d": 1769992200,
+        "h": "Rosario Central",
+        "a": "River Plate Buenos Aires",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Argentina. Primera División - Apertura",
         "hh": false
        },
        {
-        "d": 1725148800,
-        "h": "Boca Juniors",
-        "a": "Rosario Central",
+        "d": 1759709700,
+        "h": "Rosario Central",
+        "a": "River Plate Buenos Aires",
         "s": [
          2,
          1
         ],
-        "t": "Argentina. Liga Profesional",
+        "t": "Argentina. Primera División - Clausura",
         "hh": false
        },
        {
-        "d": 1682274600,
-        "h": "Rosario Central",
-        "a": "Boca Juniors",
+        "d": 1743292800,
+        "h": "River Plate Buenos Aires",
+        "a": "Rosario Central",
         "s": [
          2,
          2
@@ -87,51 +93,84 @@
         "hh": true
        },
        {
-        "d": 1660782600,
-        "h": "Boca Juniors",
+        "d": 1733696100,
+        "h": "River Plate Buenos Aires",
         "a": "Rosario Central",
         "s": [
-         0,
+         4,
          0
         ],
         "t": "Argentina. Liga Profesional",
-        "hh": false
+        "hh": true
        },
        {
-        "d": 1645402235,
-        "h": "Boca Juniors",
+        "d": 1712534400,
+        "h": "River Plate Buenos Aires",
         "a": "Rosario Central",
         "s": [
          2,
          1
         ],
         "t": "Argentina. Copa de la Liga",
-        "hh": false
-       },
-       {
-        "d": 1630804142,
-        "h": "Rosario Central",
-        "a": "Boca Juniors",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Argentina. Liga Profesional",
         "hh": true
        },
        {
-        "d": 1575844800,
-        "h": "Rosario Central",
-        "a": "Boca Juniors",
+        "d": 1703289600,
+        "h": "River Plate Buenos Aires",
+        "a": "Rosario Central",
         "s": [
-         1,
+         2,
          0
         ],
-        "t": "Argentina. Liga Profesional",
+        "t": "Argentina. Copa de Campeones",
         "hh": true
        }
       ],
       "f1": [
+       {
+        "d": 1796594400,
+        "o": "Independiente",
+        "gf": 6,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795914000,
+        "o": "Instituto Córdoba",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795384800,
+        "o": "Lanus",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1793901600,
+        "o": "CA Aldosivi",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793556000,
+        "o": "Boca Juniors",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796605200,
+        "o": "Boca Juniors",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
        {
         "d": 1795982400,
         "o": "Barracas Central",
@@ -158,50 +197,6 @@
         "o": "CA Sarmiento",
         "gf": 2,
         "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1792888200,
-        "o": "Club Atletico Huracan",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796252400,
-        "o": "Platense",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795995000,
-        "o": "Gimnasia y Esgrima La Plata",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795651200,
-        "o": "Independiente Rivadavia",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795300200,
-        "o": "Atlético Mineiro",
-        "gf": 2,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1794693600,
-        "o": "CA Banfield",
-        "gf": 3,
-        "ga": 0,
         "dom": false
        }
       ]
