@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:18:43+00:00",
+ "updated": "2026-12-08T11:19:52+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "Deportivo Cuenca",
      "start": 1797021000,
      "odds": {
-      "1": 2.354,
-      "X": 3.24,
-      "2": 2.972
+      "1": 2.384,
+      "X": 3.29,
+      "2": 2.886
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/9019cdf68a0451d2d6638a5441822864.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/5d27024fc3f92771eeb1ccbb6aa747ae.png",
@@ -21,15 +21,15 @@
      "eid": 777514086,
      "tid": 276999,
      "coupon": {
-      "1": "5UGEH",
-      "X": "9UGEH",
-      "2": "CVGEH"
+      "1": "A1PCJ",
+      "X": "G1PCJ",
+      "2": "L1PCJ"
      },
      "markets": {
       "dc": {
-       "1X": 1.354,
-       "12": 1.304,
-       "X2": 1.537
+       "1X": 1.372,
+       "12": 1.296,
+       "X2": 1.525
       },
       "ou25": {
        "o": 1.865,
@@ -209,6 +209,208 @@
     },
     {
      "tournament": "Ecuador. Serie A",
+     "home": "Orense Sporting Club",
+     "away": "Manta",
+     "start": 1797111000,
+     "odds": {
+      "1": 1.352,
+      "X": 5.19,
+      "2": 7.27
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/986d2be05544877ecebeaf44cd71a54d.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/e9289c846044467509962956b78b8121.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/399258310-Orense-Sporting-Club-Manta",
+     "eid": 777619605,
+     "tid": 276999,
+     "coupon": {
+      "1": "MAPCJ",
+      "X": "7APCJ",
+      "2": "ZAPCJ"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.066,
+       "12": 1.133,
+       "X2": 2.979
+      },
+      "ou25": {
+       "o": 1.497,
+       "u": 2.489
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.012
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1790017200,
+        "h": "Manta",
+        "a": "Orense Sporting Club",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie A (Grupo de descenso)",
+        "hh": false
+       },
+       {
+        "d": 1783789200,
+        "h": "Manta",
+        "a": "Orense Sporting Club",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1773102600,
+        "h": "Orense Sporting Club",
+        "a": "Manta",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1750723200,
+        "h": "Manta",
+        "a": "Orense Sporting Club",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1740341700,
+        "h": "Orense Sporting Club",
+        "a": "Manta",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1630189800,
+        "h": "Manta",
+        "a": "Orense Sporting Club",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Ecuador. Serie A - Segunda etapa",
+        "hh": false
+       },
+       {
+        "d": 1617556500,
+        "h": "Orense Sporting Club",
+        "a": "Manta",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Ecuador. Serie A - Primera etapa",
+        "hh": true
+       },
+       {
+        "d": 1575837000,
+        "h": "Orense Sporting Club",
+        "a": "Manta",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie B - Play-off",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796583600,
+        "o": "Técnico Universitario",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795806000,
+        "o": "Delfin",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795374000,
+        "o": "Mushuc Runa",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1794155400,
+        "o": "Deportivo Cuenca",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1793651400,
+        "o": "Técnico Universitario",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796497200,
+        "o": "Mushuc Runa",
+        "gf": 3,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1795815000,
+        "o": "Deportivo Cuenca",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795365000,
+        "o": "Delfin",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794256200,
+        "o": "Técnico Universitario",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793737800,
+        "o": "Mushuc Runa",
+        "gf": 3,
+        "ga": 2,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Ecuador. Serie A",
      "home": "Delfin",
      "away": "Técnico Universitario",
      "start": 1797111000,
@@ -223,9 +425,9 @@
      "eid": 777632969,
      "tid": 276999,
      "coupon": {
-      "1": "7VGEH",
-      "X": "DXGEH",
-      "2": "QXGEH"
+      "1": "QBPCJ",
+      "X": "8BPCJ",
+      "2": "BCPCJ"
      },
      "markets": {
       "dc": {
@@ -404,208 +606,6 @@
         "o": "Orense Sporting Club",
         "gf": 1,
         "ga": 1,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Ecuador. Serie A",
-     "home": "Orense Sporting Club",
-     "away": "Manta",
-     "start": 1797111000,
-     "odds": {
-      "1": 1.341,
-      "X": 5.32,
-      "2": 7.35
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/986d2be05544877ecebeaf44cd71a54d.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/e9289c846044467509962956b78b8121.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/399258310-Orense-Sporting-Club-Manta",
-     "eid": 777619605,
-     "tid": 276999,
-     "coupon": {
-      "1": "38GEH",
-      "X": "58GEH",
-      "2": "U8GEH"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.065,
-       "12": 1.127,
-       "X2": 3.03
-      },
-      "ou25": {
-       "o": 1.429,
-       "u": 2.506
-      },
-      "btts": {
-       "y": 1.66,
-       "n": 2.073
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1790017200,
-        "h": "Manta",
-        "a": "Orense Sporting Club",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Ecuador. Serie A (Grupo de descenso)",
-        "hh": false
-       },
-       {
-        "d": 1783789200,
-        "h": "Manta",
-        "a": "Orense Sporting Club",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": false
-       },
-       {
-        "d": 1773102600,
-        "h": "Orense Sporting Club",
-        "a": "Manta",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": true
-       },
-       {
-        "d": 1750723200,
-        "h": "Manta",
-        "a": "Orense Sporting Club",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": false
-       },
-       {
-        "d": 1740341700,
-        "h": "Orense Sporting Club",
-        "a": "Manta",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": true
-       },
-       {
-        "d": 1630189800,
-        "h": "Manta",
-        "a": "Orense Sporting Club",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Ecuador. Serie A - Segunda etapa",
-        "hh": false
-       },
-       {
-        "d": 1617556500,
-        "h": "Orense Sporting Club",
-        "a": "Manta",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Ecuador. Serie A - Primera etapa",
-        "hh": true
-       },
-       {
-        "d": 1575837000,
-        "h": "Orense Sporting Club",
-        "a": "Manta",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Ecuador. Serie B - Play-off",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796583600,
-        "o": "Técnico Universitario",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795806000,
-        "o": "Delfin",
-        "gf": 3,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795374000,
-        "o": "Mushuc Runa",
-        "gf": 2,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1794155400,
-        "o": "Deportivo Cuenca",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1793651400,
-        "o": "Técnico Universitario",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796497200,
-        "o": "Mushuc Runa",
-        "gf": 3,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1795815000,
-        "o": "Deportivo Cuenca",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1795365000,
-        "o": "Delfin",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794256200,
-        "o": "Técnico Universitario",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793737800,
-        "o": "Mushuc Runa",
-        "gf": 3,
-        "ga": 2,
         "dom": false
        }
       ]
