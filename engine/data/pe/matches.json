@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:18:56+00:00",
+ "updated": "2026-12-08T23:51:16+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,37 +7,37 @@
    "matches": [
     {
      "tournament": "Perú. Liga 1",
-     "home": "Club Universitario de Deportes",
-     "away": "Alianza Lima",
-     "start": 1796770800,
+     "home": "Alianza Lima",
+     "away": "Club Universitario de Deportes",
+     "start": 1797199200,
      "odds": {
-      "1": 2.17,
-      "X": 3.125,
-      "2": 3.345
+      "1": 2.15,
+      "X": 3.0,
+      "2": 3.62
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/11461.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/398846739-Club-Universitario-de-Deportes-Alianza-Lima",
-     "eid": 776873305,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/11461.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/399472981-Alianza-Lima-Club-Universitario-de-Deportes",
+     "eid": 777970873,
      "tid": 2892390,
      "coupon": {
-      "1": "FNMCJ",
-      "X": "PNMCJ",
-      "2": "1PMCJ"
+      "1": "Y3RX4",
+      "X": "1GRX4",
+      "2": "CGRX4"
      },
      "markets": {
       "dc": {
-       "1X": 1.28,
-       "12": 1.31,
-       "X2": 1.615
+       "1X": 1.26,
+       "12": 1.36,
+       "X2": 1.67
       },
       "ou25": {
-       "o": 2.36,
-       "u": 1.54
+       "o": 2.1,
+       "u": 1.68
       },
       "btts": {
-       "y": 2.01,
-       "n": 1.72
+       "y": 1.88,
+       "n": 1.84
       }
      },
      "stats": {
@@ -51,7 +51,7 @@
          2
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1775350800,
@@ -62,7 +62,7 @@
          0
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1756074600,
@@ -73,7 +73,7 @@
          0
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1743886800,
@@ -84,7 +84,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1722043800,
@@ -95,7 +95,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Clausura",
-        "hh": true
+        "hh": false
        },
        {
         "d": 1707613200,
@@ -106,7 +106,7 @@
          1
         ],
         "t": "Perú. Liga 1 - Apertura",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1699491600,
@@ -117,7 +117,7 @@
          2
         ],
         "t": "Perú. Liga 1 - Play-off",
-        "hh": false
+        "hh": true
        },
        {
         "d": 1699146000,
@@ -128,47 +128,10 @@
          1
         ],
         "t": "Perú. Liga 1 - Play-off",
-        "hh": true
+        "hh": false
        }
       ],
       "f1": [
-       {
-        "d": 1796434200,
-        "o": "Sport Huancayo",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795982400,
-        "o": "Sport Huancayo",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795377600,
-        "o": "Sport Huancayo",
-        "gf": 1,
-        "ga": 4,
-        "dom": false
-       },
-       {
-        "d": 1794187800,
-        "o": "Deportivo Moquegua",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793842200,
-        "o": "Sport Boys",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       }
-      ],
-      "f2": [
        {
         "d": 1795293000,
         "o": "Cajamarca FC",
@@ -204,6 +167,43 @@
         "ga": 0,
         "dom": false
        }
+      ],
+      "f2": [
+       {
+        "d": 1796434200,
+        "o": "Sport Huancayo",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795982400,
+        "o": "Sport Huancayo",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795377600,
+        "o": "Sport Huancayo",
+        "gf": 1,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1794187800,
+        "o": "Deportivo Moquegua",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1793842200,
+        "o": "Sport Boys",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       }
       ]
      }
     }
@@ -219,9 +219,9 @@
      "away": "Panamá",
      "start": 1796857200,
      "odds": {
-      "1": 1.778,
-      "X": 3.94,
-      "2": 4.895
+      "1": 1.607,
+      "X": 4.365,
+      "2": 5.9
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/12707.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/12699.png",
@@ -229,23 +229,23 @@
      "eid": 777765850,
      "tid": 125983,
      "coupon": {
-      "1": "Z25CJ",
-      "X": "3D5CJ",
-      "2": "QD5CJ"
+      "1": "75RX4",
+      "X": "QNRX4",
+      "2": "XNRX4"
      },
      "markets": {
       "dc": {
-       "1X": 1.217,
-       "12": 1.296,
-       "X2": 2.159
+       "1X": 1.168,
+       "12": 1.255,
+       "X2": 2.478
       },
       "ou25": {
-       "o": 1.934,
-       "u": 1.987
+       "o": 2.031,
+       "u": 1.894
       },
       "btts": {
-       "y": 1.79,
-       "n": 1.916
+       "y": 1.98,
+       "n": 1.74
       }
      },
      "stats": {
