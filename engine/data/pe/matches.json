@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:51:16+00:00",
+ "updated": "2026-12-09T12:01:00+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,37 +11,48 @@
      "away": "Club Universitario de Deportes",
      "start": 1797199200,
      "odds": {
-      "1": 2.15,
-      "X": 3.0,
-      "2": 3.62
+      "1": 2.13,
+      "X": 3.125,
+      "2": 3.445
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/11461.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/a78c80080be9952d106dc9f70e375f8a.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/399472981-Alianza-Lima-Club-Universitario-de-Deportes",
-     "eid": 777970873,
+     "link": "https://1xlite-32085.pro/es/line/Football/2892390-Peru-Liga-1/399482793-Alianza-Lima-Club-Universitario-de-Deportes",
+     "eid": 778017278,
      "tid": 2892390,
      "coupon": {
-      "1": "Y3RX4",
-      "X": "1GRX4",
-      "2": "CGRX4"
+      "1": "G4FRK",
+      "X": "N4FRK",
+      "2": "Z4FRK"
      },
      "markets": {
       "dc": {
-       "1X": 1.26,
-       "12": 1.36,
-       "X2": 1.67
+       "1X": 1.27,
+       "12": 1.31,
+       "X2": 1.64
       },
       "ou25": {
-       "o": 2.1,
-       "u": 1.68
+       "o": 2.12,
+       "u": 1.66
       },
       "btts": {
-       "y": 1.88,
-       "n": 1.84
+       "y": 1.85,
+       "n": 1.854
       }
      },
      "stats": {
       "h2h": [
+       {
+        "d": 1796770800,
+        "h": "Club Universitario de Deportes",
+        "a": "Alianza Lima",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Perú. Liga 1 - Play-off",
+        "hh": false
+       },
        {
         "d": 1789261200,
         "h": "Alianza Lima",
@@ -118,20 +129,16 @@
         ],
         "t": "Perú. Liga 1 - Play-off",
         "hh": true
-       },
-       {
-        "d": 1699146000,
-        "h": "Club Universitario de Deportes",
-        "a": "Alianza Lima",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Perú. Liga 1 - Play-off",
-        "hh": false
        }
       ],
       "f1": [
+       {
+        "d": 1796770800,
+        "o": "Club Universitario de Deportes",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
        {
         "d": 1795293000,
         "o": "Cajamarca FC",
@@ -159,16 +166,16 @@
         "gf": 2,
         "ga": 3,
         "dom": false
-       },
-       {
-        "d": 1792952100,
-        "o": "Deportivo Moquegua",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
        }
       ],
       "f2": [
+       {
+        "d": 1796770800,
+        "o": "Alianza Lima",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
        {
         "d": 1796434200,
         "o": "Sport Huancayo",
@@ -196,13 +203,6 @@
         "gf": 2,
         "ga": 2,
         "dom": true
-       },
-       {
-        "d": 1793842200,
-        "o": "Sport Boys",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
        }
       ]
      }
@@ -219,9 +219,9 @@
      "away": "Panamá",
      "start": 1796857200,
      "odds": {
-      "1": 1.607,
-      "X": 4.365,
-      "2": 5.9
+      "1": 1.533,
+      "X": 4.47,
+      "2": 6.92
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/12707.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/12699.png",
@@ -229,23 +229,23 @@
      "eid": 777765850,
      "tid": 125983,
      "coupon": {
-      "1": "75RX4",
-      "X": "QNRX4",
-      "2": "XNRX4"
+      "1": "B9FRK",
+      "X": "39FRK",
+      "2": "69FRK"
      },
      "markets": {
       "dc": {
-       "1X": 1.168,
-       "12": 1.255,
-       "X2": 2.478
+       "1X": 1.132,
+       "12": 1.247,
+       "X2": 2.678
       },
       "ou25": {
-       "o": 2.031,
-       "u": 1.894
+       "o": 1.987,
+       "u": 1.934
       },
       "btts": {
-       "y": 1.98,
-       "n": 1.74
+       "y": 2.02,
+       "n": 1.71
       }
      },
      "stats": {
