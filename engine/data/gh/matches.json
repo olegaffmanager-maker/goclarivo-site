@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:18:24+00:00",
+ "updated": "2026-12-11T11:17:50+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,939 +7,87 @@
    "matches": [
     {
      "tournament": "Ghana. Premier League",
-     "home": "Heart of Lions",
-     "away": "Vision",
-     "start": 1796569200,
+     "home": "Accra Hearts of Oak",
+     "away": "Swedru All Blacks",
+     "start": 1797087600,
      "odds": {
-      "1": 1.45,
-      "X": 3.5,
-      "2": 7.5
+      "1": 1.47,
+      "X": 3.45,
+      "2": 7.17
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/67c477891bc73dc9f5b913c2f6f423cd.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/80a7ff982538be52716bb52375be7b62.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/27371-Ghana-Premier-League/397704951-Heart-of-Lions-Vision",
-     "eid": 776850593,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/85ddf6b85bd2b35b66c0b07754c404ac.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/cb5b9eab729b5d6fc1d35f5d53b0ed05.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/27371-Ghana-Premier-League/399851213-Accra-Hearts-of-Oak-Swedru-All-Blacks",
+     "eid": 778593531,
      "tid": 27371,
      "coupon": {
-      "1": "MDYTE",
-      "X": "VDYTE",
-      "2": "CEYTE"
+      "1": "5ETPN",
+      "X": "SETPN",
+      "2": "YETPN"
      },
      "markets": {
       "dc": {
-       "1X": 1.02,
-       "12": 1.197,
-       "X2": 2.35
+       "1X": 1.028,
+       "12": 1.21,
+       "X2": 2.3
       },
       "ou25": {
-       "o": 2.31,
-       "u": 1.52
+       "o": 2.27,
+       "u": 1.54
       },
       "btts": {
-       "y": 2.44,
-       "n": 1.469
+       "y": 2.34,
+       "n": 1.51
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1775401200,
-        "h": "Heart of Lions",
-        "a": "Vision",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1763910000,
-        "h": "Vision",
-        "a": "Heart of Lions",
+        "d": 1774796400,
+        "h": "Accra Hearts of Oak",
+        "a": "Swedru All Blacks",
         "s": [
          2,
          2
         ],
         "t": "Ghana. Premier League",
-        "hh": false
+        "hh": true
        },
        {
-        "d": 1741532400,
-        "h": "Vision",
-        "a": "Heart of Lions",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1728745200,
-        "h": "Heart of Lions",
-        "a": "Vision",
+        "d": 1763218800,
+        "h": "Swedru All Blacks",
+        "a": "Accra Hearts of Oak",
         "s": [
          0,
          0
         ],
         "t": "Ghana. Premier League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795359600,
-        "o": "Port City Tema",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
+        "hh": false
        },
        {
-        "d": 1794668400,
-        "o": "Dreams",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794150000,
-        "o": "Accra Hearts of Oak",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1793545200,
-        "o": "Bechem United",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1792940400,
-        "o": "Bibiani Gold Stars",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795273200,
-        "o": "Debibi United",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794754800,
-        "o": "Basake Holy Stars",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793977200,
-        "o": "Karela",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1793458800,
-        "o": "Port City Tema",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1792940400,
-        "o": "Dreams",
-        "gf": 3,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "Ghana. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Medeama",
-        "pj": 12,
-        "g": 8,
-        "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 9,
-        "pts": 27
-       },
-       {
-        "pos": 2,
-        "team": "Bechem United",
-        "pj": 13,
-        "g": 7,
-        "p": 5,
-        "n": 1,
-        "bp": 16,
-        "bc": 14,
-        "pts": 22
-       },
-       {
-        "pos": 3,
-        "team": "Accra Hearts of Oak",
-        "pj": 12,
-        "g": 6,
-        "p": 2,
-        "n": 4,
-        "bp": 14,
-        "bc": 5,
-        "pts": 22
-       },
-       {
-        "pos": 4,
-        "team": "Port City Tema",
-        "pj": 12,
-        "g": 6,
-        "p": 2,
-        "n": 4,
-        "bp": 15,
-        "bc": 8,
-        "pts": 22
-       },
-       {
-        "pos": 5,
-        "team": "Aduana",
-        "pj": 13,
-        "g": 6,
-        "p": 4,
-        "n": 3,
-        "bp": 13,
-        "bc": 9,
-        "pts": 21
-       },
-       {
-        "pos": 6,
-        "team": "Swedru All Blacks",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 11,
-        "bc": 8,
-        "pts": 19
-       },
-       {
-        "pos": 7,
-        "team": "Samartex",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 11,
-        "bc": 9,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Berekum Chelsea",
-        "pj": 12,
-        "g": 5,
-        "p": 4,
-        "n": 3,
-        "bp": 14,
-        "bc": 13,
-        "pts": 18
-       },
-       {
-        "pos": 9,
-        "team": "Ashantigold 04",
-        "pj": 12,
-        "g": 5,
-        "p": 4,
-        "n": 3,
-        "bp": 13,
-        "bc": 12,
-        "pts": 18
-       },
-       {
-        "pos": 10,
-        "team": "Basake Holy Stars",
-        "pj": 13,
-        "g": 5,
-        "p": 7,
-        "n": 1,
-        "bp": 7,
-        "bc": 13,
-        "pts": 16
-       },
-       {
-        "pos": 11,
-        "team": "Debibi United",
-        "pj": 13,
-        "g": 4,
-        "p": 7,
-        "n": 2,
-        "bp": 14,
-        "bc": 19,
-        "pts": 14
-       },
-       {
-        "pos": 12,
-        "team": "Vision",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 13,
-        "bc": 13,
-        "pts": 14
-       },
-       {
-        "pos": 13,
-        "team": "Asante Kotoko",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 13,
-        "pts": 14
-       },
-       {
-        "pos": 14,
-        "team": "Bibiani Gold Stars",
-        "pj": 13,
-        "g": 3,
-        "p": 5,
-        "n": 5,
-        "bp": 8,
-        "bc": 10,
-        "pts": 14
-       },
-       {
-        "pos": 15,
-        "team": "Dreams",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 14,
-        "bc": 18,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Karela",
-        "pj": 12,
-        "g": 3,
-        "p": 6,
-        "n": 3,
-        "bp": 8,
-        "bc": 12,
-        "pts": 12
-       },
-       {
-        "pos": 17,
-        "team": "Heart of Lions",
-        "pj": 12,
-        "g": 3,
-        "p": 6,
-        "n": 3,
-        "bp": 11,
-        "bc": 18,
-        "pts": 12
-       },
-       {
-        "pos": 18,
-        "team": "Young Apostles",
-        "pj": 13,
-        "g": 2,
-        "p": 8,
-        "n": 3,
-        "bp": 7,
-        "bc": 17,
-        "pts": 9
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (Qualification)",
-       "Relegation"
-      ]
-     }
-    },
-    {
-     "tournament": "Ghana. Premier League",
-     "home": "Medeama",
-     "away": "Karela",
-     "start": 1796569200,
-     "odds": {
-      "1": 1.26,
-      "X": 4.3,
-      "2": 12.1
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2ec4ff58900c3a51ac6162bfe11496ba.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/616059.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/27371-Ghana-Premier-League/398839521-Medeama-Karela",
-     "eid": 776849951,
-     "tid": 27371,
-     "coupon": {
-      "1": "ZFYTE",
-      "X": "C3YTE",
-      "2": "H3YTE"
-     },
-     "markets": {
-      "ou25": {
-       "o": 1.78,
-       "u": 1.89
-      },
-      "btts": {
-       "y": 2.36,
-       "n": 1.5
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1769353200,
-        "h": "Medeama",
-        "a": "Karela",
+        "d": 1245855600,
+        "h": "Swedru All Blacks",
+        "a": "Accra Hearts of Oak",
         "s": [
          3,
          1
         ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1759071600,
-        "h": "Karela",
-        "a": "Medeama",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ghana. Premier League",
+        "t": "Premier League",
         "hh": false
        },
        {
-        "d": 1747580400,
-        "h": "Karela",
-        "a": "Medeama",
-        "s": [
-         3,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1735743600,
-        "h": "Medeama",
-        "a": "Karela",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1718550000,
-        "h": "Medeama",
-        "a": "Karela",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1703948400,
-        "h": "Karela",
-        "a": "Medeama",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1681657200,
-        "h": "Medeama",
-        "a": "Karela",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1671634800,
-        "h": "Karela",
-        "a": "Medeama",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795359600,
-        "o": "Ashantigold 04",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794754800,
-        "o": "Young Apostles",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794150000,
-        "o": "Swedru All Blacks",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793545200,
-        "o": "Asante Kotoko",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1792940400,
-        "o": "Aduana",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795359600,
-        "o": "Basake Holy Stars",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794754800,
-        "o": "Ashantigold 04",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793977200,
-        "o": "Vision",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793545200,
-        "o": "Young Apostles",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1792940400,
-        "o": "Port City Tema",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "Ghana. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Medeama",
-        "pj": 12,
-        "g": 8,
-        "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 9,
-        "pts": 27
-       },
-       {
-        "pos": 2,
-        "team": "Bechem United",
-        "pj": 13,
-        "g": 7,
-        "p": 5,
-        "n": 1,
-        "bp": 16,
-        "bc": 14,
-        "pts": 22
-       },
-       {
-        "pos": 3,
-        "team": "Accra Hearts of Oak",
-        "pj": 12,
-        "g": 6,
-        "p": 2,
-        "n": 4,
-        "bp": 14,
-        "bc": 5,
-        "pts": 22
-       },
-       {
-        "pos": 4,
-        "team": "Port City Tema",
-        "pj": 12,
-        "g": 6,
-        "p": 2,
-        "n": 4,
-        "bp": 15,
-        "bc": 8,
-        "pts": 22
-       },
-       {
-        "pos": 5,
-        "team": "Aduana",
-        "pj": 13,
-        "g": 6,
-        "p": 4,
-        "n": 3,
-        "bp": 13,
-        "bc": 9,
-        "pts": 21
-       },
-       {
-        "pos": 6,
-        "team": "Swedru All Blacks",
-        "pj": 13,
-        "g": 5,
-        "p": 4,
-        "n": 4,
-        "bp": 11,
-        "bc": 8,
-        "pts": 19
-       },
-       {
-        "pos": 7,
-        "team": "Samartex",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 11,
-        "bc": 9,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Berekum Chelsea",
-        "pj": 12,
-        "g": 5,
-        "p": 4,
-        "n": 3,
-        "bp": 14,
-        "bc": 13,
-        "pts": 18
-       },
-       {
-        "pos": 9,
-        "team": "Ashantigold 04",
-        "pj": 12,
-        "g": 5,
-        "p": 4,
-        "n": 3,
-        "bp": 13,
-        "bc": 12,
-        "pts": 18
-       },
-       {
-        "pos": 10,
-        "team": "Basake Holy Stars",
-        "pj": 13,
-        "g": 5,
-        "p": 7,
-        "n": 1,
-        "bp": 7,
-        "bc": 13,
-        "pts": 16
-       },
-       {
-        "pos": 11,
-        "team": "Debibi United",
-        "pj": 13,
-        "g": 4,
-        "p": 7,
-        "n": 2,
-        "bp": 14,
-        "bc": 19,
-        "pts": 14
-       },
-       {
-        "pos": 12,
-        "team": "Vision",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 13,
-        "bc": 13,
-        "pts": 14
-       },
-       {
-        "pos": 13,
-        "team": "Asante Kotoko",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 13,
-        "pts": 14
-       },
-       {
-        "pos": 14,
-        "team": "Bibiani Gold Stars",
-        "pj": 13,
-        "g": 3,
-        "p": 5,
-        "n": 5,
-        "bp": 8,
-        "bc": 10,
-        "pts": 14
-       },
-       {
-        "pos": 15,
-        "team": "Dreams",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 14,
-        "bc": 18,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Karela",
-        "pj": 12,
-        "g": 3,
-        "p": 6,
-        "n": 3,
-        "bp": 8,
-        "bc": 12,
-        "pts": 12
-       },
-       {
-        "pos": 17,
-        "team": "Heart of Lions",
-        "pj": 12,
-        "g": 3,
-        "p": 6,
-        "n": 3,
-        "bp": 11,
-        "bc": 18,
-        "pts": 12
-       },
-       {
-        "pos": 18,
-        "team": "Young Apostles",
-        "pj": 13,
-        "g": 2,
-        "p": 8,
-        "n": 3,
-        "bp": 7,
-        "bc": 17,
-        "pts": 9
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (Qualification)",
-       "Relegation"
-      ]
-     }
-    },
-    {
-     "tournament": "Ghana. Premier League",
-     "home": "Asante Kotoko",
-     "away": "Accra Hearts of Oak",
-     "start": 1796576400,
-     "odds": {
-      "1": 1.8,
-      "X": 3.1,
-      "2": 4.325
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2808.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/85ddf6b85bd2b35b66c0b07754c404ac.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/27371-Ghana-Premier-League/398839520-Asante-Kotoko-Accra-Hearts-of-Oak",
-     "eid": 776848426,
-     "tid": 27371,
-     "coupon": {
-      "1": "AGYTE",
-      "X": "2GYTE",
-      "2": "4GYTE"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.132,
-       "12": 1.26,
-       "X2": 1.79
-      },
-      "ou25": {
-       "o": 2.52,
-       "u": 1.41
-      },
-      "btts": {
-       "y": 2.24,
-       "n": 1.551
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1787932800,
-        "h": "Asante Kotoko",
-        "a": "Accra Hearts of Oak",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Club Friendlies",
-        "hh": true
-       },
-       {
-        "d": 1771174800,
-        "h": "Asante Kotoko",
-        "a": "Accra Hearts of Oak",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1762704000,
+        "d": 1231668000,
         "h": "Accra Hearts of Oak",
-        "a": "Asante Kotoko",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1756058400,
-        "h": "Asante Kotoko",
-        "a": "Accra Hearts of Oak",
-        "s": [
-         0,
-         2
-        ],
-        "t": "Club Friendlies",
-        "hh": true
-       },
-       {
-        "d": 1746370800,
-        "h": "Accra Hearts of Oak",
-        "a": "Asante Kotoko",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1734274800,
-        "h": "Asante Kotoko",
-        "a": "Accra Hearts of Oak",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ghana. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1716735600,
-        "h": "Asante Kotoko",
-        "a": "Accra Hearts of Oak",
+        "a": "Swedru All Blacks",
         "s": [
          2,
          0
         ],
-        "t": "Ghana. Premier League",
+        "t": "Premier League",
         "hh": true
-       },
-       {
-        "d": 1702220400,
-        "h": "Accra Hearts of Oak",
-        "a": "Asante Kotoko",
-        "s": [
-         2,
-         3
-        ],
-        "t": "Ghana. Premier League",
-        "hh": false
        }
       ],
       "f1": [
-       {
-        "d": 1795359600,
-        "o": "Bechem United",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794758400,
-        "o": "Bibiani Gold Stars",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794150000,
-        "o": "Berekum Chelsea",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1793545200,
-        "o": "Medeama",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1792940400,
-        "o": "Ashantigold 04",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
        {
         "d": 1795359600,
         "o": "Aduana",
@@ -975,6 +123,43 @@
         "ga": 0,
         "dom": true
        }
+      ],
+      "f2": [
+       {
+        "d": 1796482800,
+        "o": "Bechem United",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795359600,
+        "o": "Bibiani Gold Stars",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1794754800,
+        "o": "Berekum Chelsea",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794150000,
+        "o": "Medeama",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793545200,
+        "o": "Ashantigold 04",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       }
       ]
      },
      "table": {
@@ -984,13 +169,13 @@
        {
         "pos": 1,
         "team": "Medeama",
-        "pj": 12,
+        "pj": 13,
         "g": 8,
         "p": 1,
-        "n": 3,
-        "bp": 20,
-        "bc": 9,
-        "pts": 27
+        "n": 4,
+        "bp": 22,
+        "bc": 11,
+        "pts": 28
        },
        {
         "pos": 2,
@@ -1006,27 +191,38 @@
        {
         "pos": 3,
         "team": "Accra Hearts of Oak",
-        "pj": 12,
+        "pj": 13,
         "g": 6,
-        "p": 2,
+        "p": 3,
         "n": 4,
         "bp": 14,
-        "bc": 5,
+        "bc": 7,
         "pts": 22
        },
        {
         "pos": 4,
         "team": "Port City Tema",
-        "pj": 12,
+        "pj": 13,
         "g": 6,
-        "p": 2,
+        "p": 3,
         "n": 4,
         "bp": 15,
-        "bc": 8,
+        "bc": 10,
         "pts": 22
        },
        {
         "pos": 5,
+        "team": "Samartex",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 13,
+        "bc": 9,
+        "pts": 22
+       },
+       {
+        "pos": 6,
         "team": "Aduana",
         "pj": 13,
         "g": 6,
@@ -1037,7 +233,18 @@
         "pts": 21
        },
        {
-        "pos": 6,
+        "pos": 7,
+        "team": "Ashantigold 04",
+        "pj": 13,
+        "g": 6,
+        "p": 4,
+        "n": 3,
+        "bp": 15,
+        "bc": 13,
+        "pts": 21
+       },
+       {
+        "pos": 8,
         "team": "Swedru All Blacks",
         "pj": 13,
         "g": 5,
@@ -1048,40 +255,29 @@
         "pts": 19
        },
        {
-        "pos": 7,
-        "team": "Samartex",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 11,
-        "bc": 9,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Berekum Chelsea",
-        "pj": 12,
-        "g": 5,
-        "p": 4,
-        "n": 3,
-        "bp": 14,
-        "bc": 13,
-        "pts": 18
-       },
-       {
         "pos": 9,
-        "team": "Ashantigold 04",
-        "pj": 12,
+        "team": "Berekum Chelsea",
+        "pj": 13,
         "g": 5,
-        "p": 4,
+        "p": 5,
         "n": 3,
-        "bp": 13,
-        "bc": 12,
+        "bp": 15,
+        "bc": 15,
         "pts": 18
        },
        {
         "pos": 10,
+        "team": "Asante Kotoko",
+        "pj": 13,
+        "g": 4,
+        "p": 4,
+        "n": 5,
+        "bp": 13,
+        "bc": 13,
+        "pts": 17
+       },
+       {
+        "pos": 11,
         "team": "Basake Holy Stars",
         "pj": 13,
         "g": 5,
@@ -1092,7 +288,18 @@
         "pts": 16
        },
        {
-        "pos": 11,
+        "pos": 12,
+        "team": "Heart of Lions",
+        "pj": 13,
+        "g": 4,
+        "p": 6,
+        "n": 3,
+        "bp": 12,
+        "bc": 18,
+        "pts": 15
+       },
+       {
+        "pos": 13,
         "team": "Debibi United",
         "pj": 13,
         "g": 4,
@@ -1103,29 +310,18 @@
         "pts": 14
        },
        {
-        "pos": 12,
+        "pos": 14,
         "team": "Vision",
-        "pj": 12,
+        "pj": 13,
         "g": 3,
-        "p": 4,
+        "p": 5,
         "n": 5,
         "bp": 13,
-        "bc": 13,
+        "bc": 14,
         "pts": 14
        },
        {
-        "pos": 13,
-        "team": "Asante Kotoko",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 13,
-        "pts": 14
-       },
-       {
-        "pos": 14,
+        "pos": 15,
         "team": "Bibiani Gold Stars",
         "pj": 13,
         "g": 3,
@@ -1136,7 +332,7 @@
         "pts": 14
        },
        {
-        "pos": 15,
+        "pos": 16,
         "team": "Dreams",
         "pj": 13,
         "g": 3,
@@ -1147,26 +343,381 @@
         "pts": 13
        },
        {
-        "pos": 16,
+        "pos": 17,
         "team": "Karela",
-        "pj": 12,
+        "pj": 13,
         "g": 3,
         "p": 6,
+        "n": 4,
+        "bp": 10,
+        "bc": 14,
+        "pts": 13
+       },
+       {
+        "pos": 18,
+        "team": "Young Apostles",
+        "pj": 13,
+        "g": 2,
+        "p": 8,
         "n": 3,
+        "bp": 7,
+        "bc": 17,
+        "pts": 9
+       }
+      ],
+      "foot": [
+       "Promotion - Champions League (Qualification)",
+       "Relegation"
+      ]
+     }
+    },
+    {
+     "tournament": "Ghana. Premier League",
+     "home": "Vision",
+     "away": "Samartex",
+     "start": 1797087600,
+     "odds": {
+      "1": 1.929,
+      "X": 2.94,
+      "2": 4.0
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/80a7ff982538be52716bb52375be7b62.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/6fb84f3419d3e83d45183a3b2d5532b8.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/27371-Ghana-Premier-League/399850605-Vision-Samartex",
+     "eid": 778592549,
+     "tid": 27371,
+     "coupon": {
+      "1": "ZFTPN",
+      "X": "A3TPN",
+      "2": "33TPN"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.158,
+       "12": 1.28,
+       "X2": 1.68
+      },
+      "ou25": {
+       "o": 2.52,
+       "u": 1.41
+      },
+      "btts": {
+       "y": 2.18,
+       "n": 1.582
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1768143600,
+        "h": "Samartex",
+        "a": "Vision",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Ghana. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1757862000,
+        "h": "Vision",
+        "a": "Samartex",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Ghana. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1743606000,
+        "h": "Vision",
+        "a": "Samartex",
+        "s": [
+         3,
+         2
+        ],
+        "t": "Ghana. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1727622000,
+        "h": "Samartex",
+        "a": "Vision",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ghana. Premier League",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796569200,
+        "o": "Heart of Lions",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795273200,
+        "o": "Debibi United",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794754800,
+        "o": "Basake Holy Stars",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793977200,
+        "o": "Karela",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793458800,
+        "o": "Port City Tema",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796569200,
+        "o": "Port City Tema",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795359600,
+        "o": "Dreams",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794754800,
+        "o": "Accra Hearts of Oak",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794150000,
+        "o": "Bechem United",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1793545200,
+        "o": "Bibiani Gold Stars",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "Ghana. Premier League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Medeama",
+        "pj": 13,
+        "g": 8,
+        "p": 1,
+        "n": 4,
+        "bp": 22,
+        "bc": 11,
+        "pts": 28
+       },
+       {
+        "pos": 2,
+        "team": "Bechem United",
+        "pj": 13,
+        "g": 7,
+        "p": 5,
+        "n": 1,
+        "bp": 16,
+        "bc": 14,
+        "pts": 22
+       },
+       {
+        "pos": 3,
+        "team": "Accra Hearts of Oak",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 14,
+        "bc": 7,
+        "pts": 22
+       },
+       {
+        "pos": 4,
+        "team": "Port City Tema",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 15,
+        "bc": 10,
+        "pts": 22
+       },
+       {
+        "pos": 5,
+        "team": "Samartex",
+        "pj": 13,
+        "g": 6,
+        "p": 3,
+        "n": 4,
+        "bp": 13,
+        "bc": 9,
+        "pts": 22
+       },
+       {
+        "pos": 6,
+        "team": "Aduana",
+        "pj": 13,
+        "g": 6,
+        "p": 4,
+        "n": 3,
+        "bp": 13,
+        "bc": 9,
+        "pts": 21
+       },
+       {
+        "pos": 7,
+        "team": "Ashantigold 04",
+        "pj": 13,
+        "g": 6,
+        "p": 4,
+        "n": 3,
+        "bp": 15,
+        "bc": 13,
+        "pts": 21
+       },
+       {
+        "pos": 8,
+        "team": "Swedru All Blacks",
+        "pj": 13,
+        "g": 5,
+        "p": 4,
+        "n": 4,
+        "bp": 11,
+        "bc": 8,
+        "pts": 19
+       },
+       {
+        "pos": 9,
+        "team": "Berekum Chelsea",
+        "pj": 13,
+        "g": 5,
+        "p": 5,
+        "n": 3,
+        "bp": 15,
+        "bc": 15,
+        "pts": 18
+       },
+       {
+        "pos": 10,
+        "team": "Asante Kotoko",
+        "pj": 13,
+        "g": 4,
+        "p": 4,
+        "n": 5,
+        "bp": 13,
+        "bc": 13,
+        "pts": 17
+       },
+       {
+        "pos": 11,
+        "team": "Basake Holy Stars",
+        "pj": 13,
+        "g": 5,
+        "p": 7,
+        "n": 1,
+        "bp": 7,
+        "bc": 13,
+        "pts": 16
+       },
+       {
+        "pos": 12,
+        "team": "Heart of Lions",
+        "pj": 13,
+        "g": 4,
+        "p": 6,
+        "n": 3,
+        "bp": 12,
+        "bc": 18,
+        "pts": 15
+       },
+       {
+        "pos": 13,
+        "team": "Debibi United",
+        "pj": 13,
+        "g": 4,
+        "p": 7,
+        "n": 2,
+        "bp": 14,
+        "bc": 19,
+        "pts": 14
+       },
+       {
+        "pos": 14,
+        "team": "Vision",
+        "pj": 13,
+        "g": 3,
+        "p": 5,
+        "n": 5,
+        "bp": 13,
+        "bc": 14,
+        "pts": 14
+       },
+       {
+        "pos": 15,
+        "team": "Bibiani Gold Stars",
+        "pj": 13,
+        "g": 3,
+        "p": 5,
+        "n": 5,
         "bp": 8,
-        "bc": 12,
-        "pts": 12
+        "bc": 10,
+        "pts": 14
+       },
+       {
+        "pos": 16,
+        "team": "Dreams",
+        "pj": 13,
+        "g": 3,
+        "p": 6,
+        "n": 4,
+        "bp": 14,
+        "bc": 18,
+        "pts": 13
        },
        {
         "pos": 17,
-        "team": "Heart of Lions",
-        "pj": 12,
+        "team": "Karela",
+        "pj": 13,
         "g": 3,
         "p": 6,
-        "n": 3,
-        "bp": 11,
-        "bc": 18,
-        "pts": 12
+        "n": 4,
+        "bp": 10,
+        "bc": 14,
+        "pts": 13
        },
        {
         "pos": 18,

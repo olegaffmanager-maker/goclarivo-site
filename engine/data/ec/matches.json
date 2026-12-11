@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:58:48+00:00",
+ "updated": "2026-12-11T11:13:50+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "Deportivo Cuenca",
      "start": 1797021000,
      "odds": {
-      "1": 3.3,
-      "X": 3.405,
-      "2": 2.112
+      "1": 3.535,
+      "X": 3.555,
+      "2": 1.977
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/9019cdf68a0451d2d6638a5441822864.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/5d27024fc3f92771eeb1ccbb6aa747ae.png",
@@ -21,21 +21,23 @@
      "eid": 777514086,
      "tid": 276999,
      "coupon": {
-      "X": "HH6P5"
+      "1": "CD5PN",
+      "X": "3D5PN",
+      "2": "LD5PN"
      },
      "markets": {
       "dc": {
-       "1X": 1.662,
-       "12": 1.279,
-       "X2": 1.294
+       "1X": 1.756,
+       "12": 1.259,
+       "X2": 1.262
       },
       "ou25": {
-       "o": 1.783,
-       "u": 1.966
+       "o": 1.694,
+       "u": 2.087
       },
       "btts": {
-       "y": 1.62,
-       "n": 2.136
+       "y": 1.59,
+       "n": 2.188
       }
      },
      "stats": {
@@ -220,6 +222,11 @@
      "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/399258310-Orense-Sporting-Club-Manta",
      "eid": 777619605,
      "tid": 276999,
+     "coupon": {
+      "1": "ZF5PN",
+      "X": "C35PN",
+      "2": "435PN"
+     },
      "markets": {
       "ou25": {
        "o": 1.242,
@@ -403,9 +410,9 @@
      "away": "Técnico Universitario",
      "start": 1797111000,
      "odds": {
-      "1": 1.69,
-      "X": 3.7,
-      "2": 4.81
+      "1": 1.663,
+      "X": 3.805,
+      "2": 4.86
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/b883bd20b36574f927c98ce814df768a.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/103979.png",
@@ -413,21 +420,23 @@
      "eid": 777632969,
      "tid": 276999,
      "coupon": {
-      "1": "946P5"
+      "1": "T35PN",
+      "X": "Y35PN",
+      "2": "AG5PN"
      },
      "markets": {
       "dc": {
-       "1X": 1.153,
-       "12": 1.242,
-       "X2": 2.068
+       "1X": 1.15,
+       "12": 1.23,
+       "X2": 2.11
       },
       "ou25": {
-       "o": 1.885,
-       "u": 1.855
+       "o": 1.792,
+       "u": 1.955
       },
       "btts": {
-       "y": 1.82,
-       "n": 1.867
+       "y": 1.75,
+       "n": 1.949
       }
      },
      "stats": {
@@ -613,9 +622,9 @@
      "eid": 777889904,
      "tid": 276999,
      "coupon": {
-      "1": "CL6P5",
-      "X": "GL6P5",
-      "2": "5L6P5"
+      "1": "LH5PN",
+      "X": "5H5PN",
+      "2": "QH5PN"
      },
      "markets": {
       "dc": {
@@ -725,6 +734,13 @@
       ],
       "f1": [
        {
+        "d": 1796947200,
+        "o": "Universidad Católica Quito",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
         "d": 1796506200,
         "o": "LDU Quito",
         "gf": 1,
@@ -751,13 +767,6 @@
         "gf": 0,
         "ga": 1,
         "dom": true
-       },
-       {
-        "d": 1794163500,
-        "o": "SD Aucas",
-        "gf": 4,
-        "ga": 2,
-        "dom": false
        }
       ],
       "f2": [
@@ -801,13 +810,215 @@
     },
     {
      "tournament": "Ecuador. Serie A",
+     "home": "Universidad Católica Quito",
+     "away": "LDU Quito",
+     "start": 1797197400,
+     "odds": {
+      "1": 4.185,
+      "X": 3.92,
+      "2": 1.737
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/5574.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/80bc59fa00517165321a0838c775f4d1.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/399427110-Universidad-Catolica-Quito-Liga-Deportiva-Universitaria-de-Quito",
+     "eid": 777890968,
+     "tid": 276999,
+     "coupon": {
+      "1": "EL5PN",
+      "X": "QL5PN",
+      "2": "XL5PN"
+     },
+     "markets": {
+      "dc": {
+       "1X": 2.002,
+       "12": 1.219,
+       "X2": 1.196
+      },
+      "ou25": {
+       "o": 1.734,
+       "u": 2.029
+      },
+      "btts": {
+       "y": 1.68,
+       "n": 2.042
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1793836800,
+        "h": "LDU Quito",
+        "a": "Universidad Católica Quito",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Ecuador. Copa de Ecuador",
+        "hh": false
+       },
+       {
+        "d": 1793318400,
+        "h": "Universidad Católica Quito",
+        "a": "LDU Quito",
+        "s": [
+         2,
+         2
+        ],
+        "t": "Ecuador. Copa de Ecuador",
+        "hh": true
+       },
+       {
+        "d": 1789947000,
+        "h": "LDU Quito",
+        "a": "Universidad Católica Quito",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Ecuador. Serie A (Championship - Play-off)",
+        "hh": false
+       },
+       {
+        "d": 1784152800,
+        "h": "Universidad Católica Quito",
+        "a": "LDU Quito",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": true
+       },
+       {
+        "d": 1773532800,
+        "h": "LDU Quito",
+        "a": "Universidad Católica Quito",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Ecuador. Serie A",
+        "hh": false
+       },
+       {
+        "d": 1766352600,
+        "h": "LDU Quito",
+        "a": "Universidad Católica Quito",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Ecuador. Serie A (Championship - Play-off)",
+        "hh": false
+       },
+       {
+        "d": 1766102400,
+        "h": "LDU Quito",
+        "a": "Universidad Católica Quito",
+        "s": [
+         2,
+         3
+        ],
+        "t": "Ecuador. Copa de Ecuador",
+        "hh": false
+       },
+       {
+        "d": 1759622400,
+        "h": "Universidad Católica Quito",
+        "a": "LDU Quito",
+        "s": [
+         2,
+         2
+        ],
+        "t": "Ecuador. Serie A (Championship - Play-off)",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796947200,
+        "o": "Independiente del Valle",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796506200,
+        "o": "SD Aucas",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795883400,
+        "o": "Independiente del Valle",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795296600,
+        "o": "Barcelona Sporting Club",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794154500,
+        "o": "Club Social y Deportivo Macará",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796506200,
+        "o": "Independiente del Valle",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795892400,
+        "o": "Club Social y Deportivo Macará",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795383000,
+        "o": "SD Aucas",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794173400,
+        "o": "Barcelona Sporting Club",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793836800,
+        "o": "Universidad Católica Quito",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "Ecuador. Serie A",
      "home": "Club Social y Deportivo Macará",
      "away": "SD Aucas",
      "start": 1797197400,
      "odds": {
-      "1": 3.725,
-      "X": 3.515,
-      "2": 1.936
+      "1": 4.015,
+      "X": 3.49,
+      "2": 1.872
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/02b84a457d39fda9f75da1a3154d4b2b.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/95515.png",
@@ -815,23 +1026,23 @@
      "eid": 777876245,
      "tid": 276999,
      "coupon": {
-      "1": "XL6P5",
-      "X": "2M6P5",
-      "2": "GM6P5"
+      "1": "455PN",
+      "X": "AN5PN",
+      "2": "LN5PN"
      },
      "markets": {
       "dc": {
-       "1X": 1.79,
-       "12": 1.264,
-       "X2": 1.239
+       "1X": 1.848,
+       "12": 1.267,
+       "X2": 1.21
       },
       "ou25": {
-       "o": 2.0,
-       "u": 1.755
+       "o": 1.992,
+       "u": 1.762
       },
       "btts": {
-       "y": 1.82,
-       "n": 1.867
+       "y": 1.83,
+       "n": 1.857
       }
      },
      "stats": {
@@ -997,208 +1208,6 @@
         "gf": 2,
         "ga": 1,
         "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Ecuador. Serie A",
-     "home": "Universidad Católica Quito",
-     "away": "LDU Quito",
-     "start": 1797197400,
-     "odds": {
-      "1": 3.865,
-      "X": 3.825,
-      "2": 1.819
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/5574.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/80bc59fa00517165321a0838c775f4d1.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/276999-Ecuador-Serie-A/399427110-Universidad-Catolica-Quito-Liga-Deportiva-Universitaria-de-Quito",
-     "eid": 777890968,
-     "tid": 276999,
-     "coupon": {
-      "1": "9M6P5",
-      "X": "D56P5",
-      "2": "H56P5"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.903,
-       "12": 1.228,
-       "X2": 1.224
-      },
-      "ou25": {
-       "o": 1.755,
-       "u": 2.0
-      },
-      "btts": {
-       "y": 1.66,
-       "n": 2.073
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1793836800,
-        "h": "LDU Quito",
-        "a": "Universidad Católica Quito",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Ecuador. Copa de Ecuador",
-        "hh": false
-       },
-       {
-        "d": 1793318400,
-        "h": "Universidad Católica Quito",
-        "a": "LDU Quito",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Ecuador. Copa de Ecuador",
-        "hh": true
-       },
-       {
-        "d": 1789947000,
-        "h": "LDU Quito",
-        "a": "Universidad Católica Quito",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Ecuador. Serie A (Championship - Play-off)",
-        "hh": false
-       },
-       {
-        "d": 1784152800,
-        "h": "Universidad Católica Quito",
-        "a": "LDU Quito",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": true
-       },
-       {
-        "d": 1773532800,
-        "h": "LDU Quito",
-        "a": "Universidad Católica Quito",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Ecuador. Serie A",
-        "hh": false
-       },
-       {
-        "d": 1766352600,
-        "h": "LDU Quito",
-        "a": "Universidad Católica Quito",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Ecuador. Serie A (Championship - Play-off)",
-        "hh": false
-       },
-       {
-        "d": 1766102400,
-        "h": "LDU Quito",
-        "a": "Universidad Católica Quito",
-        "s": [
-         2,
-         3
-        ],
-        "t": "Ecuador. Copa de Ecuador",
-        "hh": false
-       },
-       {
-        "d": 1759622400,
-        "h": "Universidad Católica Quito",
-        "a": "LDU Quito",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Ecuador. Serie A (Championship - Play-off)",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796506200,
-        "o": "SD Aucas",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795883400,
-        "o": "Independiente del Valle",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795296600,
-        "o": "Barcelona Sporting Club",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794154500,
-        "o": "Club Social y Deportivo Macará",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1793836800,
-        "o": "LDU Quito",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796506200,
-        "o": "Independiente del Valle",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795892400,
-        "o": "Club Social y Deportivo Macará",
-        "gf": 2,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795383000,
-        "o": "SD Aucas",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794173400,
-        "o": "Barcelona Sporting Club",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1793836800,
-        "o": "Universidad Católica Quito",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
        }
       ]
      }
