@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:18:08+00:00",
+ "updated": "2026-12-12T22:47:56+00:00",
  "backfilled": [
   127733,
   1706694,
@@ -11,48 +11,6 @@
   2582178
  ],
  "matches": [
-  {
-   "id": 668958925,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "CE Sabadell",
-   "away": "S. D. Tarazona",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1762538400,
-   "group": "liga"
-  },
-  {
-   "id": 668990067,
-   "tid": 127733,
-   "tname": "España. La Liga",
-   "home": "Elche",
-   "away": "Real Sociedad",
-   "score": [
-    1,
-    1
-   ],
-   "detail": "1:1 (0:0,1:1)",
-   "start": 1762545600,
-   "group": "liga"
-  },
-  {
-   "id": 668995349,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Atlético de Madrid B",
-   "away": "CD Eldense",
-   "score": [
-    1,
-    1
-   ],
-   "detail": "1:1 (1:1,0:0)",
-   "start": 1762546500,
-   "group": "liga"
-  },
   {
    "id": 669192237,
    "tid": 127733,
@@ -17215,6 +17173,76 @@
    ],
    "detail": "0:0 (0:0,0:0)",
    "start": 1797019200,
+   "group": "liga"
+  },
+  {
+   "id": 778960575,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Levante UD",
+   "away": "Deportivo Alavés",
+   "score": [
+    3,
+    3
+   ],
+   "detail": "3:3 (2:0,1:3)",
+   "start": 1797079500,
+   "group": "liga"
+  },
+  {
+   "id": 779002095,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "score": [
+    2,
+    0
+   ],
+   "detail": "2:0 (1:0,1:0)",
+   "start": 1797088500,
+   "group": "liga"
+  },
+  {
+   "id": 778010972,
+   "tid": 2282697,
+   "tname": "España. Primera División RFEF. Grupo 1",
+   "home": "Zamora",
+   "away": "Barakaldo",
+   "score": [
+    0,
+    0
+   ],
+   "detail": "0:0 (0:0)",
+   "start": 1797089400,
+   "group": "liga"
+  },
+  {
+   "id": 779048265,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Málaga",
+   "away": "FC Barcelona",
+   "score": [
+    0,
+    6
+   ],
+   "detail": "0:6 (0:3,0:3)",
+   "start": 1797096600,
+   "group": "liga"
+  },
+  {
+   "id": 779091886,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Real Betis",
+   "away": "Racing de Santander",
+   "score": [
+    1,
+    1
+   ],
+   "detail": "1:1 (0:1,1:0)",
+   "start": 1797105600,
    "group": "liga"
   }
  ]
