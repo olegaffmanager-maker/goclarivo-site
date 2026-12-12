@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:20:18+00:00",
+ "updated": "2026-12-12T06:21:11+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,9 +11,9 @@
      "away": "Kansanshi Dynamos",
      "start": 1797076800,
      "odds": {
-      "1": 1.31,
-      "X": 3.98,
-      "2": 10.5
+      "1": 1.39,
+      "X": 3.6,
+      "2": 8.9
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/6e7d7d84d73e4d2a3a549cde5b928b06.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/564e1955156807d7afd5856092a26de2.png",
@@ -21,23 +21,23 @@
      "eid": 778408783,
      "tid": 327197,
      "coupon": {
-      "1": "A18PN",
-      "X": "F18PN",
-      "2": "K18PN"
+      "1": "CMFGQ",
+      "X": "3MFGQ",
+      "2": "JMFGQ"
      },
      "markets": {
       "dc": {
-       "1X": 1.024,
-       "12": 1.149,
-       "X2": 2.84
+       "1X": 1.05,
+       "12": 1.186,
+       "X2": 2.52
       },
       "ou25": {
-       "o": 2.08,
-       "u": 1.64
+       "o": 2.22,
+       "u": 1.56
       },
       "btts": {
-       "y": 2.6,
-       "n": 1.418
+       "y": 2.5,
+       "n": 1.448
       }
      },
      "stats": {
@@ -342,9 +342,9 @@
      "eid": 777875922,
      "tid": 327197,
      "coupon": {
-      "1": "918PN",
-      "X": "DA8PN",
-      "2": "GA8PN"
+      "1": "D5FGQ",
+      "X": "F5FGQ",
+      "2": "G5FGQ"
      },
      "markets": {
       "dc": {
@@ -640,6 +640,250 @@
         "bp": 7,
         "bc": 26,
         "pts": 4
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague. Play-offs"
+      ]
+     }
+    },
+    {
+     "tournament": "Zambia. Super League",
+     "home": "Kabwe Warriors",
+     "away": "Chirundu United",
+     "start": 1797080400,
+     "odds": {
+      "1": 2.02,
+      "X": 2.83,
+      "2": 3.835
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/bd732593c6fba4385869ca85ea730e4e.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/64f840b62e23e1eb74e1fb32f0760a8b.PNG",
+     "link": "https://1xlite-32085.pro/en/line/Football/327197-Zambia-Super-League/399945106-Kabwe-Warriors-Chirundu-United",
+     "eid": 778768101,
+     "tid": 327197,
+     "coupon": {
+      "1": "R5FGQ",
+      "X": "V5FGQ",
+      "2": "95FGQ"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.173,
+       "12": 1.31,
+       "X2": 1.61
+      },
+      "ou25": {
+       "o": 2.69,
+       "u": 1.363
+      },
+      "btts": {
+       "y": 2.24,
+       "n": 1.551
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1775385000,
+        "h": "Chirundu United",
+        "a": "Kabwe Warriors",
+        "s": [
+         3,
+         2
+        ],
+        "t": "Zambia Cup",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796562000,
+        "o": "Mutondo Stars",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795957200,
+        "o": "ZESCO United",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795611600,
+        "o": "Nkwazi",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795093200,
+        "o": "Mufulira Wanderers",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793797200,
+        "o": "Roan United",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796562000,
+        "o": "Nkwazi",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796216400,
+        "o": "Green Buffaloes",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795698000,
+        "o": "ZESCO United",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795075200,
+        "o": "Roan United",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793883600,
+        "o": "Green Eagles",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "Zambia. Super League",
+      "group": "Group B",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Green Eagles",
+        "pj": 11,
+        "g": 6,
+        "p": 1,
+        "n": 4,
+        "bp": 18,
+        "bc": 10,
+        "pts": 22
+       },
+       {
+        "pos": 2,
+        "team": "ZESCO United",
+        "pj": 11,
+        "g": 5,
+        "p": 1,
+        "n": 5,
+        "bp": 18,
+        "bc": 7,
+        "pts": 20
+       },
+       {
+        "pos": 3,
+        "team": "Green Buffaloes",
+        "pj": 10,
+        "g": 4,
+        "p": 2,
+        "n": 4,
+        "bp": 11,
+        "bc": 8,
+        "pts": 16
+       },
+       {
+        "pos": 4,
+        "team": "Chirundu United",
+        "pj": 10,
+        "g": 4,
+        "p": 4,
+        "n": 2,
+        "bp": 9,
+        "bc": 8,
+        "pts": 14
+       },
+       {
+        "pos": 5,
+        "team": "Red Arrows",
+        "pj": 8,
+        "g": 3,
+        "p": 2,
+        "n": 3,
+        "bp": 10,
+        "bc": 8,
+        "pts": 12
+       },
+       {
+        "pos": 6,
+        "team": "Roan United",
+        "pj": 10,
+        "g": 2,
+        "p": 3,
+        "n": 5,
+        "bp": 9,
+        "bc": 12,
+        "pts": 11
+       },
+       {
+        "pos": 7,
+        "team": "Nkwazi",
+        "pj": 11,
+        "g": 1,
+        "p": 2,
+        "n": 8,
+        "bp": 5,
+        "bc": 8,
+        "pts": 11
+       },
+       {
+        "pos": 8,
+        "team": "Kabwe Warriors",
+        "pj": 9,
+        "g": 2,
+        "p": 3,
+        "n": 4,
+        "bp": 9,
+        "bc": 11,
+        "pts": 10
+       },
+       {
+        "pos": 9,
+        "team": "Mutondo Stars",
+        "pj": 10,
+        "g": 1,
+        "p": 5,
+        "n": 4,
+        "bp": 10,
+        "bc": 20,
+        "pts": 7
+       },
+       {
+        "pos": 10,
+        "team": "Mufulira Wanderers",
+        "pj": 10,
+        "g": 0,
+        "p": 5,
+        "n": 5,
+        "bp": 4,
+        "bc": 11,
+        "pts": 5
        }
       ],
       "foot": [

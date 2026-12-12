@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:15:56+00:00",
+ "updated": "2026-12-12T06:11:27+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,606 +7,202 @@
    "matches": [
     {
      "tournament": "Chile. Primera Division",
-     "home": "Cobresal",
-     "away": "Colo-Colo",
-     "start": 1796590800,
+     "home": "Universidad Católica Santiago",
+     "away": "Everton de Vina del Mar",
+     "start": 1797282000,
      "odds": {
       "1": 1.89,
-      "X": 3.95,
-      "2": 3.15
+      "X": 3.68,
+      "2": 3.59
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/9cfea0b90ea6f856fa731658901b3784.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/01af75c004c05818c821d12f6764ed2f.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/397960573-Cobresal-Colo-Colo",
-     "eid": 775382766,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/62bdeb5499afe5f3955a4ba515276ad6.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/93b44ff614f4507fa04ba471b43b7de2.png",
+     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/399955304-Universidad-Catolica-Santiago-Everton-de-Vina-del-Mar",
+     "eid": 778758494,
      "tid": 28298,
      "coupon": {
-      "1": "AQQZF",
-      "X": "2QQZF",
-      "2": "EQQZF"
+      "1": "5TZ3Q",
+      "X": "TTZ3Q",
+      "2": "VTZ3Q"
      },
      "markets": {
       "dc": {
-       "1X": 1.27,
-       "12": 1.17,
-       "X2": 1.75
+       "1X": 1.25,
+       "12": 1.23,
+       "X2": 1.82
       },
       "ou25": {
-       "o": 1.37,
-       "u": 2.85
+       "o": 1.7,
+       "u": 2.06
       },
       "btts": {
-       "y": 1.35,
-       "n": 2.992
+       "y": 1.615,
+       "n": 2.172
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1781386200,
-        "h": "Colo-Colo",
-        "a": "Cobresal",
+        "d": 1788643800,
+        "h": "Everton de Vina del Mar",
+        "a": "Universidad Católica Santiago",
         "s": [
-         3,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1764365400,
-        "h": "Cobresal",
-        "a": "Colo-Colo",
-        "s": [
-         3,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1750197600,
-        "h": "Colo-Colo",
-        "a": "Cobresal",
-        "s": [
-         4,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1727564400,
-        "h": "Colo-Colo",
-        "a": "Cobresal",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1714849200,
-        "h": "Cobresal",
-        "a": "Colo-Colo",
-        "s": [
-         2,
-         2
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1695501000,
-        "h": "Colo-Colo",
-        "a": "Cobresal",
-        "s": [
-         6,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1679173200,
-        "h": "Cobresal",
-        "a": "Colo-Colo",
-        "s": [
-         3,
+         0,
          1
         ],
         "t": "Chile. Primera Division",
-        "hh": true
+        "hh": false
        },
        {
-        "d": 1663185600,
-        "h": "Cobresal",
-        "a": "Colo-Colo",
+        "d": 1782865800,
+        "h": "Universidad Católica Santiago",
+        "a": "Everton de Vina del Mar",
         "s": [
-         0,
-         2
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1795995000,
-        "o": "FC Nublense",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795208400,
-        "o": "Audax Italiano",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794160800,
-        "o": "Universidad de Chile",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1793556000,
-        "o": "Everton de Vina del Mar",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1792882800,
-        "o": "O'Higgins",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796248800,
-        "o": "O'Higgins",
-        "gf": 5,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795908600,
-        "o": "Deportes La Serena",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795381200,
-        "o": "Universidad Católica Santiago",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794607200,
-        "o": "Racing Club de Avellaneda",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794160800,
-        "o": "FC Nublense",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Chile. Primera Division",
-     "home": "Universidad de Chile",
-     "away": "Unión La Calera",
-     "start": 1796590800,
-     "odds": {
-      "1": 1.82,
-      "X": 3.8,
-      "2": 3.505
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/5580.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/02d71406353d9f7bd0f543e8a2503ada.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/397960570-Universidad-de-Chile-Union-La-Calera",
-     "eid": 775382762,
-     "tid": 28298,
-     "coupon": {
-      "1": "26QZF",
-      "X": "36QZF",
-      "2": "K6QZF"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.22,
-       "12": 1.18,
-       "X2": 1.8
-      },
-      "ou25": {
-       "o": 1.55,
-       "u": 2.3
-      },
-      "btts": {
-       "y": 1.5,
-       "n": 2.437
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1782952200,
-        "h": "Universidad de Chile",
-        "a": "Unión La Calera",
-        "s": [
-         0,
+         2,
          1
         ],
         "t": "Chile. Copa de Chile",
         "hh": true
        },
        {
-        "d": 1782343800,
-        "h": "Unión La Calera",
-        "a": "Universidad de Chile",
+        "d": 1782261000,
+        "h": "Everton de Vina del Mar",
+        "a": "Universidad Católica Santiago",
         "s": [
-         3,
+         1,
          3
         ],
         "t": "Chile. Copa de Chile",
         "hh": false
        },
        {
-        "d": 1781463600,
-        "h": "Unión La Calera",
-        "a": "Universidad de Chile",
+        "d": 1773531000,
+        "h": "Universidad Católica Santiago",
+        "a": "Everton de Vina del Mar",
         "s": [
          2,
          2
         ],
         "t": "Chile. Primera Division",
-        "hh": false
+        "hh": true
        },
        {
-        "d": 1778439600,
-        "h": "Unión La Calera",
-        "a": "Universidad de Chile",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Chile. Copa de la liga",
-        "hh": false
-       },
-       {
-        "d": 1774386000,
-        "h": "Universidad de Chile",
-        "a": "Unión La Calera",
+        "d": 1760896800,
+        "h": "Everton de Vina del Mar",
+        "a": "Universidad Católica Santiago",
         "s": [
          0,
+         3
+        ],
+        "t": "Chile. Primera Division",
+        "hh": false
+       },
+       {
+        "d": 1746988200,
+        "h": "Everton de Vina del Mar",
+        "a": "Universidad Católica Santiago",
+        "s": [
+         2,
          1
         ],
-        "t": "Chile. Copa de la liga",
-        "hh": true
-       },
-       {
-        "d": 1753740000,
-        "h": "Unión La Calera",
-        "a": "Universidad de Chile",
-        "s": [
-         0,
-         4
-        ],
-        "t": "Chile. Primera Division",
+        "t": "Chile. Copa de Chile",
         "hh": false
        },
        {
-        "d": 1740353400,
-        "h": "Universidad de Chile",
-        "a": "Unión La Calera",
+        "d": 1745616600,
+        "h": "Universidad Católica Santiago",
+        "a": "Everton de Vina del Mar",
         "s": [
-         1,
+         6,
          0
         ],
         "t": "Chile. Primera Division",
         "hh": true
        },
        {
-        "d": 1728172800,
-        "h": "Universidad de Chile",
-        "a": "Unión La Calera",
+        "d": 1737925200,
+        "h": "Universidad Católica Santiago",
+        "a": "Everton de Vina del Mar",
         "s": [
          1,
          0
         ],
-        "t": "Chile. Primera Division",
+        "t": "Chile. Copa de Chile",
         "hh": true
        }
       ],
       "f1": [
        {
-        "d": 1796331600,
-        "o": "Coquimbo Unido",
-        "gf": 2,
+        "d": 1796569200,
+        "o": "FC Universidad de Concepción",
+        "gf": 3,
         "ga": 0,
         "dom": false
        },
        {
         "d": 1795986000,
-        "o": "Club Deportes Concepcion",
-        "gf": 5,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795294800,
-        "o": "O'Higgins",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1794160800,
-        "o": "Cobresal",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1793916000,
-        "o": "Deportes Antofagasta",
-        "gf": 4,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1795995000,
-        "o": "FC Universidad de Concepción",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795557600,
-        "o": "Coquimbo Unido",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795217400,
-        "o": "Palestino",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1794169800,
         "o": "Huachipato",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793829600,
-        "o": "Coquimbo Unido",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "Chile. Primera Division",
-     "home": "O'Higgins",
-     "away": "Coquimbo Unido",
-     "start": 1796590800,
-     "odds": {
-      "1": 1.72,
-      "X": 3.65,
-      "2": 4.195
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/16a9c22c837f187650aae2fdabfaf540.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/5608.png",
-     "link": "https://1xlite-32085.pro/es/line/Football/28298-Chile-Primera-Division/397960571-O'Higgins-Coquimbo-Unido",
-     "eid": 775382764,
-     "tid": 28298,
-     "coupon": {
-      "1": "96QZF",
-      "X": "DRQZF",
-      "2": "GRQZF"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.15,
-       "12": 1.19,
-       "X2": 1.9
-      },
-      "ou25": {
-       "o": 1.65,
-       "u": 2.1
-      },
-      "btts": {
-       "y": 1.6,
-       "n": 2.222
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1794691800,
-        "h": "Coquimbo Unido",
-        "a": "O'Higgins",
-        "s": [
-         3,
-         0
-        ],
-        "t": "Chile. Copa de la liga (Play-off)",
-        "hh": false
-       },
-       {
-        "d": 1781368200,
-        "h": "Coquimbo Unido",
-        "a": "O'Higgins",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1761514200,
-        "h": "O'Higgins",
-        "a": "Coquimbo Unido",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1746311400,
-        "h": "Coquimbo Unido",
-        "a": "O'Higgins",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1726345800,
-        "h": "O'Higgins",
-        "a": "Coquimbo Unido",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       },
-       {
-        "d": 1713659400,
-        "h": "Coquimbo Unido",
-        "a": "O'Higgins",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1695425400,
-        "h": "Coquimbo Unido",
-        "a": "O'Higgins",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Chile. Primera Division",
-        "hh": false
-       },
-       {
-        "d": 1679173200,
-        "h": "O'Higgins",
-        "a": "Coquimbo Unido",
-        "s": [
-         0,
-         2
-        ],
-        "t": "Chile. Primera Division",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796248800,
-        "o": "Colo-Colo",
         "gf": 2,
-        "ga": 5,
-        "dom": true
-       },
-       {
-        "d": 1795995000,
-        "o": "Everton de Vina del Mar",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795294800,
-        "o": "Universidad de Chile",
-        "gf": 0,
         "ga": 1,
         "dom": true
        },
        {
-        "d": 1794691800,
-        "o": "Coquimbo Unido",
+        "d": 1795381200,
+        "o": "Colo-Colo",
         "gf": 0,
         "ga": 3,
         "dom": false
        },
        {
-        "d": 1794178800,
-        "o": "FC Universidad de Concepción",
-        "gf": 2,
-        "ga": 3,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796331600,
-        "o": "Universidad de Chile",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795899600,
+        "d": 1794151800,
         "o": "Deportes Limache",
         "gf": 3,
-        "ga": 1,
+        "ga": 0,
         "dom": true
        },
        {
-        "d": 1795557600,
-        "o": "Unión La Calera",
+        "d": 1793547000,
+        "o": "Universidad de Chile",
         "gf": 1,
-        "ga": 1,
+        "ga": 0,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796504400,
+        "o": "Palestino",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795995000,
+        "o": "O'Higgins",
+        "gf": 2,
+        "ga": 2,
         "dom": true
        },
        {
         "d": 1795273200,
-        "o": "Everton de Vina del Mar",
-        "gf": 2,
-        "ga": 1,
+        "o": "Coquimbo Unido",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794083400,
+        "o": "Club Deportes Concepcion",
+        "gf": 0,
+        "ga": 2,
         "dom": true
        },
        {
-        "d": 1794691800,
-        "o": "O'Higgins",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
+        "d": 1793556000,
+        "o": "Cobresal",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
        }
       ]
      }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:22:44+00:00",
+ "updated": "2026-12-12T06:23:43+00:00",
  "backfilled": [
   2783103,
   1122087,
@@ -20,20 +20,6 @@
   2486354
  ],
  "matches": [
-  {
-   "id": 668796340,
-   "tid": 330475,
-   "tname": "India. Bangalore. Super Division",
-   "home": "ASC",
-   "away": "Rebels Bangalore",
-   "score": [
-    2,
-    2
-   ],
-   "detail": "2:2 (0:2,2:0)",
-   "start": 1762493400,
-   "group": "liga"
-  },
   {
    "id": 668821643,
    "tid": 330475,
@@ -10661,6 +10647,20 @@
    "group": "liga"
   },
   {
+   "id": 777764835,
+   "tid": 253537,
+   "tname": "India. I-League",
+   "home": "Mohammedan Kolkata",
+   "away": "Samaleswari",
+   "score": [
+    0,
+    0
+   ],
+   "detail": "0:0 (0:0)",
+   "start": 1796821200,
+   "group": "liga"
+  },
+  {
    "id": 778128001,
    "tid": 1122087,
    "tname": "India. Super League",
@@ -10798,6 +10798,34 @@
    ],
    "detail": "2:3 (1:2,1:1)",
    "start": 1796977800,
+   "group": "liga"
+  },
+  {
+   "id": 778643373,
+   "tid": 2639174,
+   "tname": "India. Guwahati Premier League",
+   "home": "ASEB SC",
+   "away": "Girijananda",
+   "score": [
+    0,
+    1
+   ],
+   "detail": "0:1 (0:1,0:0)",
+   "start": 1796986800,
+   "group": "liga"
+  },
+  {
+   "id": 778844089,
+   "tid": 2626978,
+   "tname": "India. I-League. Third Division",
+   "home": "Clube de Salgaocar",
+   "away": "Garhwal Heroes",
+   "score": [
+    0,
+    1
+   ],
+   "detail": "0:1 (0:0,0:1)",
+   "start": 1797046200,
    "group": "liga"
   }
  ]
