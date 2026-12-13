@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:46:14+00:00",
+ "updated": "2026-12-13T13:55:42+00:00",
  "backfilled": [
   276999,
   1706694,
@@ -9,20 +9,6 @@
   2582178
  ],
  "matches": [
-  {
-   "id": 669034070,
-   "tid": 276999,
-   "tname": "Ecuador. Serie A",
-   "home": "Deportivo Cuenca",
-   "away": "Club Social y Deportivo Macará",
-   "score": [
-    0,
-    2
-   ],
-   "detail": "0:2 (0:1,0:1)",
-   "start": 1762560000,
-   "group": "liga"
-  },
   {
    "id": 669306350,
    "tid": 276999,
@@ -5215,6 +5201,34 @@
    ],
    "detail": "1:1 (1:1,0:0)",
    "start": 1797021000,
+   "group": "liga"
+  },
+  {
+   "id": 779111919,
+   "tid": 276999,
+   "tname": "Ecuador. Serie A",
+   "home": "Delfin",
+   "away": "Técnico Universitario",
+   "score": [
+    1,
+    0
+   ],
+   "detail": "1:0 (1:0,0:0)",
+   "start": 1797111000,
+   "group": "liga"
+  },
+  {
+   "id": 779112740,
+   "tid": 276999,
+   "tname": "Ecuador. Serie A",
+   "home": "Orense Sporting Club",
+   "away": "Manta",
+   "score": [
+    4,
+    0
+   ],
+   "detail": "4:0 (2:0,2:0)",
+   "start": 1797111000,
    "group": "liga"
   }
  ]
