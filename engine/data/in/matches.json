@@ -1,407 +1,127 @@
 {
- "updated": "2026-12-13T14:04:20+00:00",
+ "updated": "2026-12-14T06:00:03+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
     {
-     "tournament": "India. I-League. Third Division",
-     "home": "NEROCA",
-     "away": "Garhwal Heroes",
-     "start": 1797219000,
+     "tournament": "India. Mumbai. Premier League",
+     "home": "PIFA Sports",
+     "away": "Bank Of India",
+     "start": 1797229800,
      "odds": {
-      "1": 3.16,
-      "X": 3.24,
-      "2": 2.07
+      "1": 1.48,
+      "X": 4.33,
+      "2": 4.95
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/b2149289de28547500570ee22bf71136.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/45d9fc8096df854c1819a7f50441d3a4.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/2626978-India-I-League-Third-Division/400175888-NEROCA-Garhwal-Heroes",
-     "eid": 779201685,
-     "tid": 2626978,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/8edda53605f39588b482d727e8e6ea1c.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/1304141.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/2783103-India-Mumbai-Premier-League/400187034-PIFA-Sports-Bank-Of-India",
+     "eid": 779203915,
+     "tid": 2783103,
      "coupon": {
-      "1": "2HUDS",
-      "X": "GHUDS",
-      "2": "RHUDS"
+      "1": "FB7CT",
+      "X": "3B7CT",
+      "2": "GB7CT"
      },
      "markets": {
       "dc": {
-       "1X": 1.58,
-       "12": 1.24,
-       "X2": 1.26
+       "1X": 1.098,
+       "12": 1.123,
+       "X2": 2.27
       },
       "ou25": {
-       "o": 1.99,
-       "u": 1.7
+       "o": 1.21,
+       "u": 3.58
       },
       "btts": {
-       "y": 1.78,
-       "n": 1.892
+       "y": 1.3,
+       "n": 3.12
       }
-     },
-     "stats": {
-      "h2h": [],
-      "f1": [
-       {
-        "d": 1797082200,
-        "o": "Nongkseh",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1796873400,
-        "o": "Clube de Salgaocar",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796700600,
-        "o": "Kickstart",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1796527800,
-        "o": "Godavari",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793331000,
-        "o": "Klasa",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797046200,
-        "o": "Clube de Salgaocar",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796891400,
-        "o": "Godavari",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796736600,
-        "o": "Nongkseh",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1796545800,
-        "o": "Kickstart",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793352600,
-        "o": "Techtro Swades United",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "India. I-League. Third Division (Promotion - Group)",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Nongkseh",
-        "pj": 4,
-        "g": 2,
-        "p": 1,
-        "n": 1,
-        "bp": 6,
-        "bc": 4,
-        "pts": 7
-       },
-       {
-        "pos": 2,
-        "team": "Garhwal Heroes",
-        "pj": 4,
-        "g": 2,
-        "p": 1,
-        "n": 1,
-        "bp": 5,
-        "bc": 4,
-        "pts": 7
-       },
-       {
-        "pos": 3,
-        "team": "Kickstart",
-        "pj": 4,
-        "g": 2,
-        "p": 2,
-        "n": 0,
-        "bp": 4,
-        "bc": 4,
-        "pts": 6
-       },
-       {
-        "pos": 4,
-        "team": "Godavari",
-        "pj": 4,
-        "g": 1,
-        "p": 1,
-        "n": 2,
-        "bp": 2,
-        "bc": 2,
-        "pts": 5
-       },
-       {
-        "pos": 5,
-        "team": "NEROCA",
-        "pj": 4,
-        "g": 1,
-        "p": 2,
-        "n": 1,
-        "bp": 2,
-        "bc": 4,
-        "pts": 4
-       },
-       {
-        "pos": 6,
-        "team": "Clube de Salgaocar",
-        "pj": 4,
-        "g": 1,
-        "p": 2,
-        "n": 1,
-        "bp": 3,
-        "bc": 4,
-        "pts": 4
-       }
-      ],
-      "foot": [
-       "Promotion - I-League"
-      ]
      }
     },
     {
-     "tournament": "India. I-League. Third Division",
-     "home": "Clube de Salgaocar",
-     "away": "Kickstart",
-     "start": 1797222600,
+     "tournament": "India. Delhi. Premier League",
+     "home": "Indian Air Force",
+     "away": "Noida City",
+     "start": 1797229800,
      "odds": {
-      "1": 2.77,
-      "X": 3.38,
-      "2": 2.21
+      "1": 4.15,
+      "X": 3.72,
+      "2": 1.67
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/1c93b0c2ec6ce035c4a16835b3b8d957.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/fcd1a4a656f5e4e10170fd8744a459f1.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/2626978-India-I-League-Third-Division/400184823-Clube-de-Salgaocar-Kickstart",
-     "eid": 779201688,
-     "tid": 2626978,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/53fac4edfa81fead2d8c8541b62df941.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/d5003047b19536e956360cad25d68ce7.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/2477839-India-Delhi-Premier-League/400163115-Indian-Air-Force-Noida-City",
+     "eid": 779437822,
+     "tid": 2477839,
      "coupon": {
-      "1": "VJUDS",
-      "X": "C4UDS",
-      "2": "J4UDS"
+      "1": "4B7CT",
+      "X": "KB7CT",
+      "2": "NB7CT"
      },
      "markets": {
       "dc": {
-       "1X": 1.51,
-       "12": 1.22,
-       "X2": 1.333
+       "1X": 1.94,
+       "12": 1.173,
+       "X2": 1.144
       },
       "ou25": {
-       "o": 1.66,
-       "u": 2.05
+       "o": 1.615,
+       "u": 2.12
       },
       "btts": {
-       "y": 1.55,
-       "n": 2.245
+       "y": 1.6,
+       "n": 2.15
       }
+     }
+    },
+    {
+     "tournament": "India. Guwahati Premier League",
+     "home": "Oil India",
+     "away": "Jwlwi United",
+     "start": 1797237000,
+     "odds": {
+      "1": 1.65,
+      "X": 3.84,
+      "2": 4.14
      },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1793701800,
-        "h": "Kickstart",
-        "a": "Clube de Salgaocar",
-        "s": [
-         1,
-         2
-        ],
-        "t": "India. I-League. Third Division",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797046200,
-        "o": "Garhwal Heroes",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796873400,
-        "o": "NEROCA",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796718600,
-        "o": "Godavari",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796563800,
-        "o": "Nongkseh",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794220200,
-        "o": "GOG FCC",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797064200,
-        "o": "Godavari",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796909400,
-        "o": "Nongkseh",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796700600,
-        "o": "NEROCA",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796545800,
-        "o": "Garhwal Heroes",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794193200,
-        "o": "Zinc Academy",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       }
-      ]
+     "img1": "https://nimblecd.com/sfiles/logo_teams/a7f01c0c4633007aef60bbba22e9c750.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/717dacd1c6d02e3f07421fd644d26d50.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/2639174-India-Guwahati-Premier-League/400178560-Oil-India-Jwlwi-United",
+     "eid": 779193134,
+     "tid": 2639174,
+     "coupon": {
+      "1": "VB7CT",
+      "X": "LC7CT",
+      "2": "8C7CT"
      },
-     "table": {
-      "title": "India. I-League. Third Division (Promotion - Group)",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Nongkseh",
-        "pj": 4,
-        "g": 2,
-        "p": 1,
-        "n": 1,
-        "bp": 6,
-        "bc": 4,
-        "pts": 7
-       },
-       {
-        "pos": 2,
-        "team": "Garhwal Heroes",
-        "pj": 4,
-        "g": 2,
-        "p": 1,
-        "n": 1,
-        "bp": 5,
-        "bc": 4,
-        "pts": 7
-       },
-       {
-        "pos": 3,
-        "team": "Kickstart",
-        "pj": 4,
-        "g": 2,
-        "p": 2,
-        "n": 0,
-        "bp": 4,
-        "bc": 4,
-        "pts": 6
-       },
-       {
-        "pos": 4,
-        "team": "Godavari",
-        "pj": 4,
-        "g": 1,
-        "p": 1,
-        "n": 2,
-        "bp": 2,
-        "bc": 2,
-        "pts": 5
-       },
-       {
-        "pos": 5,
-        "team": "NEROCA",
-        "pj": 4,
-        "g": 1,
-        "p": 2,
-        "n": 1,
-        "bp": 2,
-        "bc": 4,
-        "pts": 4
-       },
-       {
-        "pos": 6,
-        "team": "Clube de Salgaocar",
-        "pj": 4,
-        "g": 1,
-        "p": 2,
-        "n": 1,
-        "bp": 3,
-        "bc": 4,
-        "pts": 4
-       }
-      ],
-      "foot": [
-       "Promotion - I-League"
-      ]
+     "markets": {
+      "dc": {
+       "1X": 1.144,
+       "12": 1.162,
+       "X2": 1.97
+      },
+      "ou25": {
+       "o": 1.54,
+       "u": 2.27
+      },
+      "btts": {
+       "y": 1.54,
+       "n": 2.265
+      }
      }
     },
     {
      "tournament": "India. I-League. Third Division",
      "home": "Nongkseh",
      "away": "Godavari",
-     "start": 1797229800,
+     "start": 1797237000,
      "odds": {
-      "1": 1.42,
-      "X": 4.25,
-      "2": 5.92
+      "1": 1.635,
+      "X": 3.78,
+      "2": 4.3
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/8a9055d2c8e2dffc2cb4ad1fc5e5fe8c.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/4e69ecf0dd29c58323ff0425215b7762.png",
@@ -409,23 +129,23 @@
      "eid": 779201085,
      "tid": 2626978,
      "coupon": {
-      "1": "1KUDS",
-      "X": "KKUDS",
-      "2": "6KUDS"
+      "1": "C27CT",
+      "X": "E27CT",
+      "2": "F27CT"
      },
      "markets": {
       "dc": {
-       "1X": 1.059,
-       "12": 1.129,
-       "X2": 2.43
+       "1X": 1.132,
+       "12": 1.168,
+       "X2": 2.0
       },
       "ou25": {
-       "o": 1.58,
-       "u": 2.18
+       "o": 1.76,
+       "u": 1.92
       },
       "btts": {
-       "y": 1.69,
-       "n": 2.005
+       "y": 1.727,
+       "n": 1.954
       }
      },
      "stats": {
@@ -594,114 +314,6 @@
      }
     },
     {
-     "tournament": "India. Delhi. Premier League",
-     "home": "Indian Air Force",
-     "away": "Noida City",
-     "start": 1797229800,
-     "odds": {
-      "1": 4.135,
-      "X": 3.7,
-      "2": 1.73
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/53fac4edfa81fead2d8c8541b62df941.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/d5003047b19536e956360cad25d68ce7.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/2477839-India-Delhi-Premier-League/400163115-Indian-Air-Force-Noida-City",
-     "eid": 779165980,
-     "tid": 2477839,
-     "coupon": {
-      "1": "3LUDS",
-      "X": "5LUDS",
-      "2": "6LUDS"
-     },
-     "markets": {
-      "dc": {
-       "1X": 2.0,
-       "12": 1.23,
-       "X2": 1.19
-      },
-      "ou25": {
-       "o": 1.62,
-       "u": 2.16
-      },
-      "btts": {
-       "y": 1.689,
-       "n": 2.164
-      }
-     }
-    },
-    {
-     "tournament": "India. Mumbai. Premier League",
-     "home": "PIFA Sports",
-     "away": "Bank Of India",
-     "start": 1797229800,
-     "odds": {
-      "1": 1.74,
-      "X": 4.05,
-      "2": 3.495
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/8edda53605f39588b482d727e8e6ea1c.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/1304141.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/2783103-India-Mumbai-Premier-League/400187034-PIFA-Sports-Bank-Of-India",
-     "eid": 779203915,
-     "tid": 2783103,
-     "coupon": {
-      "1": "7LUDS",
-      "X": "BMUDS",
-      "2": "3MUDS"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.21,
-       "12": 1.144,
-       "X2": 1.86
-      },
-      "ou25": {
-       "o": 1.38,
-       "u": 2.625
-      },
-      "btts": {
-       "y": 1.4,
-       "n": 2.661
-      }
-     }
-    },
-    {
-     "tournament": "India. Guwahati Premier League",
-     "home": "Oil India",
-     "away": "Jwlwi United",
-     "start": 1797237000,
-     "odds": {
-      "1": 1.65,
-      "X": 3.84,
-      "2": 4.14
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/a7f01c0c4633007aef60bbba22e9c750.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/717dacd1c6d02e3f07421fd644d26d50.png",
-     "link": "https://1xlite-32085.pro/en/line/Football/2639174-India-Guwahati-Premier-League/400178560-Oil-India-Jwlwi-United",
-     "eid": 779193134,
-     "tid": 2639174,
-     "coupon": {
-      "1": "5MUDS",
-      "X": "SMUDS",
-      "2": "YMUDS"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.144,
-       "12": 1.162,
-       "X2": 1.97
-      },
-      "ou25": {
-       "o": 1.54,
-       "u": 2.27
-      },
-      "btts": {
-       "y": 1.54,
-       "n": 2.265
-      }
-     }
-    },
-    {
      "tournament": "India. I-League",
      "home": "Rajasthan United",
      "away": "Bengaluru United",
@@ -717,9 +329,9 @@
      "eid": 778852284,
      "tid": 253537,
      "coupon": {
-      "1": "A5UDS",
-      "X": "G5UDS",
-      "2": "M5UDS"
+      "1": "K27CT",
+      "X": "M27CT",
+      "2": "N27CT"
      },
      "markets": {
       "dc": {
@@ -885,6 +497,17 @@
        },
        {
         "pos": 7,
+        "team": "Samaleswari",
+        "pj": 7,
+        "g": 2,
+        "p": 4,
+        "n": 1,
+        "bp": 10,
+        "bc": 12,
+        "pts": 7
+       },
+       {
+        "pos": 8,
         "team": "Bengaluru United",
         "pj": 5,
         "g": 1,
@@ -895,26 +518,15 @@
         "pts": 6
        },
        {
-        "pos": 8,
-        "team": "Shillong Lajong",
-        "pj": 6,
-        "g": 1,
-        "p": 3,
-        "n": 2,
-        "bp": 6,
-        "bc": 8,
-        "pts": 5
-       },
-       {
         "pos": 9,
-        "team": "Samaleswari",
-        "pj": 6,
+        "team": "Shillong Lajong",
+        "pj": 7,
         "g": 1,
         "p": 4,
-        "n": 1,
-        "bp": 7,
-        "bc": 12,
-        "pts": 4
+        "n": 2,
+        "bp": 6,
+        "bc": 11,
+        "pts": 5
        },
        {
         "pos": 10,
@@ -951,9 +563,9 @@
      "away": "Girijananda",
      "start": 1797246000,
      "odds": {
-      "1": 3.805,
-      "X": 3.88,
-      "2": 1.7
+      "1": 3.79,
+      "X": 3.84,
+      "2": 1.71
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/65d0d8dbce4b2c73e88377f7e3e59df4.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/a95fee529daf8361b6e24f2b225a9d58.png",
@@ -961,23 +573,23 @@
      "eid": 779201682,
      "tid": 2639174,
      "coupon": {
-      "1": "1NUDS",
-      "X": "3NUDS",
-      "2": "JNUDS"
+      "1": "T27CT",
+      "X": "727CT",
+      "2": "X27CT"
      },
      "markets": {
       "dc": {
-       "1X": 1.909,
-       "12": 1.158,
-       "X2": 1.173
+       "1X": 1.89,
+       "12": 1.162,
+       "X2": 1.175
       },
       "ou25": {
-       "o": 1.54,
-       "u": 2.27
+       "o": 1.64,
+       "u": 2.08
       },
       "btts": {
-       "y": 1.53,
-       "n": 2.286
+       "y": 1.61,
+       "n": 2.13
       }
      }
     },
@@ -997,9 +609,9 @@
      "eid": 778392010,
      "tid": 1122087,
      "coupon": {
-      "1": "MNUDS",
-      "X": "VNUDS",
-      "2": "APUDS"
+      "1": "Z27CT",
+      "X": "BD7CT",
+      "2": "2D7CT"
      },
      "markets": {
       "dc": {
@@ -1222,13 +834,13 @@
        {
         "pos": 5,
         "team": "Goa",
-        "pj": 8,
+        "pj": 9,
         "g": 4,
         "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 14
+        "n": 3,
+        "bp": 17,
+        "bc": 13,
+        "pts": 15
        },
        {
         "pos": 6,
@@ -1254,6 +866,17 @@
        },
        {
         "pos": 8,
+        "team": "East Bengal",
+        "pj": 7,
+        "g": 3,
+        "p": 3,
+        "n": 1,
+        "bp": 16,
+        "bc": 10,
+        "pts": 10
+       },
+       {
+        "pos": 9,
         "team": "Sporting Delhi",
         "pj": 8,
         "g": 2,
@@ -1264,26 +887,15 @@
         "pts": 10
        },
        {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 14,
-        "bc": 10,
-        "pts": 7
-       },
-       {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 8,
+        "pj": 9,
         "g": 2,
         "p": 6,
-        "n": 0,
-        "bp": 7,
-        "bc": 20,
-        "pts": 6
+        "n": 1,
+        "bp": 9,
+        "bc": 22,
+        "pts": 7
        },
        {
         "pos": 11,
@@ -1299,12 +911,12 @@
        {
         "pos": 12,
         "team": "Mumbai City",
-        "pj": 7,
+        "pj": 8,
         "g": 0,
-        "p": 5,
+        "p": 6,
         "n": 2,
         "bp": 4,
-        "bc": 12,
+        "bc": 14,
         "pts": 2
        },
        {
@@ -1327,6 +939,506 @@
      }
     },
     {
+     "tournament": "India. I-League",
+     "home": "Chanmari",
+     "away": "Gokulam Kerala",
+     "start": 1797330600,
+     "odds": {
+      "1": 2.55,
+      "X": 3.7,
+      "2": 2.4
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/abba7c83819484f8921a50cfbf08e6c9.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/1096457.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/253537-India-I-League/400339227-Chanmari-Gokulam-Kerala",
+     "eid": 779487194,
+     "tid": 253537,
+     "coupon": {
+      "1": "GD7CT",
+      "X": "HD7CT",
+      "2": "KD7CT"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.51,
+       "12": 1.23,
+       "X2": 1.45
+      },
+      "ou25": {
+       "o": 1.68,
+       "u": 2.06
+      },
+      "btts": {
+       "y": 1.59,
+       "n": 2.231
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1772197200,
+        "h": "Chanmari",
+        "a": "Gokulam Kerala",
+        "s": [
+         0,
+         0
+        ],
+        "t": "India. I-League",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796646600,
+        "o": "Nagaland United",
+        "gf": 3,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796130000,
+        "o": "Mohammedan Kolkata",
+        "gf": 3,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795525200,
+        "o": "Sreenidi Deccan",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795167000,
+        "o": "Rajasthan United",
+        "gf": 4,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794738600,
+        "o": "Dempo",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796734800,
+        "o": "Real Kashmir",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1796034600,
+        "o": "Sreenidi Deccan",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795179600,
+        "o": "Mohammedan Kolkata",
+        "gf": 4,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794661200,
+        "o": "Nagaland United",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1794043800,
+        "o": "Rajasthan United",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       }
+      ]
+     },
+     "table": {
+      "title": "India Championship",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Nagaland United",
+        "pj": 6,
+        "g": 4,
+        "p": 2,
+        "n": 0,
+        "bp": 13,
+        "bc": 8,
+        "pts": 12
+       },
+       {
+        "pos": 2,
+        "team": "Dempo",
+        "pj": 7,
+        "g": 4,
+        "p": 3,
+        "n": 0,
+        "bp": 11,
+        "bc": 10,
+        "pts": 12
+       },
+       {
+        "pos": 3,
+        "team": "Sreenidi Deccan",
+        "pj": 6,
+        "g": 3,
+        "p": 1,
+        "n": 2,
+        "bp": 9,
+        "bc": 7,
+        "pts": 11
+       },
+       {
+        "pos": 4,
+        "team": "Chanmari",
+        "pj": 5,
+        "g": 3,
+        "p": 1,
+        "n": 1,
+        "bp": 11,
+        "bc": 7,
+        "pts": 10
+       },
+       {
+        "pos": 5,
+        "team": "Gokulam Kerala",
+        "pj": 5,
+        "g": 3,
+        "p": 2,
+        "n": 0,
+        "bp": 7,
+        "bc": 6,
+        "pts": 9
+       },
+       {
+        "pos": 6,
+        "team": "Real Kashmir",
+        "pj": 6,
+        "g": 2,
+        "p": 2,
+        "n": 2,
+        "bp": 9,
+        "bc": 9,
+        "pts": 8
+       },
+       {
+        "pos": 7,
+        "team": "Samaleswari",
+        "pj": 7,
+        "g": 2,
+        "p": 4,
+        "n": 1,
+        "bp": 10,
+        "bc": 12,
+        "pts": 7
+       },
+       {
+        "pos": 8,
+        "team": "Bengaluru United",
+        "pj": 5,
+        "g": 1,
+        "p": 1,
+        "n": 3,
+        "bp": 7,
+        "bc": 7,
+        "pts": 6
+       },
+       {
+        "pos": 9,
+        "team": "Shillong Lajong",
+        "pj": 7,
+        "g": 1,
+        "p": 4,
+        "n": 2,
+        "bp": 6,
+        "bc": 11,
+        "pts": 5
+       },
+       {
+        "pos": 10,
+        "team": "Rajasthan United",
+        "pj": 6,
+        "g": 1,
+        "p": 4,
+        "n": 1,
+        "bp": 4,
+        "bc": 10,
+        "pts": 4
+       },
+       {
+        "pos": 11,
+        "team": "Mohammedan Kolkata",
+        "pj": 0,
+        "g": 0,
+        "p": 0,
+        "n": 0,
+        "bp": 0,
+        "bc": 0,
+        "pts": 0
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague",
+       "Relegation - I-League"
+      ]
+     }
+    },
+    {
+     "tournament": "India. I-League",
+     "home": "Nagaland United",
+     "away": "Sreenidi Deccan",
+     "start": 1797339600,
+     "odds": {
+      "1": 2.817,
+      "X": 3.6,
+      "2": 2.26
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/4f572acae700e3e5d31bede6288195ef.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/a98e8b7061245a51eef2bad957906f8f.png",
+     "link": "https://1xlite-32085.pro/en/line/Football/253537-India-I-League/400336302-Nagaland-United-Sreenidi-Deccan",
+     "eid": 779487197,
+     "tid": 253537,
+     "coupon": {
+      "1": "5D7CT",
+      "X": "PD7CT",
+      "2": "6D7CT"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.58,
+       "12": 1.24,
+       "X2": 1.38
+      },
+      "ou25": {
+       "o": 1.68,
+       "u": 2.06
+      },
+      "btts": {
+       "y": 1.59,
+       "n": 2.231
+      }
+     },
+     "stats": {
+      "h2h": [],
+      "f1": [
+       {
+        "d": 1796646600,
+        "o": "Chanmari",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1796043600,
+        "o": "Dempo",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795611600,
+        "o": "Shillong Lajong",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795093200,
+        "o": "Samaleswari",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1794661200,
+        "o": "Gokulam Kerala",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1796034600,
+        "o": "Gokulam Kerala",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795525200,
+        "o": "Chanmari",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795006800,
+        "o": "Bengaluru United",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794574800,
+        "o": "Shillong Lajong",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794056400,
+        "o": "Real Kashmir",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       }
+      ]
+     },
+     "table": {
+      "title": "India Championship",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Nagaland United",
+        "pj": 6,
+        "g": 4,
+        "p": 2,
+        "n": 0,
+        "bp": 13,
+        "bc": 8,
+        "pts": 12
+       },
+       {
+        "pos": 2,
+        "team": "Dempo",
+        "pj": 7,
+        "g": 4,
+        "p": 3,
+        "n": 0,
+        "bp": 11,
+        "bc": 10,
+        "pts": 12
+       },
+       {
+        "pos": 3,
+        "team": "Sreenidi Deccan",
+        "pj": 6,
+        "g": 3,
+        "p": 1,
+        "n": 2,
+        "bp": 9,
+        "bc": 7,
+        "pts": 11
+       },
+       {
+        "pos": 4,
+        "team": "Chanmari",
+        "pj": 5,
+        "g": 3,
+        "p": 1,
+        "n": 1,
+        "bp": 11,
+        "bc": 7,
+        "pts": 10
+       },
+       {
+        "pos": 5,
+        "team": "Gokulam Kerala",
+        "pj": 5,
+        "g": 3,
+        "p": 2,
+        "n": 0,
+        "bp": 7,
+        "bc": 6,
+        "pts": 9
+       },
+       {
+        "pos": 6,
+        "team": "Real Kashmir",
+        "pj": 6,
+        "g": 2,
+        "p": 2,
+        "n": 2,
+        "bp": 9,
+        "bc": 9,
+        "pts": 8
+       },
+       {
+        "pos": 7,
+        "team": "Samaleswari",
+        "pj": 7,
+        "g": 2,
+        "p": 4,
+        "n": 1,
+        "bp": 10,
+        "bc": 12,
+        "pts": 7
+       },
+       {
+        "pos": 8,
+        "team": "Bengaluru United",
+        "pj": 5,
+        "g": 1,
+        "p": 1,
+        "n": 3,
+        "bp": 7,
+        "bc": 7,
+        "pts": 6
+       },
+       {
+        "pos": 9,
+        "team": "Shillong Lajong",
+        "pj": 7,
+        "g": 1,
+        "p": 4,
+        "n": 2,
+        "bp": 6,
+        "bc": 11,
+        "pts": 5
+       },
+       {
+        "pos": 10,
+        "team": "Rajasthan United",
+        "pj": 6,
+        "g": 1,
+        "p": 4,
+        "n": 1,
+        "bp": 4,
+        "bc": 10,
+        "pts": 4
+       },
+       {
+        "pos": 11,
+        "team": "Mohammedan Kolkata",
+        "pj": 0,
+        "g": 0,
+        "p": 0,
+        "n": 0,
+        "bp": 0,
+        "bc": 0,
+        "pts": 0
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague",
+       "Relegation - I-League"
+      ]
+     }
+    },
+    {
      "tournament": "India. Super League",
      "home": "Chennaiyin",
      "away": "Inter Kashi",
@@ -1342,13 +1454,13 @@
      "eid": 778996256,
      "tid": 1122087,
      "coupon": {
-      "1": "GQUDS",
-      "X": "RQUDS",
-      "2": "T6UDS"
+      "1": "UD7CT",
+      "X": "VD7CT",
+      "2": "8D7CT"
      },
      "markets": {
       "dc": {
-       "1X": 1.018,
+       "1X": 1.03,
        "12": 1.057,
        "X2": 4.05
       },
@@ -1501,13 +1613,13 @@
        {
         "pos": 5,
         "team": "Goa",
-        "pj": 8,
+        "pj": 9,
         "g": 4,
         "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 14
+        "n": 3,
+        "bp": 17,
+        "bc": 13,
+        "pts": 15
        },
        {
         "pos": 6,
@@ -1533,6 +1645,17 @@
        },
        {
         "pos": 8,
+        "team": "East Bengal",
+        "pj": 7,
+        "g": 3,
+        "p": 3,
+        "n": 1,
+        "bp": 16,
+        "bc": 10,
+        "pts": 10
+       },
+       {
+        "pos": 9,
         "team": "Sporting Delhi",
         "pj": 8,
         "g": 2,
@@ -1543,26 +1666,15 @@
         "pts": 10
        },
        {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 14,
-        "bc": 10,
-        "pts": 7
-       },
-       {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 8,
+        "pj": 9,
         "g": 2,
         "p": 6,
-        "n": 0,
-        "bp": 7,
-        "bc": 20,
-        "pts": 6
+        "n": 1,
+        "bp": 9,
+        "bc": 22,
+        "pts": 7
        },
        {
         "pos": 11,
@@ -1578,12 +1690,12 @@
        {
         "pos": 12,
         "team": "Mumbai City",
-        "pj": 7,
+        "pj": 8,
         "g": 0,
-        "p": 5,
+        "p": 6,
         "n": 2,
         "bp": 4,
-        "bc": 12,
+        "bc": 14,
         "pts": 2
        },
        {
@@ -1621,9 +1733,9 @@
      "eid": 778392013,
      "tid": 1122087,
      "coupon": {
-      "1": "5RUDS",
-      "X": "RRUDS",
-      "2": "ZRUDS"
+      "1": "1E7CT",
+      "X": "CE7CT",
+      "2": "EE7CT"
      },
      "markets": {
       "dc": {
@@ -1857,13 +1969,13 @@
        {
         "pos": 5,
         "team": "Goa",
-        "pj": 8,
+        "pj": 9,
         "g": 4,
         "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 14
+        "n": 3,
+        "bp": 17,
+        "bc": 13,
+        "pts": 15
        },
        {
         "pos": 6,
@@ -1889,6 +2001,17 @@
        },
        {
         "pos": 8,
+        "team": "East Bengal",
+        "pj": 7,
+        "g": 3,
+        "p": 3,
+        "n": 1,
+        "bp": 16,
+        "bc": 10,
+        "pts": 10
+       },
+       {
+        "pos": 9,
         "team": "Sporting Delhi",
         "pj": 8,
         "g": 2,
@@ -1899,26 +2022,15 @@
         "pts": 10
        },
        {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 14,
-        "bc": 10,
-        "pts": 7
-       },
-       {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 8,
+        "pj": 9,
         "g": 2,
         "p": 6,
-        "n": 0,
-        "bp": 7,
-        "bc": 20,
-        "pts": 6
+        "n": 1,
+        "bp": 9,
+        "bc": 22,
+        "pts": 7
        },
        {
         "pos": 11,
@@ -1934,12 +2046,12 @@
        {
         "pos": 12,
         "team": "Mumbai City",
-        "pj": 7,
+        "pj": 8,
         "g": 0,
-        "p": 5,
+        "p": 6,
         "n": 2,
         "bp": 4,
-        "bc": 12,
+        "bc": 14,
         "pts": 2
        },
        {
@@ -1967,9 +2079,9 @@
      "away": "Mohun Bagan Super Giant",
      "start": 1797507000,
      "odds": {
-      "1": 4.785,
-      "X": 3.92,
-      "2": 1.56
+      "1": 4.42,
+      "X": 3.82,
+      "2": 1.62
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/9fef2f745d6024fa111783769ae66ef5.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/c3793ddae9722d587e72e881628f72e6.png",
@@ -1977,23 +2089,23 @@
      "eid": 779280532,
      "tid": 1122087,
      "coupon": {
-      "1": "6SUDS",
-      "X": "7SUDS",
-      "2": "ATUDS"
+      "1": "ME7CT",
+      "X": "QE7CT",
+      "2": "6E7CT"
      },
      "markets": {
       "dc": {
-       "1X": 2.14,
-       "12": 1.16,
-       "X2": 1.105
+       "1X": 2.03,
+       "12": 1.169,
+       "X2": 1.128
       },
       "ou25": {
-       "o": 1.6,
-       "u": 2.15
+       "o": 1.615,
+       "u": 2.12
       },
       "btts": {
-       "y": 1.64,
-       "n": 2.104
+       "y": 1.63,
+       "n": 2.124
       }
      },
      "stats": {
@@ -2089,6 +2201,13 @@
       ],
       "f1": [
        {
+        "d": 1797161400,
+        "o": "East Bengal",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
         "d": 1796470200,
         "o": "Goa",
         "gf": 0,
@@ -2115,13 +2234,6 @@
         "gf": 2,
         "ga": 3,
         "dom": true
-       },
-       {
-        "d": 1792936800,
-        "o": "Kerala Blasters",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
        }
       ],
       "f2": [
@@ -2213,13 +2325,13 @@
        {
         "pos": 5,
         "team": "Goa",
-        "pj": 8,
+        "pj": 9,
         "g": 4,
         "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 14
+        "n": 3,
+        "bp": 17,
+        "bc": 13,
+        "pts": 15
        },
        {
         "pos": 6,
@@ -2245,6 +2357,17 @@
        },
        {
         "pos": 8,
+        "team": "East Bengal",
+        "pj": 7,
+        "g": 3,
+        "p": 3,
+        "n": 1,
+        "bp": 16,
+        "bc": 10,
+        "pts": 10
+       },
+       {
+        "pos": 9,
         "team": "Sporting Delhi",
         "pj": 8,
         "g": 2,
@@ -2255,26 +2378,15 @@
         "pts": 10
        },
        {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 14,
-        "bc": 10,
-        "pts": 7
-       },
-       {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 8,
+        "pj": 9,
         "g": 2,
         "p": 6,
-        "n": 0,
-        "bp": 7,
-        "bc": 20,
-        "pts": 6
+        "n": 1,
+        "bp": 9,
+        "bc": 22,
+        "pts": 7
        },
        {
         "pos": 11,
@@ -2290,12 +2402,12 @@
        {
         "pos": 12,
         "team": "Mumbai City",
-        "pj": 7,
+        "pj": 8,
         "g": 0,
-        "p": 5,
+        "p": 6,
         "n": 2,
         "bp": 4,
-        "bc": 12,
+        "bc": 14,
         "pts": 2
        },
        {
