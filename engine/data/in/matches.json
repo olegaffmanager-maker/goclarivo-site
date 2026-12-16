@@ -1,289 +1,10 @@
 {
- "updated": "2026-12-15T23:59:38+00:00",
+ "updated": "2026-12-16T12:10:45+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
-    {
-     "tournament": "India. Super League",
-     "home": "Chennaiyin",
-     "away": "Inter Kashi",
-     "start": 1797420600,
-     "odds": {
-      "1": 1.105,
-      "X": 6.7,
-      "2": 16.0
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/117445.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/b269dd5c35c5efc3c5850d15f767e74d.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1122087-India-Super-League/400072778-Chennaiyin-Inter-Kashi",
-     "eid": 778996256,
-     "tid": 1122087,
-     "coupon": {
-      "1": "D9QMV",
-      "X": "G9QMV",
-      "2": "K9QMV"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.027,
-       "12": 1.033,
-       "X2": 4.75
-      },
-      "ou25": {
-       "o": 1.444,
-       "u": 2.42
-      },
-      "btts": {
-       "y": 2.25,
-       "n": 1.559
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1775570400,
-        "h": "Chennaiyin",
-        "a": "Inter Kashi",
-        "s": [
-         1,
-         2
-        ],
-        "t": "India. Super League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796911200,
-        "o": "Churchill Brothers",
-        "gf": 4,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796565600,
-        "o": "North East United",
-        "gf": 3,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795874400,
-        "o": "Mumbai City",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795260600,
-        "o": "Punjab FC",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794060000,
-        "o": "East Bengal",
-        "gf": 5,
-        "ga": 3,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796479200,
-        "o": "Mohun Bagan Super Giant",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795788000,
-        "o": "Churchill Brothers",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794051000,
-        "o": "Sporting Delhi",
-        "gf": 0,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1793541600,
-        "o": "Goa",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1792755000,
-        "o": "East Bengal",
-        "gf": 1,
-        "ga": 5,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "India. Super League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Bengaluru",
-        "pj": 7,
-        "g": 6,
-        "p": 0,
-        "n": 1,
-        "bp": 13,
-        "bc": 5,
-        "pts": 19
-       },
-       {
-        "pos": 2,
-        "team": "Mohun Bagan Super Giant",
-        "pj": 9,
-        "g": 6,
-        "p": 2,
-        "n": 1,
-        "bp": 13,
-        "bc": 9,
-        "pts": 19
-       },
-       {
-        "pos": 3,
-        "team": "North East United",
-        "pj": 10,
-        "g": 5,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 7,
-        "pts": 18
-       },
-       {
-        "pos": 4,
-        "team": "Chennaiyin",
-        "pj": 9,
-        "g": 4,
-        "p": 2,
-        "n": 3,
-        "bp": 16,
-        "bc": 9,
-        "pts": 15
-       },
-       {
-        "pos": 5,
-        "team": "Goa",
-        "pj": 9,
-        "g": 4,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 13,
-        "pts": 15
-       },
-       {
-        "pos": 6,
-        "team": "Kerala Blasters",
-        "pj": 8,
-        "g": 3,
-        "p": 1,
-        "n": 4,
-        "bp": 11,
-        "bc": 8,
-        "pts": 13
-       },
-       {
-        "pos": 7,
-        "team": "Punjab FC",
-        "pj": 8,
-        "g": 3,
-        "p": 2,
-        "n": 3,
-        "bp": 9,
-        "bc": 10,
-        "pts": 12
-       },
-       {
-        "pos": 8,
-        "team": "East Bengal",
-        "pj": 7,
-        "g": 3,
-        "p": 3,
-        "n": 1,
-        "bp": 16,
-        "bc": 10,
-        "pts": 10
-       },
-       {
-        "pos": 9,
-        "team": "Sporting Delhi",
-        "pj": 8,
-        "g": 2,
-        "p": 2,
-        "n": 4,
-        "bp": 14,
-        "bc": 12,
-        "pts": 10
-       },
-       {
-        "pos": 10,
-        "team": "Churchill Brothers",
-        "pj": 9,
-        "g": 2,
-        "p": 6,
-        "n": 1,
-        "bp": 9,
-        "bc": 22,
-        "pts": 7
-       },
-       {
-        "pos": 11,
-        "team": "Odisha",
-        "pj": 6,
-        "g": 0,
-        "p": 4,
-        "n": 2,
-        "bp": 8,
-        "bc": 13,
-        "pts": 2
-       },
-       {
-        "pos": 12,
-        "team": "Mumbai City",
-        "pj": 8,
-        "g": 0,
-        "p": 6,
-        "n": 2,
-        "bp": 4,
-        "bc": 14,
-        "pts": 2
-       },
-       {
-        "pos": 13,
-        "team": "Inter Kashi",
-        "pj": 8,
-        "g": 0,
-        "p": 6,
-        "n": 2,
-        "bp": 5,
-        "bc": 20,
-        "pts": 2
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague (Play-off: Round of 4)",
-       "Promotion - Superleague (Play-off: Round of 8)",
-       "Relegation"
-      ]
-     }
-    },
     {
      "tournament": "India. Super League",
      "home": "Odisha",
@@ -300,9 +21,9 @@
      "eid": 778392013,
      "tid": 1122087,
      "coupon": {
-      "1": "89QMV",
-      "X": "B16MV",
-      "2": "F16MV"
+      "1": "GVH2X",
+      "X": "MVH2X",
+      "2": "TVH2X"
      },
      "markets": {
       "dc": {
@@ -641,14 +362,50 @@
      }
     },
     {
+     "tournament": "India. Guwahati Premier League",
+     "home": "Jwlwi United",
+     "away": "Pride East Mavericks",
+     "start": 1797505200,
+     "odds": {
+      "1": 1.78,
+      "X": 3.56,
+      "2": 3.755
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/717dacd1c6d02e3f07421fd644d26d50.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/399ff696a15a2321705cceb6e310be3c.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/2639174-India-Guwahati-Premier-League/400655951-Jwlwi-United-Pride-East-Mavericks",
+     "eid": 779990816,
+     "tid": 2639174,
+     "coupon": {
+      "1": "KXH2X",
+      "X": "NXH2X",
+      "2": "RXH2X"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.179,
+       "12": 1.19,
+       "X2": 1.81
+      },
+      "ou25": {
+       "o": 1.69,
+       "u": 2.01
+      },
+      "btts": {
+       "y": 1.62,
+       "n": 2.118
+      }
+     }
+    },
+    {
      "tournament": "India. Super League",
      "home": "Mumbai City",
      "away": "Mohun Bagan Super Giant",
      "start": 1797507000,
      "odds": {
-      "1": 5.14,
-      "X": 3.88,
-      "2": 1.53
+      "1": 4.9,
+      "X": 3.72,
+      "2": 1.58
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/9fef2f745d6024fa111783769ae66ef5.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/c3793ddae9722d587e72e881628f72e6.png",
@@ -656,23 +413,23 @@
      "eid": 779280532,
      "tid": 1122087,
      "coupon": {
-      "1": "916MV",
-      "X": "EA6MV",
-      "2": "5A6MV"
+      "1": "UXH2X",
+      "X": "YXH2X",
+      "2": "D8H2X"
      },
      "markets": {
       "dc": {
-       "1X": 2.2,
-       "12": 1.163,
-       "X2": 1.088
+       "1X": 2.1,
+       "12": 1.178,
+       "X2": 1.1
       },
       "ou25": {
-       "o": 1.61,
-       "u": 2.13
+       "o": 1.7,
+       "u": 1.99
       },
       "btts": {
-       "y": 1.67,
-       "n": 2.053
+       "y": 1.727,
+       "n": 1.98
       }
      },
      "stats": {
@@ -837,6 +594,362 @@
         "o": "Odisha",
         "gf": 3,
         "ga": 2,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "India. Super League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Bengaluru",
+        "pj": 7,
+        "g": 6,
+        "p": 0,
+        "n": 1,
+        "bp": 13,
+        "bc": 5,
+        "pts": 19
+       },
+       {
+        "pos": 2,
+        "team": "Mohun Bagan Super Giant",
+        "pj": 9,
+        "g": 6,
+        "p": 2,
+        "n": 1,
+        "bp": 13,
+        "bc": 9,
+        "pts": 19
+       },
+       {
+        "pos": 3,
+        "team": "North East United",
+        "pj": 10,
+        "g": 5,
+        "p": 2,
+        "n": 3,
+        "bp": 17,
+        "bc": 7,
+        "pts": 18
+       },
+       {
+        "pos": 4,
+        "team": "Chennaiyin",
+        "pj": 9,
+        "g": 4,
+        "p": 2,
+        "n": 3,
+        "bp": 16,
+        "bc": 9,
+        "pts": 15
+       },
+       {
+        "pos": 5,
+        "team": "Goa",
+        "pj": 9,
+        "g": 4,
+        "p": 2,
+        "n": 3,
+        "bp": 17,
+        "bc": 13,
+        "pts": 15
+       },
+       {
+        "pos": 6,
+        "team": "Kerala Blasters",
+        "pj": 8,
+        "g": 3,
+        "p": 1,
+        "n": 4,
+        "bp": 11,
+        "bc": 8,
+        "pts": 13
+       },
+       {
+        "pos": 7,
+        "team": "Punjab FC",
+        "pj": 8,
+        "g": 3,
+        "p": 2,
+        "n": 3,
+        "bp": 9,
+        "bc": 10,
+        "pts": 12
+       },
+       {
+        "pos": 8,
+        "team": "East Bengal",
+        "pj": 7,
+        "g": 3,
+        "p": 3,
+        "n": 1,
+        "bp": 16,
+        "bc": 10,
+        "pts": 10
+       },
+       {
+        "pos": 9,
+        "team": "Sporting Delhi",
+        "pj": 8,
+        "g": 2,
+        "p": 2,
+        "n": 4,
+        "bp": 14,
+        "bc": 12,
+        "pts": 10
+       },
+       {
+        "pos": 10,
+        "team": "Churchill Brothers",
+        "pj": 9,
+        "g": 2,
+        "p": 6,
+        "n": 1,
+        "bp": 9,
+        "bc": 22,
+        "pts": 7
+       },
+       {
+        "pos": 11,
+        "team": "Odisha",
+        "pj": 6,
+        "g": 0,
+        "p": 4,
+        "n": 2,
+        "bp": 8,
+        "bc": 13,
+        "pts": 2
+       },
+       {
+        "pos": 12,
+        "team": "Mumbai City",
+        "pj": 8,
+        "g": 0,
+        "p": 6,
+        "n": 2,
+        "bp": 4,
+        "bc": 14,
+        "pts": 2
+       },
+       {
+        "pos": 13,
+        "team": "Inter Kashi",
+        "pj": 8,
+        "g": 0,
+        "p": 6,
+        "n": 2,
+        "bp": 5,
+        "bc": 20,
+        "pts": 2
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague (Play-off: Round of 4)",
+       "Promotion - Superleague (Play-off: Round of 8)",
+       "Relegation"
+      ]
+     }
+    },
+    {
+     "tournament": "India. Super League",
+     "home": "Bengaluru",
+     "away": "East Bengal",
+     "start": 1797516000,
+     "odds": {
+      "1": 1.88,
+      "X": 3.52,
+      "2": 3.455
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/f9eaa526b545ecb5553ae174b0aca894.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/abda8cd7e1c2226b582532f7172b19fa.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/1122087-India-Super-League/400646631-Bengaluru-East-Bengal",
+     "eid": 779982789,
+     "tid": 1122087,
+     "coupon": {
+      "1": "68H2X",
+      "X": "78H2X",
+      "2": "V8H2X"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.22,
+       "12": 1.2,
+       "X2": 1.727
+      },
+      "ou25": {
+       "o": 1.66,
+       "u": 2.05
+      },
+      "btts": {
+       "y": 1.59,
+       "n": 2.188
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1776348000,
+        "h": "East Bengal",
+        "a": "Bengaluru",
+        "s": [
+         3,
+         3
+        ],
+        "t": "India. Super League",
+        "hh": false
+       },
+       {
+        "d": 1740924000,
+        "h": "East Bengal",
+        "a": "Bengaluru",
+        "s": [
+         1,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": false
+       },
+       {
+        "d": 1726322400,
+        "h": "Bengaluru",
+        "a": "East Bengal",
+        "s": [
+         1,
+         0
+        ],
+        "t": "India. Super League",
+        "hh": true
+       },
+       {
+        "d": 1712498400,
+        "h": "East Bengal",
+        "a": "Bengaluru",
+        "s": [
+         2,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": false
+       },
+       {
+        "d": 1696429800,
+        "h": "Bengaluru",
+        "a": "East Bengal",
+        "s": [
+         2,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": true
+       },
+       {
+        "d": 1672408800,
+        "h": "East Bengal",
+        "a": "Bengaluru",
+        "s": [
+         2,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": false
+       },
+       {
+        "d": 1668175200,
+        "h": "Bengaluru",
+        "a": "East Bengal",
+        "s": [
+         0,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": true
+       },
+       {
+        "d": 1646488800,
+        "h": "East Bengal",
+        "a": "Bengaluru",
+        "s": [
+         0,
+         1
+        ],
+        "t": "India. Super League",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1796824800,
+        "o": "Mohun Bagan Super Giant",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796383800,
+        "o": "Odisha",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795183200,
+        "o": "Mumbai City",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793973600,
+        "o": "Goa",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1793368800,
+        "o": "North East United",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797161400,
+        "o": "Mumbai City",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796745600,
+        "o": "Al-Shorta Baghdad",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1796392800,
+        "o": "Punjab FC",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795960800,
+        "o": "Mohun Bagan Super Giant",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795527900,
+        "o": "Al-Hussein",
+        "gf": 1,
+        "ga": 0,
         "dom": true
        }
       ]
