@@ -1,510 +1,10 @@
 {
- "updated": "2026-12-15T02:51:02+00:00",
+ "updated": "2026-12-15T23:59:38+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
-    {
-     "tournament": "India. I-League",
-     "home": "Chanmari",
-     "away": "Gokulam Kerala",
-     "start": 1797330600,
-     "odds": {
-      "1": 2.32,
-      "X": 3.32,
-      "2": 2.57
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/abba7c83819484f8921a50cfbf08e6c9.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/1096457.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/253537-India-I-League/400339227-Chanmari-Gokulam-Kerala",
-     "eid": 779490890,
-     "tid": 253537,
-     "coupon": {
-      "1": "D3NT7",
-      "X": "F3NT7",
-      "2": "H3NT7"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.37,
-       "12": 1.22,
-       "X2": 1.45
-      },
-      "ou25": {
-       "o": 1.61,
-       "u": 2.13
-      },
-      "btts": {
-       "y": 1.5,
-       "n": 2.359
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1772197200,
-        "h": "Chanmari",
-        "a": "Gokulam Kerala",
-        "s": [
-         0,
-         0
-        ],
-        "t": "India. I-League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1796646600,
-        "o": "Nagaland United",
-        "gf": 3,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1796130000,
-        "o": "Mohammedan Kolkata",
-        "gf": 3,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795525200,
-        "o": "Sreenidi Deccan",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795167000,
-        "o": "Rajasthan United",
-        "gf": 4,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794738600,
-        "o": "Dempo",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796734800,
-        "o": "Real Kashmir",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796034600,
-        "o": "Sreenidi Deccan",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795179600,
-        "o": "Mohammedan Kolkata",
-        "gf": 4,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794661200,
-        "o": "Nagaland United",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1794043800,
-        "o": "Rajasthan United",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "India Championship",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Nagaland United",
-        "pj": 6,
-        "g": 4,
-        "p": 2,
-        "n": 0,
-        "bp": 13,
-        "bc": 8,
-        "pts": 12
-       },
-       {
-        "pos": 2,
-        "team": "Dempo",
-        "pj": 7,
-        "g": 4,
-        "p": 3,
-        "n": 0,
-        "bp": 11,
-        "bc": 10,
-        "pts": 12
-       },
-       {
-        "pos": 3,
-        "team": "Sreenidi Deccan",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 9,
-        "bc": 7,
-        "pts": 11
-       },
-       {
-        "pos": 4,
-        "team": "Chanmari",
-        "pj": 5,
-        "g": 3,
-        "p": 1,
-        "n": 1,
-        "bp": 11,
-        "bc": 7,
-        "pts": 10
-       },
-       {
-        "pos": 5,
-        "team": "Gokulam Kerala",
-        "pj": 5,
-        "g": 3,
-        "p": 2,
-        "n": 0,
-        "bp": 7,
-        "bc": 6,
-        "pts": 9
-       },
-       {
-        "pos": 6,
-        "team": "Real Kashmir",
-        "pj": 6,
-        "g": 2,
-        "p": 2,
-        "n": 2,
-        "bp": 9,
-        "bc": 9,
-        "pts": 8
-       },
-       {
-        "pos": 7,
-        "team": "Samaleswari",
-        "pj": 7,
-        "g": 2,
-        "p": 4,
-        "n": 1,
-        "bp": 10,
-        "bc": 12,
-        "pts": 7
-       },
-       {
-        "pos": 8,
-        "team": "Rajasthan United",
-        "pj": 7,
-        "g": 2,
-        "p": 4,
-        "n": 1,
-        "bp": 6,
-        "bc": 11,
-        "pts": 7
-       },
-       {
-        "pos": 9,
-        "team": "Bengaluru United",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 8,
-        "bc": 9,
-        "pts": 6
-       },
-       {
-        "pos": 10,
-        "team": "Shillong Lajong",
-        "pj": 7,
-        "g": 1,
-        "p": 4,
-        "n": 2,
-        "bp": 6,
-        "bc": 11,
-        "pts": 5
-       },
-       {
-        "pos": 11,
-        "team": "Mohammedan Kolkata",
-        "pj": 0,
-        "g": 0,
-        "p": 0,
-        "n": 0,
-        "bp": 0,
-        "bc": 0,
-        "pts": 0
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague",
-       "Relegation - I-League"
-      ]
-     }
-    },
-    {
-     "tournament": "India. I-League",
-     "home": "Nagaland United",
-     "away": "Sreenidi Deccan",
-     "start": 1797339600,
-     "odds": {
-      "1": 3.28,
-      "X": 3.46,
-      "2": 1.94
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/4f572acae700e3e5d31bede6288195ef.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/a98e8b7061245a51eef2bad957906f8f.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/253537-India-I-League/400336302-Nagaland-United-Sreenidi-Deccan",
-     "eid": 779490893,
-     "tid": 253537,
-     "coupon": {
-      "1": "DGNT7",
-      "X": "GGNT7",
-      "2": "JGNT7"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.666,
-       "12": 1.21,
-       "X2": 1.24
-      },
-      "ou25": {
-       "o": 1.615,
-       "u": 2.12
-      },
-      "btts": {
-       "y": 1.53,
-       "n": 2.286
-      }
-     },
-     "stats": {
-      "h2h": [],
-      "f1": [
-       {
-        "d": 1796646600,
-        "o": "Chanmari",
-        "gf": 2,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1796043600,
-        "o": "Dempo",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795611600,
-        "o": "Shillong Lajong",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795093200,
-        "o": "Samaleswari",
-        "gf": 2,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1794661200,
-        "o": "Gokulam Kerala",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1796034600,
-        "o": "Gokulam Kerala",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795525200,
-        "o": "Chanmari",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795006800,
-        "o": "Bengaluru United",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1794574800,
-        "o": "Shillong Lajong",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1794056400,
-        "o": "Real Kashmir",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "India Championship",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Nagaland United",
-        "pj": 6,
-        "g": 4,
-        "p": 2,
-        "n": 0,
-        "bp": 13,
-        "bc": 8,
-        "pts": 12
-       },
-       {
-        "pos": 2,
-        "team": "Dempo",
-        "pj": 7,
-        "g": 4,
-        "p": 3,
-        "n": 0,
-        "bp": 11,
-        "bc": 10,
-        "pts": 12
-       },
-       {
-        "pos": 3,
-        "team": "Sreenidi Deccan",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 9,
-        "bc": 7,
-        "pts": 11
-       },
-       {
-        "pos": 4,
-        "team": "Chanmari",
-        "pj": 5,
-        "g": 3,
-        "p": 1,
-        "n": 1,
-        "bp": 11,
-        "bc": 7,
-        "pts": 10
-       },
-       {
-        "pos": 5,
-        "team": "Gokulam Kerala",
-        "pj": 5,
-        "g": 3,
-        "p": 2,
-        "n": 0,
-        "bp": 7,
-        "bc": 6,
-        "pts": 9
-       },
-       {
-        "pos": 6,
-        "team": "Real Kashmir",
-        "pj": 6,
-        "g": 2,
-        "p": 2,
-        "n": 2,
-        "bp": 9,
-        "bc": 9,
-        "pts": 8
-       },
-       {
-        "pos": 7,
-        "team": "Samaleswari",
-        "pj": 7,
-        "g": 2,
-        "p": 4,
-        "n": 1,
-        "bp": 10,
-        "bc": 12,
-        "pts": 7
-       },
-       {
-        "pos": 8,
-        "team": "Rajasthan United",
-        "pj": 7,
-        "g": 2,
-        "p": 4,
-        "n": 1,
-        "bp": 6,
-        "bc": 11,
-        "pts": 7
-       },
-       {
-        "pos": 9,
-        "team": "Bengaluru United",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 8,
-        "bc": 9,
-        "pts": 6
-       },
-       {
-        "pos": 10,
-        "team": "Shillong Lajong",
-        "pj": 7,
-        "g": 1,
-        "p": 4,
-        "n": 2,
-        "bp": 6,
-        "bc": 11,
-        "pts": 5
-       },
-       {
-        "pos": 11,
-        "team": "Mohammedan Kolkata",
-        "pj": 0,
-        "g": 0,
-        "p": 0,
-        "n": 0,
-        "bp": 0,
-        "bc": 0,
-        "pts": 0
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague",
-       "Relegation - I-League"
-      ]
-     }
-    },
     {
      "tournament": "India. Super League",
      "home": "Chennaiyin",
@@ -512,8 +12,8 @@
      "start": 1797420600,
      "odds": {
       "1": 1.105,
-      "X": 6.6,
-      "2": 16.5
+      "X": 6.7,
+      "2": 16.0
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/117445.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/b269dd5c35c5efc3c5850d15f767e74d.png",
@@ -521,23 +21,23 @@
      "eid": 778996256,
      "tid": 1122087,
      "coupon": {
-      "1": "MGNT7",
-      "X": "5GNT7",
-      "2": "PGNT7"
+      "1": "D9QMV",
+      "X": "G9QMV",
+      "2": "K9QMV"
      },
      "markets": {
       "dc": {
-       "1X": 1.025,
-       "12": 1.035,
-       "X2": 4.7
+       "1X": 1.027,
+       "12": 1.033,
+       "X2": 4.75
       },
       "ou25": {
-       "o": 1.5,
-       "u": 2.28
+       "o": 1.444,
+       "u": 2.42
       },
       "btts": {
-       "y": 2.375,
-       "n": 1.507
+       "y": 2.25,
+       "n": 1.559
       }
      },
      "stats": {
@@ -790,9 +290,9 @@
      "away": "Sporting Delhi",
      "start": 1797429600,
      "odds": {
-      "1": 2.39,
-      "X": 3.5,
-      "2": 2.41
+      "1": 2.24,
+      "X": 3.46,
+      "2": 2.61
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/f121088da2e758ad402d7a764ac677d0.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/1fa9f04b6f6e7ad151c3b276c2f0561d.png",
@@ -800,19 +300,19 @@
      "eid": 778392013,
      "tid": 1122087,
      "coupon": {
-      "1": "SGNT7",
-      "X": "VGNT7",
-      "2": "8GNT7"
+      "1": "89QMV",
+      "X": "B16MV",
+      "2": "F16MV"
      },
      "markets": {
       "dc": {
-       "1X": 1.43,
+       "1X": 1.363,
        "12": 1.21,
-       "X2": 1.43
+       "X2": 1.49
       },
       "ou25": {
-       "o": 1.56,
-       "u": 2.22
+       "o": 1.57,
+       "u": 2.2
       },
       "btts": {
        "y": 1.48,
@@ -1156,9 +656,9 @@
      "eid": 779280532,
      "tid": 1122087,
      "coupon": {
-      "1": "BHNT7",
-      "X": "2HNT7",
-      "2": "DHNT7"
+      "1": "916MV",
+      "X": "EA6MV",
+      "2": "5A6MV"
      },
      "markets": {
       "dc": {
