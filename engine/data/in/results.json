@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:02:53+00:00",
+ "updated": "2026-12-17T10:44:54+00:00",
  "backfilled": [
   2783103,
   1122087,
@@ -20,48 +20,6 @@
   2486354
  ],
  "matches": [
-  {
-   "id": 670194064,
-   "tid": 330475,
-   "tname": "India. Bangalore. Super Division",
-   "home": "Real Bengaluru",
-   "away": "Bengaluru United",
-   "score": [
-    0,
-    3
-   ],
-   "detail": "0:3 (0:1,0:2)",
-   "start": 1762925280,
-   "group": "liga"
-  },
-  {
-   "id": 670218582,
-   "tid": 330475,
-   "tname": "India. Bangalore. Super Division",
-   "home": "Rebels Bangalore",
-   "away": "Bangalore City",
-   "score": [
-    1,
-    2
-   ],
-   "detail": "1:2 (0:1,1:1)",
-   "start": 1762934340,
-   "group": "liga"
-  },
-  {
-   "id": 670251445,
-   "tid": 330475,
-   "tname": "India. Bangalore. Super Division",
-   "home": "Kickstart",
-   "away": "Roots Bengaluru",
-   "score": [
-    1,
-    1
-   ],
-   "detail": "1:1 (1:0,0:1)",
-   "start": 1762943400,
-   "group": "liga"
-  },
   {
    "id": 670471938,
    "tid": 330475,
@@ -10927,6 +10885,20 @@
    "group": "liga"
   },
   {
+   "id": 779493104,
+   "tid": 2783103,
+   "tname": "India. Mumbai. Premier League",
+   "home": "PIFA Sports",
+   "away": "Bank Of India",
+   "score": [
+    6,
+    1
+   ],
+   "detail": "6:1 (2:1,4:0)",
+   "start": 1797229800,
+   "group": "liga"
+  },
+  {
    "id": 779512018,
    "tid": 2639174,
    "tname": "India. Guwahati Premier League",
@@ -11011,6 +10983,34 @@
    "group": "liga"
   },
   {
+   "id": 780015040,
+   "tid": 2783103,
+   "tname": "India. Mumbai. Premier League",
+   "home": "Maharashtra Oranje",
+   "away": "RBI",
+   "score": [
+    3,
+    1
+   ],
+   "detail": "3:1 (1:0,2:1)",
+   "start": 1797406200,
+   "group": "liga"
+  },
+  {
+   "id": 780012079,
+   "tid": 2783103,
+   "tname": "India. Mumbai. Premier League",
+   "home": "Maharashtra Oranje",
+   "away": "Bank Of India",
+   "score": [
+    0,
+    0
+   ],
+   "detail": "0:0 (0:0)",
+   "start": 1797406200,
+   "group": "liga"
+  },
+  {
    "id": 780023032,
    "tid": 2639174,
    "tname": "India. Guwahati Premier League",
@@ -11064,6 +11064,20 @@
    ],
    "detail": "0:1 (0:1,0:0)",
    "start": 1797429600,
+   "group": "liga"
+  },
+  {
+   "id": 780299893,
+   "tid": 2639174,
+   "tname": "India. Guwahati Premier League",
+   "home": "Assam Police",
+   "away": "ASEB SC",
+   "score": [
+    2,
+    3
+   ],
+   "detail": "2:3 (0:2,2:1)",
+   "start": 1797496200,
    "group": "liga"
   }
  ]

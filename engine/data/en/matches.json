@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:03:46+00:00",
+ "updated": "2026-12-17T10:46:59+00:00",
  "groups": [
   {
    "key": "liga",
@@ -21,9 +21,9 @@
      "eid": 777067020,
      "tid": 88637,
      "coupon": {
-      "1": "FJ9G8",
-      "X": "3J9G8",
-      "2": "HJ9G8"
+      "1": "US378",
+      "X": "GT378",
+      "2": "UT378"
      },
      "markets": {
       "dc": {
@@ -440,202 +440,180 @@
     },
     {
      "tournament": "England. Premier League",
-     "home": "Leeds United",
-     "away": "Fulham",
+     "home": "Bournemouth",
+     "away": "Coventry City",
      "start": 1797692400,
      "odds": {
-      "1": 1.87,
-      "X": 3.78,
-      "2": 4.625
+      "1": 1.427,
+      "X": 5.18,
+      "2": 8.2
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/8dafff7a4bc7ae83eb47335fae1bd0e9.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/1986.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/88637-England-Premier-League/398932476-Leeds-United-Fulham",
-     "eid": 777069475,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/75a114bd51430104bf8ea357f7ce003e.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2074.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/88637-England-Premier-League/398932482-Bournemouth-Coventry-City",
+     "eid": 777067023,
      "tid": 88637,
      "coupon": {
-      "1": "LJ9G8",
-      "X": "5J9G8",
-      "2": "QJ9G8"
+      "1": "5U378",
+      "X": "UU378",
+      "2": "9U378"
      },
      "markets": {
       "dc": {
-       "1X": 1.235,
-       "12": 1.314,
-       "X2": 2.036
+       "1X": 1.093,
+       "12": 1.201,
+       "X2": 3.075
       },
       "ou25": {
-       "o": 2.034,
-       "u": 1.91
+       "o": 1.547,
+       "u": 2.45
       },
       "btts": {
-       "y": 1.84,
-       "n": 1.881
+       "y": 1.75,
+       "n": 1.984
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1768662000,
-        "h": "Leeds United",
-        "a": "Fulham",
-        "s": [
-         1,
-         0
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1757772000,
-        "h": "Fulham",
-        "a": "Leeds United",
-        "s": [
-         1,
-         0
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1682163000,
-        "h": "Fulham",
-        "a": "Leeds United",
-        "s": [
-         2,
-         1
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1677613500,
-        "h": "Fulham",
-        "a": "Leeds United",
-        "s": [
-         2,
-         0
-        ],
-        "t": "England. FA Cup",
-        "hh": false
-       },
-       {
-        "d": 1666530000,
-        "h": "Leeds United",
-        "a": "Fulham",
-        "s": [
-         2,
-         3
-        ],
-        "t": "England. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1632249900,
-        "h": "Fulham",
-        "a": "Leeds United",
+        "d": 1650290400,
+        "h": "Coventry City",
+        "a": "Bournemouth",
         "s": [
          0,
-         1
-        ],
-        "t": "England. League Cup",
-        "hh": false
-       },
-       {
-        "d": 1616184000,
-        "h": "Fulham",
-        "a": "Leeds United",
-        "s": [
-         1,
-         2
-        ],
-        "t": "England. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1600524000,
-        "h": "Leeds United",
-        "a": "Fulham",
-        "s": [
-         4,
          3
         ],
-        "t": "England. Premier League",
+        "t": "England. Championship",
+        "hh": false
+       },
+       {
+        "d": 1638031996,
+        "h": "Bournemouth",
+        "a": "Coventry City",
+        "s": [
+         2,
+         2
+        ],
+        "t": "England. Championship",
         "hh": true
+       },
+       {
+        "d": 1618063200,
+        "h": "Bournemouth",
+        "a": "Coventry City",
+        "s": [
+         4,
+         1
+        ],
+        "t": "England. Championship",
+        "hh": true
+       },
+       {
+        "d": 1601664300,
+        "h": "Coventry City",
+        "a": "Bournemouth",
+        "s": [
+         1,
+         3
+        ],
+        "t": "England. Championship",
+        "hh": false
+       },
+       {
+        "d": 1361904300,
+        "h": "Bournemouth",
+        "a": "Coventry City",
+        "s": [
+         0,
+         2
+        ],
+        "t": "First League",
+        "hh": true
+       },
+       {
+        "d": 1349532000,
+        "h": "Coventry City",
+        "a": "Bournemouth",
+        "s": [
+         1,
+         0
+        ],
+        "t": "First League",
+        "hh": false
        }
       ],
       "f1": [
        {
-        "d": 1797087600,
+        "d": 1797451200,
         "o": "Liverpool",
-        "gf": 0,
-        "ga": 0,
+        "gf": 2,
+        "ga": 4,
         "dom": false
+       },
+       {
+        "d": 1797170400,
+        "o": "Arsenal",
+        "gf": 1,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1796932800,
+        "o": "Viktoria Plzen",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
        },
        {
         "d": 1796482800,
-        "o": "Ipswich Town",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796239800,
-        "o": "Manchester City",
+        "o": "Hull City",
         "gf": 0,
         "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795878000,
-        "o": "Coventry City",
-        "gf": 3,
-        "ga": 0,
         "dom": true
        },
        {
-        "d": 1795273200,
-        "o": "Chelsea",
-        "gf": 4,
-        "ga": 1,
-        "dom": false
+        "d": 1796242500,
+        "o": "Brighton & Hove Albion",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
        }
       ],
       "f2": [
        {
-        "d": 1797087600,
-        "o": "Brentford",
+        "d": 1797179400,
+        "o": "Aston Villa",
         "gf": 0,
-        "ga": 2,
+        "ga": 6,
         "dom": true
        },
        {
-        "d": 1796565600,
-        "o": "Everton",
+        "d": 1796488500,
+        "o": "Manchester United",
+        "gf": 1,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1796155200,
+        "o": "Ipswich Town",
         "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1796328000,
-        "o": "Tottenham Hotspur",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795961100,
-        "o": "Bournemouth",
-        "gf": 1,
-        "ga": 2,
+        "ga": 0,
         "dom": true
        },
        {
-        "d": 1795264200,
-        "o": "Manchester City",
-        "gf": 1,
-        "ga": 1,
+        "d": 1795878000,
+        "o": "Leeds United",
+        "gf": 0,
+        "ga": 3,
         "dom": false
+       },
+       {
+        "d": 1795273200,
+        "o": "Crystal Palace",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
        }
       ]
      },
@@ -887,9 +865,9 @@
      "eid": 777070112,
      "tid": 88637,
      "coupon": {
-      "1": "UJ9G8",
-      "X": "XJ9G8",
-      "2": "8J9G8"
+      "1": "QV378",
+      "X": "7V378",
+      "2": "1X378"
      },
      "markets": {
       "dc": {
@@ -1306,180 +1284,202 @@
     },
     {
      "tournament": "England. Premier League",
-     "home": "Bournemouth",
-     "away": "Coventry City",
+     "home": "Leeds United",
+     "away": "Fulham",
      "start": 1797692400,
      "odds": {
-      "1": 1.427,
-      "X": 5.18,
-      "2": 8.2
+      "1": 1.87,
+      "X": 3.78,
+      "2": 4.625
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/75a114bd51430104bf8ea357f7ce003e.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/2074.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/88637-England-Premier-League/398932482-Bournemouth-Coventry-City",
-     "eid": 777067023,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/8dafff7a4bc7ae83eb47335fae1bd0e9.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/1986.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/88637-England-Premier-League/398932476-Leeds-United-Fulham",
+     "eid": 777069475,
      "tid": 88637,
      "coupon": {
-      "1": "149G8",
-      "X": "B49G8",
-      "2": "D49G8"
+      "1": "KX378",
+      "X": "MX378",
+      "2": "SX378"
      },
      "markets": {
       "dc": {
-       "1X": 1.093,
-       "12": 1.201,
-       "X2": 3.075
+       "1X": 1.235,
+       "12": 1.314,
+       "X2": 2.036
       },
       "ou25": {
-       "o": 1.547,
-       "u": 2.45
+       "o": 2.034,
+       "u": 1.91
       },
       "btts": {
-       "y": 1.75,
-       "n": 1.984
+       "y": 1.84,
+       "n": 1.881
       }
      },
      "stats": {
       "h2h": [
        {
-        "d": 1650290400,
-        "h": "Coventry City",
-        "a": "Bournemouth",
-        "s": [
-         0,
-         3
-        ],
-        "t": "England. Championship",
-        "hh": false
-       },
-       {
-        "d": 1638031996,
-        "h": "Bournemouth",
-        "a": "Coventry City",
-        "s": [
-         2,
-         2
-        ],
-        "t": "England. Championship",
-        "hh": true
-       },
-       {
-        "d": 1618063200,
-        "h": "Bournemouth",
-        "a": "Coventry City",
-        "s": [
-         4,
-         1
-        ],
-        "t": "England. Championship",
-        "hh": true
-       },
-       {
-        "d": 1601664300,
-        "h": "Coventry City",
-        "a": "Bournemouth",
-        "s": [
-         1,
-         3
-        ],
-        "t": "England. Championship",
-        "hh": false
-       },
-       {
-        "d": 1361904300,
-        "h": "Bournemouth",
-        "a": "Coventry City",
-        "s": [
-         0,
-         2
-        ],
-        "t": "First League",
-        "hh": true
-       },
-       {
-        "d": 1349532000,
-        "h": "Coventry City",
-        "a": "Bournemouth",
+        "d": 1768662000,
+        "h": "Leeds United",
+        "a": "Fulham",
         "s": [
          1,
          0
         ],
-        "t": "First League",
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1757772000,
+        "h": "Fulham",
+        "a": "Leeds United",
+        "s": [
+         1,
+         0
+        ],
+        "t": "England. Premier League",
         "hh": false
+       },
+       {
+        "d": 1682163000,
+        "h": "Fulham",
+        "a": "Leeds United",
+        "s": [
+         2,
+         1
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1677613500,
+        "h": "Fulham",
+        "a": "Leeds United",
+        "s": [
+         2,
+         0
+        ],
+        "t": "England. FA Cup",
+        "hh": false
+       },
+       {
+        "d": 1666530000,
+        "h": "Leeds United",
+        "a": "Fulham",
+        "s": [
+         2,
+         3
+        ],
+        "t": "England. Premier League",
+        "hh": true
+       },
+       {
+        "d": 1632249900,
+        "h": "Fulham",
+        "a": "Leeds United",
+        "s": [
+         0,
+         1
+        ],
+        "t": "England. League Cup",
+        "hh": false
+       },
+       {
+        "d": 1616184000,
+        "h": "Fulham",
+        "a": "Leeds United",
+        "s": [
+         1,
+         2
+        ],
+        "t": "England. Premier League",
+        "hh": false
+       },
+       {
+        "d": 1600524000,
+        "h": "Leeds United",
+        "a": "Fulham",
+        "s": [
+         4,
+         3
+        ],
+        "t": "England. Premier League",
+        "hh": true
        }
       ],
       "f1": [
        {
-        "d": 1797451200,
+        "d": 1797087600,
         "o": "Liverpool",
-        "gf": 2,
-        "ga": 4,
+        "gf": 0,
+        "ga": 0,
         "dom": false
-       },
-       {
-        "d": 1797170400,
-        "o": "Arsenal",
-        "gf": 1,
-        "ga": 4,
-        "dom": false
-       },
-       {
-        "d": 1796932800,
-        "o": "Viktoria Plzen",
-        "gf": 2,
-        "ga": 3,
-        "dom": true
        },
        {
         "d": 1796482800,
-        "o": "Hull City",
-        "gf": 0,
-        "ga": 2,
+        "o": "Ipswich Town",
+        "gf": 2,
+        "ga": 1,
         "dom": true
        },
        {
-        "d": 1796242500,
-        "o": "Brighton & Hove Albion",
+        "d": 1796239800,
+        "o": "Manchester City",
         "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795878000,
+        "o": "Coventry City",
+        "gf": 3,
         "ga": 0,
         "dom": true
+       },
+       {
+        "d": 1795273200,
+        "o": "Chelsea",
+        "gf": 4,
+        "ga": 1,
+        "dom": false
        }
       ],
       "f2": [
        {
-        "d": 1797179400,
-        "o": "Aston Villa",
+        "d": 1797087600,
+        "o": "Brentford",
         "gf": 0,
-        "ga": 6,
-        "dom": true
-       },
-       {
-        "d": 1796488500,
-        "o": "Manchester United",
-        "gf": 1,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1796155200,
-        "o": "Ipswich Town",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795878000,
-        "o": "Leeds United",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1795273200,
-        "o": "Crystal Palace",
-        "gf": 3,
         "ga": 2,
         "dom": true
+       },
+       {
+        "d": 1796565600,
+        "o": "Everton",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796328000,
+        "o": "Tottenham Hotspur",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795961100,
+        "o": "Bournemouth",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795264200,
+        "o": "Manchester City",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
        }
       ]
      },
@@ -1731,9 +1731,9 @@
      "eid": 777063824,
      "tid": 88637,
      "coupon": {
-      "1": "H49G8",
-      "X": "K49G8",
-      "2": "L49G8"
+      "1": "H8378",
+      "X": "Q8378",
+      "2": "AY378"
      },
      "markets": {
       "dc": {
@@ -2164,9 +2164,9 @@
      "eid": 777066106,
      "tid": 88637,
      "coupon": {
-      "1": "Q49G8",
-      "X": "T49G8",
-      "2": "U49G8"
+      "1": "DZ378",
+      "X": "SZ378",
+      "2": "A9378"
      },
      "markets": {
       "dc": {
@@ -2597,9 +2597,9 @@
      "eid": 779462057,
      "tid": 88637,
      "coupon": {
-      "1": "AK9G8",
-      "X": "EK9G8",
-      "2": "FK9G8"
+      "1": "99378",
+      "X": "31G78",
+      "2": "51G78"
      },
      "markets": {
       "dc": {
@@ -3030,9 +3030,9 @@
      "eid": 777074198,
      "tid": 88637,
      "coupon": {
-      "1": "NK9G8",
-      "X": "PK9G8",
-      "2": "RK9G8"
+      "1": "MAG78",
+      "X": "SAG78",
+      "2": "8AG78"
      },
      "markets": {
       "dc": {
@@ -3463,9 +3463,9 @@
      "eid": 777077241,
      "tid": 88637,
      "coupon": {
-      "1": "YK9G8",
-      "X": "9K9G8",
-      "2": "AL9G8"
+      "1": "QBG78",
+      "X": "3CG78",
+      "2": "KCG78"
      },
      "markets": {
       "dc": {
@@ -3896,9 +3896,9 @@
      "eid": 777070898,
      "tid": 88637,
      "coupon": {
-      "1": "DL9G8",
-      "X": "FL9G8",
-      "2": "HL9G8"
+      "1": "G2G78",
+      "X": "52G78",
+      "2": "X2G78"
      },
      "markets": {
       "dc": {
@@ -4329,9 +4329,9 @@
      "eid": 779066185,
      "tid": 88637,
      "coupon": {
-      "1": "YL9G8",
-      "X": "2M9G8",
-      "2": "KM9G8"
+      "1": "1EG78",
+      "X": "4EG78",
+      "2": "7EG78"
      },
      "markets": {
       "dc": {
@@ -4762,9 +4762,9 @@
      "eid": 779072659,
      "tid": 88637,
      "coupon": {
-      "1": "A59G8",
-      "X": "359G8",
-      "2": "P59G8"
+      "1": "ZFG78",
+      "X": "43G78",
+      "2": "U3G78"
      },
      "markets": {
       "dc": {
@@ -5195,9 +5195,9 @@
      "eid": 779066188,
      "tid": 88637,
      "coupon": {
-      "1": "HN9G8",
-      "X": "UN9G8",
-      "2": "3P9G8"
+      "1": "GGG78",
+      "X": "LGG78",
+      "2": "SGG78"
      },
      "markets": {
       "dc": {
@@ -5628,9 +5628,9 @@
      "eid": 779072662,
      "tid": 88637,
      "coupon": {
-      "1": "HQ9G8",
-      "X": "QQ9G8",
-      "2": "VQ9G8"
+      "1": "AHG78",
+      "X": "3HG78",
+      "2": "MHG78"
      },
      "markets": {
       "dc": {
@@ -6061,9 +6061,9 @@
      "eid": 779068610,
      "tid": 88637,
      "coupon": {
-      "1": "P69G8",
-      "X": "S69G8",
-      "2": "X69G8"
+      "1": "AJG78",
+      "X": "JJG78",
+      "2": "RJG78"
      },
      "markets": {
       "dc": {
@@ -6494,9 +6494,9 @@
      "eid": 779073316,
      "tid": 88637,
      "coupon": {
-      "1": "Z69G8",
-      "X": "969G8",
-      "2": "2R9G8"
+      "1": "J4G78",
+      "X": "P4G78",
+      "2": "74G78"
      },
      "markets": {
       "dc": {
@@ -6927,9 +6927,9 @@
      "eid": 779060274,
      "tid": 88637,
      "coupon": {
-      "1": "HR9G8",
-      "X": "KR9G8",
-      "2": "NR9G8"
+      "1": "3KG78",
+      "X": "6KG78",
+      "2": "8KG78"
      },
      "markets": {
       "dc": {
@@ -7360,9 +7360,9 @@
      "eid": 779066182,
      "tid": 88637,
      "coupon": {
-      "1": "TR9G8",
-      "X": "VR9G8",
-      "2": "ZR9G8"
+      "1": "4LG78",
+      "X": "NLG78",
+      "2": "SLG78"
      },
      "markets": {
       "dc": {
@@ -7793,9 +7793,9 @@
      "eid": 779072054,
      "tid": 88637,
      "coupon": {
-      "1": "BS9G8",
-      "X": "DS9G8",
-      "2": "FS9G8"
+      "1": "LMG78",
+      "X": "XMG78",
+      "2": "35G78"
      },
      "markets": {
       "dc": {
@@ -8226,9 +8226,9 @@
      "eid": 779073319,
      "tid": 88637,
      "coupon": {
-      "1": "JS9G8",
-      "X": "KS9G8",
-      "2": "5S9G8"
+      "1": "KNG78",
+      "X": "7NG78",
+      "2": "8NG78"
      },
      "markets": {
       "dc": {
