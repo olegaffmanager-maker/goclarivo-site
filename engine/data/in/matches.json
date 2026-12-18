@@ -1,46 +1,10 @@
 {
- "updated": "2026-12-17T22:36:39+00:00",
+ "updated": "2026-12-18T06:04:21+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
-    {
-     "tournament": "India. Mumbai. Premier League",
-     "home": "MYJ-GMSC",
-     "away": "Mumbai Port Trust",
-     "start": 1797568200,
-     "odds": {
-      "1": 1.014,
-      "X": 12.0,
-      "2": 18.5
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/9556c72bad5327b8ed1437c52d944fd7.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/1296261.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/2783103-India-Mumbai-Premier-League/400839853-MYJ-GMSC-Mumbai-Port-Trust",
-     "eid": 780306465,
-     "tid": 2783103,
-     "coupon": {
-      "1": "RE28Y",
-      "X": "TE28Y",
-      "2": "1F28Y"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.01,
-       "12": 1.04,
-       "X2": 7.4
-      },
-      "ou25": {
-       "o": 1.07,
-       "u": 7.0
-      },
-      "btts": {
-       "y": 1.44,
-       "n": 2.699
-      }
-     }
-    },
     {
      "tournament": "India. Super League",
      "home": "Sporting Delhi",
@@ -57,9 +21,9 @@
      "eid": 780245006,
      "tid": 1122087,
      "coupon": {
-      "1": "3F28Y",
-      "X": "4F28Y",
-      "2": "XF28Y"
+      "1": "6872Z",
+      "X": "S872Z",
+      "2": "7872Z"
      },
      "markets": {
       "dc": {
@@ -79,6 +43,13 @@
      "stats": {
       "h2h": [],
       "f1": [
+       {
+        "d": 1797429600,
+        "o": "Odisha",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
        {
         "d": 1796902200,
         "o": "Kerala Blasters",
@@ -105,13 +76,6 @@
         "o": "Inter Kashi",
         "gf": 3,
         "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1793532600,
-        "o": "Mumbai City",
-        "gf": 3,
-        "ga": 2,
         "dom": false
        }
       ],
@@ -324,9 +288,9 @@
      "eid": 780099808,
      "tid": 1122087,
      "coupon": {
-      "1": "EG28Y",
-      "X": "KG28Y",
-      "2": "RG28Y"
+      "1": "Y872Z",
+      "X": "1Y72Z",
+      "2": "CY72Z"
      },
      "markets": {
       "dc": {
@@ -680,9 +644,9 @@
      "eid": 780343183,
      "tid": 1122087,
      "coupon": {
-      "1": "VH28Y",
-      "X": "AJ28Y",
-      "2": "2J28Y"
+      "1": "FY72Z",
+      "X": "HY72Z",
+      "2": "KY72Z"
      },
      "markets": {
       "dc": {
@@ -726,37 +690,37 @@
       ],
       "f1": [
        {
-        "d": 1795183200,
-        "o": "Bengaluru",
+        "d": 1797507000,
+        "o": "Mohun Bagan Super Giant",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1797161400,
+        "o": "East Bengal",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1796470200,
+        "o": "Goa",
         "gf": 0,
         "ga": 2,
         "dom": false
        },
        {
-        "d": 1793532600,
-        "o": "Sporting Delhi",
-        "gf": 2,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1792936800,
-        "o": "Kerala Blasters",
+        "d": 1795874400,
+        "o": "Chennaiyin",
         "gf": 0,
-        "ga": 0,
+        "ga": 2,
         "dom": false
        },
        {
-        "d": 1792418400,
-        "o": "Punjab FC",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1791727200,
-        "o": "Churchill Brothers",
-        "gf": 1,
+        "d": 1795183200,
+        "o": "Bengaluru",
+        "gf": 0,
         "ga": 2,
         "dom": false
        }
@@ -770,31 +734,31 @@
         "dom": false
        },
        {
-        "d": 1794051000,
-        "o": "Sporting Delhi",
+        "d": 1797084000,
+        "o": "North East United",
         "gf": 0,
-        "ga": 3,
+        "ga": 4,
         "dom": true
        },
        {
-        "d": 1793541600,
-        "o": "Goa",
-        "gf": 1,
+        "d": 1796479200,
+        "o": "Mohun Bagan Super Giant",
+        "gf": 2,
         "ga": 2,
         "dom": true
        },
        {
-        "d": 1792755000,
-        "o": "East Bengal",
-        "gf": 1,
-        "ga": 5,
+        "d": 1795788000,
+        "o": "Churchill Brothers",
+        "gf": 0,
+        "ga": 1,
         "dom": true
        },
        {
-        "d": 1792236600,
-        "o": "Odisha",
-        "gf": 1,
-        "ga": 1,
+        "d": 1794051000,
+        "o": "Sporting Delhi",
+        "gf": 0,
+        "ga": 3,
         "dom": true
        }
       ]
@@ -970,9 +934,9 @@
      "eid": 780343180,
      "tid": 1122087,
      "coupon": {
-      "1": "PJ28Y",
-      "X": "RJ28Y",
-      "2": "VJ28Y"
+      "1": "6Y72Z",
+      "X": "UY72Z",
+      "2": "XY72Z"
      },
      "markets": {
       "dc": {
@@ -1082,6 +1046,13 @@
       ],
       "f1": [
        {
+        "d": 1797170400,
+        "o": "Churchill Brothers",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
         "d": 1796815800,
         "o": "Odisha",
         "gf": 5,
@@ -1108,16 +1079,16 @@
         "gf": 1,
         "ga": 0,
         "dom": false
-       },
-       {
-        "d": 1793973600,
-        "o": "Bengaluru",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
        }
       ],
       "f2": [
+       {
+        "d": 1797507000,
+        "o": "Mumbai City",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
        {
         "d": 1796824800,
         "o": "Bengaluru",
@@ -1145,13 +1116,6 @@
         "gf": 2,
         "ga": 1,
         "dom": false
-       },
-       {
-        "d": 1793887200,
-        "o": "Odisha",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
        }
       ]
      },
