@@ -1,326 +1,10 @@
 {
- "updated": "2026-12-18T06:02:11+00:00",
+ "updated": "2026-12-18T13:35:16+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Zambia Super League",
    "matches": [
-    {
-     "tournament": "Zambia. Super League",
-     "home": "Mufulira Wanderers",
-     "away": "ZESCO United",
-     "start": 1797685200,
-     "odds": {
-      "1": 8.0,
-      "X": 3.44,
-      "2": 1.44
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/1a882d885d225700ea63af9c22322651.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/14271d4225685ffcbc5b570b3fa2089d.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/400975108-Mufulira-Wanderers-ZESCO-United",
-     "eid": 780514794,
-     "tid": 327197,
-     "coupon": {
-      "1": "NZT2Z",
-      "X": "QZT2Z",
-      "2": "RZT2Z"
-     },
-     "markets": {
-      "ou25": {
-       "o": 2.86,
-       "u": 1.34
-      },
-      "btts": {
-       "y": 3.02,
-       "n": 1.31
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1792328400,
-        "h": "ZESCO United",
-        "a": "Mufulira Wanderers",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1771765200,
-        "h": "ZESCO United",
-        "a": "Mufulira Wanderers",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1757768400,
-        "h": "Mufulira Wanderers",
-        "a": "ZESCO United",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       },
-       {
-        "d": 1739106000,
-        "h": "Mufulira Wanderers",
-        "a": "ZESCO United",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       },
-       {
-        "d": 1727614800,
-        "h": "ZESCO United",
-        "a": "Mufulira Wanderers",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1717246800,
-        "h": "Mufulira Wanderers",
-        "a": "ZESCO United",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       },
-       {
-        "d": 1703336400,
-        "h": "ZESCO United",
-        "a": "Mufulira Wanderers",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1581253200,
-        "h": "Mufulira Wanderers",
-        "a": "ZESCO United",
-        "s": [
-         0,
-         2
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797080400,
-        "o": "Nkwazi",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795957200,
-        "o": "Green Eagles",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795611600,
-        "o": "Roan United",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795093200,
-        "o": "Kabwe Warriors",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794747600,
-        "o": "Nkwazi",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797080400,
-        "o": "Roan United",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796475600,
-        "o": "Green Eagles",
-        "gf": 3,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1795957200,
-        "o": "Kabwe Warriors",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795698000,
-        "o": "Chirundu United",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795093200,
-        "o": "Red Arrows",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "Zambia. Super League",
-      "group": "Group B",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "ZESCO United",
-        "pj": 12,
-        "g": 6,
-        "p": 1,
-        "n": 5,
-        "bp": 20,
-        "bc": 8,
-        "pts": 23
-       },
-       {
-        "pos": 2,
-        "team": "Green Eagles",
-        "pj": 11,
-        "g": 6,
-        "p": 1,
-        "n": 4,
-        "bp": 18,
-        "bc": 10,
-        "pts": 22
-       },
-       {
-        "pos": 3,
-        "team": "Green Buffaloes",
-        "pj": 12,
-        "g": 5,
-        "p": 2,
-        "n": 5,
-        "bp": 16,
-        "bc": 12,
-        "pts": 20
-       },
-       {
-        "pos": 4,
-        "team": "Chirundu United",
-        "pj": 12,
-        "g": 4,
-        "p": 5,
-        "n": 3,
-        "bp": 10,
-        "bc": 11,
-        "pts": 15
-       },
-       {
-        "pos": 5,
-        "team": "Kabwe Warriors",
-        "pj": 11,
-        "g": 3,
-        "p": 3,
-        "n": 5,
-        "bp": 12,
-        "bc": 12,
-        "pts": 14
-       },
-       {
-        "pos": 6,
-        "team": "Nkwazi",
-        "pj": 12,
-        "g": 2,
-        "p": 2,
-        "n": 8,
-        "bp": 7,
-        "bc": 8,
-        "pts": 14
-       },
-       {
-        "pos": 7,
-        "team": "Red Arrows",
-        "pj": 8,
-        "g": 3,
-        "p": 2,
-        "n": 3,
-        "bp": 10,
-        "bc": 8,
-        "pts": 12
-       },
-       {
-        "pos": 8,
-        "team": "Roan United",
-        "pj": 11,
-        "g": 2,
-        "p": 4,
-        "n": 5,
-        "bp": 10,
-        "bc": 14,
-        "pts": 11
-       },
-       {
-        "pos": 9,
-        "team": "Mutondo Stars",
-        "pj": 12,
-        "g": 1,
-        "p": 6,
-        "n": 5,
-        "bp": 14,
-        "bc": 25,
-        "pts": 8
-       },
-       {
-        "pos": 10,
-        "team": "Mufulira Wanderers",
-        "pj": 11,
-        "g": 0,
-        "p": 6,
-        "n": 5,
-        "bp": 4,
-        "bc": 13,
-        "pts": 5
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague. Play-offs"
-      ]
-     }
-    },
     {
      "tournament": "Zambia. Super League",
      "home": "Konkola",
@@ -337,9 +21,8 @@
      "eid": 780514429,
      "tid": 327197,
      "coupon": {
-      "1": "19T2Z",
-      "X": "A9T2Z",
-      "2": "D9T2Z"
+      "1": "VU4UZ",
+      "X": "3V4UZ"
      },
      "markets": {
       "dc": {
@@ -637,28 +320,32 @@
      "away": "Nkana",
      "start": 1797685200,
      "odds": {
-      "1": 6.55,
-      "X": 3.02,
-      "2": 1.6
+      "1": 3.17,
+      "X": 2.8,
+      "2": 2.29
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/90289098e0f0b18860c5b22f50c67678.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/54077.png",
      "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/400975100-Nchanga-Rangers-Nkana",
-     "eid": 780514795,
+     "eid": 780580133,
      "tid": 327197,
      "coupon": {
-      "1": "J9T2Z",
-      "X": "59T2Z",
-      "2": "69T2Z"
+      "1": "VX4UZ",
+      "2": "284UZ"
      },
      "markets": {
+      "dc": {
+       "1X": 1.47,
+       "12": 1.31,
+       "X2": 1.26
+      },
       "ou25": {
-       "o": 3.51,
-       "u": 1.24
+       "o": 2.7,
+       "u": 1.36
       },
       "btts": {
-       "y": 3.23,
-       "n": 1.28
+       "y": 2.2,
+       "n": 1.447
       }
      },
      "stats": {
@@ -949,32 +636,355 @@
     },
     {
      "tournament": "Zambia. Super League",
+     "home": "Mufulira Wanderers",
+     "away": "ZESCO United",
+     "start": 1797685200,
+     "odds": {
+      "1": 4.185,
+      "X": 2.86,
+      "2": 1.92
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/1a882d885d225700ea63af9c22322651.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/14271d4225685ffcbc5b570b3fa2089d.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/400975108-Mufulira-Wanderers-ZESCO-United",
+     "eid": 780581207,
+     "tid": 327197,
+     "coupon": {
+      "2": "HY4UZ"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.68,
+       "12": 1.3,
+       "X2": 1.144
+      },
+      "ou25": {
+       "o": 2.875,
+       "u": 1.32
+      },
+      "btts": {
+       "y": 2.41,
+       "n": 1.479
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1792328400,
+        "h": "ZESCO United",
+        "a": "Mufulira Wanderers",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1771765200,
+        "h": "ZESCO United",
+        "a": "Mufulira Wanderers",
+        "s": [
+         1,
+         2
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1757768400,
+        "h": "Mufulira Wanderers",
+        "a": "ZESCO United",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       },
+       {
+        "d": 1739106000,
+        "h": "Mufulira Wanderers",
+        "a": "ZESCO United",
+        "s": [
+         0,
+         1
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       },
+       {
+        "d": 1727614800,
+        "h": "ZESCO United",
+        "a": "Mufulira Wanderers",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1717246800,
+        "h": "Mufulira Wanderers",
+        "a": "ZESCO United",
+        "s": [
+         2,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       },
+       {
+        "d": 1703336400,
+        "h": "ZESCO United",
+        "a": "Mufulira Wanderers",
+        "s": [
+         1,
+         1
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1581253200,
+        "h": "Mufulira Wanderers",
+        "a": "ZESCO United",
+        "s": [
+         0,
+         2
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797080400,
+        "o": "Nkwazi",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1795957200,
+        "o": "Green Eagles",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795611600,
+        "o": "Roan United",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795093200,
+        "o": "Kabwe Warriors",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1794747600,
+        "o": "Nkwazi",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797080400,
+        "o": "Roan United",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1796475600,
+        "o": "Green Eagles",
+        "gf": 3,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795957200,
+        "o": "Kabwe Warriors",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795698000,
+        "o": "Chirundu United",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795093200,
+        "o": "Red Arrows",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "Zambia. Super League",
+      "group": "Group B",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "ZESCO United",
+        "pj": 12,
+        "g": 6,
+        "p": 1,
+        "n": 5,
+        "bp": 20,
+        "bc": 8,
+        "pts": 23
+       },
+       {
+        "pos": 2,
+        "team": "Green Eagles",
+        "pj": 11,
+        "g": 6,
+        "p": 1,
+        "n": 4,
+        "bp": 18,
+        "bc": 10,
+        "pts": 22
+       },
+       {
+        "pos": 3,
+        "team": "Green Buffaloes",
+        "pj": 12,
+        "g": 5,
+        "p": 2,
+        "n": 5,
+        "bp": 16,
+        "bc": 12,
+        "pts": 20
+       },
+       {
+        "pos": 4,
+        "team": "Chirundu United",
+        "pj": 12,
+        "g": 4,
+        "p": 5,
+        "n": 3,
+        "bp": 10,
+        "bc": 11,
+        "pts": 15
+       },
+       {
+        "pos": 5,
+        "team": "Kabwe Warriors",
+        "pj": 11,
+        "g": 3,
+        "p": 3,
+        "n": 5,
+        "bp": 12,
+        "bc": 12,
+        "pts": 14
+       },
+       {
+        "pos": 6,
+        "team": "Nkwazi",
+        "pj": 12,
+        "g": 2,
+        "p": 2,
+        "n": 8,
+        "bp": 7,
+        "bc": 8,
+        "pts": 14
+       },
+       {
+        "pos": 7,
+        "team": "Red Arrows",
+        "pj": 8,
+        "g": 3,
+        "p": 2,
+        "n": 3,
+        "bp": 10,
+        "bc": 8,
+        "pts": 12
+       },
+       {
+        "pos": 8,
+        "team": "Roan United",
+        "pj": 11,
+        "g": 2,
+        "p": 4,
+        "n": 5,
+        "bp": 10,
+        "bc": 14,
+        "pts": 11
+       },
+       {
+        "pos": 9,
+        "team": "Mutondo Stars",
+        "pj": 12,
+        "g": 1,
+        "p": 6,
+        "n": 5,
+        "bp": 14,
+        "bc": 25,
+        "pts": 8
+       },
+       {
+        "pos": 10,
+        "team": "Mufulira Wanderers",
+        "pj": 11,
+        "g": 0,
+        "p": 6,
+        "n": 5,
+        "bp": 4,
+        "bc": 13,
+        "pts": 5
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague. Play-offs"
+      ]
+     }
+    },
+    {
+     "tournament": "Zambia. Super League",
      "home": "Roan United",
      "away": "Green Eagles",
      "start": 1797685200,
      "odds": {
-      "1": 5.94,
-      "X": 3.56,
-      "2": 1.51
+      "1": 3.17,
+      "X": 2.79,
+      "2": 2.3
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/e600bb0691c0c10d0f5b6bb2509b9a47.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/ad2d3cc772ee68effa3b46540cc10959.png",
      "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/400975106-Roan-United-Green-Eagles",
-     "eid": 780514796,
+     "eid": 780583420,
      "tid": 327197,
      "coupon": {
-      "1": "S9T2Z",
-      "X": "T9T2Z",
-      "2": "V9T2Z"
+      "X": "794UZ",
+      "2": "994UZ"
      },
      "markets": {
+      "dc": {
+       "1X": 1.47,
+       "12": 1.32,
+       "X2": 1.26
+      },
       "ou25": {
-       "o": 2.29,
-       "u": 1.52
+       "o": 2.625,
+       "u": 1.38
       },
       "btts": {
-       "y": 2.29,
-       "n": 1.52
+       "y": 2.18,
+       "n": 1.582
       }
      },
      "stats": {
@@ -1279,9 +1289,9 @@
      "eid": 780514797,
      "tid": 327197,
      "coupon": {
-      "1": "Z9T2Z",
-      "X": "99T2Z",
-      "2": "1172Z"
+      "1": "CAKUZ",
+      "X": "HAKUZ",
+      "2": "RAKUZ"
      },
      "markets": {
       "dc": {
@@ -1545,9 +1555,7 @@
      "eid": 780514798,
      "tid": 327197,
      "coupon": {
-      "1": "E172Z",
-      "X": "G172Z",
-      "2": "M172Z"
+      "1": "CBKUZ"
      },
      "markets": {
       "dc": {
@@ -1789,9 +1797,8 @@
      "eid": 780515025,
      "tid": 327197,
      "coupon": {
-      "1": "P172Z",
-      "X": "6172Z",
-      "2": "S172Z"
+      "1": "8CKUZ",
+      "X": "22KUZ"
      },
      "markets": {
       "ou25": {
@@ -2105,9 +2112,8 @@
      "eid": 780515026,
      "tid": 327197,
      "coupon": {
-      "1": "X172Z",
-      "X": "Y172Z",
-      "2": "Z172Z"
+      "X": "Z2KUZ",
+      "2": "BDKUZ"
      },
      "markets": {
       "dc": {
