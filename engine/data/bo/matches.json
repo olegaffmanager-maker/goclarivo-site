@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:17:27+00:00",
+ "updated": "2026-12-19T19:24:29+00:00",
  "groups": [
   {
    "key": "liga",
@@ -11,19 +11,123 @@
      "away": "Deportivo Mineros Potosí",
      "start": 1797793200,
      "odds": {
-      "1": 1.49,
-      "X": 4.2,
-      "2": 5.53
+      "1": 1.454,
+      "X": 4.3,
+      "2": 5.41
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/116172ea2beca21841c8b3c69b175d15.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/4d705bd438b7e3b592ee7e3ee782909d.png",
-     "link": "https://1xlite-15988.pro/es/line/Football/2869549-Bolivia-Primera-Division/401217091-ABB-Deportivo-Mineros-Potosi",
-     "eid": 780942686,
+     "link": "https://1xlite-15988.pro/es/line/Football/2869549-Bolivia-Primera-Division/401227749-ABB-Deportivo-Mineros-Potosi",
+     "eid": 780981201,
      "tid": 2869549,
      "coupon": {
-      "1": "6UL5A",
-      "X": "H8L5A",
-      "2": "Z8L5A"
+      "1": "831YA",
+      "X": "GG1YA",
+      "2": "PG1YA"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.081,
+       "12": 1.13,
+       "X2": 2.36
+      },
+      "ou25": {
+       "o": 1.41,
+       "u": 2.52
+      },
+      "btts": {
+       "y": 1.53,
+       "n": 2.321
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1797462000,
+        "h": "Deportivo Mineros Potosí",
+        "a": "ABB",
+        "s": [
+         1,
+         4
+        ],
+        "t": "Bolivia. Primera División (Descenso (Play-off))",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797462000,
+        "o": "Deportivo Mineros Potosí",
+        "gf": 4,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1797102000,
+        "o": "Nacional Potosí",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796587200,
+        "o": "Guabira",
+        "gf": 0,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796151600,
+        "o": "Real Oruro",
+        "gf": 5,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795824000,
+        "o": "Real Tomayapo",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797462000,
+        "o": "ABB",
+        "gf": 1,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1796497200,
+        "o": "Integración Del Norte San Juan",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1795978800,
+        "o": "Integración Del Norte San Juan",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794769200,
+        "o": "CD San-Martin Yacuiba",
+        "gf": 5,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794164400,
+        "o": "CD San-Martin Yacuiba",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       }
+      ]
      }
     }
    ]
