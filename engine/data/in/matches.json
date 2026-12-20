@@ -1,371 +1,15 @@
 {
- "updated": "2026-12-20T13:05:01+00:00",
+ "updated": "2026-12-20T19:46:03+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
     {
-     "tournament": "India. Super League",
-     "home": "Odisha",
-     "away": "Kerala Blasters",
-     "start": 1797775200,
-     "odds": {
-      "1": 3.11,
-      "X": 3.4,
-      "2": 2.04
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/f121088da2e758ad402d7a764ac677d0.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/e50cf5c3c4477abf54e164ff31570553.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1122087-India-Super-League/400721011-Odisha-Kerala-Blasters",
-     "eid": 780099808,
-     "tid": 1122087,
-     "coupon": {
-      "1": "SPEJC",
-      "X": "2QEJC",
-      "2": "3QEJC"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.61,
-       "12": 1.22,
-       "X2": 1.27
-      },
-      "ou25": {
-       "o": 1.71,
-       "u": 1.98
-      },
-      "btts": {
-       "y": 1.6,
-       "n": 2.176
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1776952800,
-        "h": "Kerala Blasters",
-        "a": "Odisha",
-        "s": [
-         2,
-         1
-        ],
-        "t": "India. Super League",
-        "hh": false
-       },
-       {
-        "d": 1736776800,
-        "h": "Kerala Blasters",
-        "a": "Odisha",
-        "s": [
-         3,
-         2
-        ],
-        "t": "India. Super League",
-        "hh": false
-       },
-       {
-        "d": 1727964000,
-        "h": "Odisha",
-        "a": "Kerala Blasters",
-        "s": [
-         2,
-         2
-        ],
-        "t": "India. Super League",
-        "hh": true
-       },
-       {
-        "d": 1713535200,
-        "h": "Odisha",
-        "a": "Kerala Blasters",
-        "s": [
-         2,
-         1
-        ],
-        "t": "India. Super League  PlayOff",
-        "hh": true
-       },
-       {
-        "d": 1706882400,
-        "h": "Odisha",
-        "a": "Kerala Blasters",
-        "s": [
-         2,
-         1
-        ],
-        "t": "India. Super League",
-        "hh": true
-       },
-       {
-        "d": 1698417000,
-        "h": "Kerala Blasters",
-        "a": "Odisha",
-        "s": [
-         2,
-         1
-        ],
-        "t": "India. Super League",
-        "hh": false
-       },
-       {
-        "d": 1672063200,
-        "h": "Kerala Blasters",
-        "a": "Odisha",
-        "s": [
-         1,
-         0
-        ],
-        "t": "India. Super League",
-        "hh": false
-       },
-       {
-        "d": 1666533600,
-        "h": "Odisha",
-        "a": "Kerala Blasters",
-        "s": [
-         2,
-         1
-        ],
-        "t": "India. Super League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797429600,
-        "o": "Sporting Delhi",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796815800,
-        "o": "Goa",
-        "gf": 3,
-        "ga": 5,
-        "dom": true
-       },
-       {
-        "d": 1796383800,
-        "o": "Bengaluru",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1793887200,
-        "o": "Mohun Bagan Super Giant",
-        "gf": 2,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1792850400,
-        "o": "North East United",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797256800,
-        "o": "Punjab FC",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796902200,
-        "o": "Sporting Delhi",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796556600,
-        "o": "Churchill Brothers",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795951800,
-        "o": "Goa",
-        "gf": 3,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1793446200,
-        "o": "Chennaiyin",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "India. Super League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Bengaluru",
-        "pj": 8,
-        "g": 6,
-        "p": 0,
-        "n": 2,
-        "bp": 16,
-        "bc": 8,
-        "pts": 20
-       },
-       {
-        "pos": 2,
-        "team": "Mohun Bagan Super Giant",
-        "pj": 10,
-        "g": 6,
-        "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 20
-       },
-       {
-        "pos": 3,
-        "team": "North East United",
-        "pj": 10,
-        "g": 5,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 7,
-        "pts": 18
-       },
-       {
-        "pos": 4,
-        "team": "Chennaiyin",
-        "pj": 10,
-        "g": 5,
-        "p": 2,
-        "n": 3,
-        "bp": 18,
-        "bc": 9,
-        "pts": 18
-       },
-       {
-        "pos": 5,
-        "team": "Goa",
-        "pj": 9,
-        "g": 4,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 13,
-        "pts": 15
-       },
-       {
-        "pos": 6,
-        "team": "Sporting Delhi",
-        "pj": 9,
-        "g": 3,
-        "p": 2,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 13
-       },
-       {
-        "pos": 7,
-        "team": "Kerala Blasters",
-        "pj": 8,
-        "g": 3,
-        "p": 1,
-        "n": 4,
-        "bp": 11,
-        "bc": 8,
-        "pts": 13
-       },
-       {
-        "pos": 8,
-        "team": "Punjab FC",
-        "pj": 8,
-        "g": 3,
-        "p": 2,
-        "n": 3,
-        "bp": 9,
-        "bc": 10,
-        "pts": 12
-       },
-       {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 8,
-        "g": 3,
-        "p": 3,
-        "n": 2,
-        "bp": 19,
-        "bc": 13,
-        "pts": 11
-       },
-       {
-        "pos": 10,
-        "team": "Churchill Brothers",
-        "pj": 9,
-        "g": 2,
-        "p": 6,
-        "n": 1,
-        "bp": 9,
-        "bc": 22,
-        "pts": 7
-       },
-       {
-        "pos": 11,
-        "team": "Mumbai City",
-        "pj": 9,
-        "g": 0,
-        "p": 6,
-        "n": 3,
-        "bp": 6,
-        "bc": 16,
-        "pts": 3
-       },
-       {
-        "pos": 12,
-        "team": "Odisha",
-        "pj": 7,
-        "g": 0,
-        "p": 5,
-        "n": 2,
-        "bp": 8,
-        "bc": 14,
-        "pts": 2
-       },
-       {
-        "pos": 13,
-        "team": "Inter Kashi",
-        "pj": 9,
-        "g": 0,
-        "p": 7,
-        "n": 2,
-        "bp": 5,
-        "bc": 22,
-        "pts": 2
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague (Play-off: Round of 4)",
-       "Promotion - Superleague (Play-off: Round of 8)",
-       "Relegation"
-      ]
-     }
-    },
-    {
      "tournament": "India. I-League",
      "home": "Bengaluru United",
      "away": "Chanmari",
-     "start": 1797858000,
+     "start": 1797847200,
      "odds": {
       "1": 2.36,
       "X": 3.15,
@@ -377,9 +21,9 @@
      "eid": 780682643,
      "tid": 253537,
      "coupon": {
-      "1": "7SEJC",
-      "X": "BTEJC",
-      "2": "4TEJC"
+      "1": "18C9C",
+      "X": "38C9C",
+      "2": "48C9C"
      },
      "markets": {
       "dc": {
@@ -502,6 +146,17 @@
       "rows": [
        {
         "pos": 1,
+        "team": "Sreenidi Deccan",
+        "pj": 8,
+        "g": 4,
+        "p": 1,
+        "n": 3,
+        "bp": 12,
+        "bc": 8,
+        "pts": 15
+       },
+       {
+        "pos": 2,
         "team": "Nagaland United",
         "pj": 7,
         "g": 4,
@@ -512,7 +167,7 @@
         "pts": 13
        },
        {
-        "pos": 2,
+        "pos": 3,
         "team": "Gokulam Kerala",
         "pj": 7,
         "g": 4,
@@ -523,25 +178,14 @@
         "pts": 13
        },
        {
-        "pos": 3,
-        "team": "Sreenidi Deccan",
-        "pj": 7,
-        "g": 3,
-        "p": 1,
-        "n": 3,
-        "bp": 10,
-        "bc": 8,
-        "pts": 12
-       },
-       {
         "pos": 4,
         "team": "Dempo",
-        "pj": 7,
+        "pj": 8,
         "g": 4,
-        "p": 3,
+        "p": 4,
         "n": 0,
         "bp": 11,
-        "bc": 10,
+        "bc": 12,
         "pts": 12
        },
        {
@@ -644,8 +288,9 @@
      "eid": 780343183,
      "tid": 1122087,
      "coupon": {
-      "1": "D7EJC",
-      "X": "57EJC"
+      "1": "BYC9C",
+      "X": "EYC9C",
+      "2": "HYC9C"
      },
      "markets": {
       "dc": {
@@ -823,24 +468,24 @@
        },
        {
         "pos": 6,
-        "team": "Sporting Delhi",
+        "team": "Kerala Blasters",
         "pj": 9,
         "g": 3,
-        "p": 2,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 13
+        "p": 1,
+        "n": 5,
+        "bp": 11,
+        "bc": 8,
+        "pts": 14
        },
        {
         "pos": 7,
-        "team": "Kerala Blasters",
-        "pj": 8,
+        "team": "Sporting Delhi",
+        "pj": 10,
         "g": 3,
-        "p": 1,
+        "p": 3,
         "n": 4,
-        "bp": 11,
-        "bc": 8,
+        "bp": 16,
+        "bc": 14,
         "pts": 13
        },
        {
@@ -868,16 +513,27 @@
        {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 9,
-        "g": 2,
+        "pj": 10,
+        "g": 3,
         "p": 6,
         "n": 1,
-        "bp": 9,
-        "bc": 22,
-        "pts": 7
+        "bp": 11,
+        "bc": 23,
+        "pts": 10
        },
        {
         "pos": 11,
+        "team": "Odisha",
+        "pj": 8,
+        "g": 0,
+        "p": 5,
+        "n": 3,
+        "bp": 8,
+        "bc": 14,
+        "pts": 3
+       },
+       {
+        "pos": 12,
         "team": "Mumbai City",
         "pj": 9,
         "g": 0,
@@ -886,17 +542,6 @@
         "bp": 6,
         "bc": 16,
         "pts": 3
-       },
-       {
-        "pos": 12,
-        "team": "Odisha",
-        "pj": 7,
-        "g": 0,
-        "p": 5,
-        "n": 2,
-        "bp": 8,
-        "bc": 14,
-        "pts": 2
        },
        {
         "pos": 13,
@@ -933,7 +578,9 @@
      "eid": 780343180,
      "tid": 1122087,
      "coupon": {
-      "1": "AVEJC"
+      "1": "SZC9C",
+      "X": "VZC9C",
+      "2": "YZC9C"
      },
      "markets": {
       "dc": {
@@ -1177,24 +824,24 @@
        },
        {
         "pos": 6,
-        "team": "Sporting Delhi",
+        "team": "Kerala Blasters",
         "pj": 9,
         "g": 3,
-        "p": 2,
-        "n": 4,
-        "bp": 15,
-        "bc": 12,
-        "pts": 13
+        "p": 1,
+        "n": 5,
+        "bp": 11,
+        "bc": 8,
+        "pts": 14
        },
        {
         "pos": 7,
-        "team": "Kerala Blasters",
-        "pj": 8,
+        "team": "Sporting Delhi",
+        "pj": 10,
         "g": 3,
-        "p": 1,
+        "p": 3,
         "n": 4,
-        "bp": 11,
-        "bc": 8,
+        "bp": 16,
+        "bc": 14,
         "pts": 13
        },
        {
@@ -1222,16 +869,27 @@
        {
         "pos": 10,
         "team": "Churchill Brothers",
-        "pj": 9,
-        "g": 2,
+        "pj": 10,
+        "g": 3,
         "p": 6,
         "n": 1,
-        "bp": 9,
-        "bc": 22,
-        "pts": 7
+        "bp": 11,
+        "bc": 23,
+        "pts": 10
        },
        {
         "pos": 11,
+        "team": "Odisha",
+        "pj": 8,
+        "g": 0,
+        "p": 5,
+        "n": 3,
+        "bp": 8,
+        "bc": 14,
+        "pts": 3
+       },
+       {
+        "pos": 12,
         "team": "Mumbai City",
         "pj": 9,
         "g": 0,
@@ -1240,17 +898,6 @@
         "bp": 6,
         "bc": 16,
         "pts": 3
-       },
-       {
-        "pos": 12,
-        "team": "Odisha",
-        "pj": 7,
-        "g": 0,
-        "p": 5,
-        "n": 2,
-        "bp": 8,
-        "bc": 14,
-        "pts": 2
        },
        {
         "pos": 13,
