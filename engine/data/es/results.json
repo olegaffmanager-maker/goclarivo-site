@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:27:06+00:00",
+ "updated": "2026-12-20T00:06:38+00:00",
  "backfilled": [
   127733,
   1706694,
@@ -12,20 +12,6 @@
   89971
  ],
  "matches": [
-  {
-   "id": 670914283,
-   "tid": 2282746,
-   "tname": "España. Primera División RFEF",
-   "home": "Real Avilés",
-   "away": "Arenas Club de Getxo",
-   "score": [
-    0,
-    0
-   ],
-   "detail": "0:0 (0:0,0:0)",
-   "start": 1763151300,
-   "group": "liga"
-  },
   {
    "id": 671099934,
    "tid": 2282746,
@@ -17020,6 +17006,34 @@
    ],
    "detail": "0:2 (0:2,0:0)",
    "start": 1797693300,
+   "group": "liga"
+  },
+  {
+   "id": 780992518,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "score": [
+    1,
+    3
+   ],
+   "detail": "1:3 (1:3,0:0)",
+   "start": 1797701400,
+   "group": "liga"
+  },
+  {
+   "id": 781033558,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "FC Barcelona",
+   "away": "Real Sociedad",
+   "score": [
+    3,
+    0
+   ],
+   "detail": "3:0 (2:0,1:0)",
+   "start": 1797710400,
    "group": "liga"
   }
  ]

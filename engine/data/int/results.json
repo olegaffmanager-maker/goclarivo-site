@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:19:48+00:00",
+ "updated": "2026-12-20T00:02:39+00:00",
  "backfilled": [
   142091,
   118587,
@@ -10228,6 +10228,48 @@
    ],
    "detail": "0:2 (0:2,0:0)",
    "start": 1797693300,
+   "group": "laliga"
+  },
+  {
+   "id": 780992518,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "score": [
+    1,
+    3
+   ],
+   "detail": "1:3 (1:3,0:0)",
+   "start": 1797701400,
+   "group": "laliga"
+  },
+  {
+   "id": 780991998,
+   "tid": 88637,
+   "tname": "Inglaterra. Premier League",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "score": [
+    2,
+    1
+   ],
+   "detail": "2:1 (1:0,1:1)",
+   "start": 1797701400,
+   "group": "premier-league"
+  },
+  {
+   "id": 781033558,
+   "tid": 127733,
+   "tname": "España. La Liga",
+   "home": "FC Barcelona",
+   "away": "Real Sociedad",
+   "score": [
+    3,
+    0
+   ],
+   "detail": "3:0 (2:0,1:0)",
+   "start": 1797710400,
    "group": "laliga"
   }
  ]
