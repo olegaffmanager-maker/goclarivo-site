@@ -1,298 +1,80 @@
 {
- "updated": "2026-12-21T11:24:33+00:00",
+ "updated": "2026-12-21T21:30:18+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Indian Super League",
    "matches": [
     {
-     "tournament": "India. Super League",
-     "home": "Mumbai City",
-     "away": "Inter Kashi",
-     "start": 1797861600,
+     "tournament": "India. Mumbai. Premier League",
+     "home": "RBI",
+     "away": "India on Track",
+     "start": 1797913800,
      "odds": {
-      "1": 1.28,
-      "X": 4.7,
-      "2": 8.95
+      "1": 3.93,
+      "X": 3.96,
+      "2": 1.66
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/9fef2f745d6024fa111783769ae66ef5.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/b269dd5c35c5efc3c5850d15f767e74d.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1122087-India-Super-League/400865607-Mumbai-City-Inter-Kashi",
-     "eid": 780343183,
-     "tid": 1122087,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/19d85bd489acdcbc01e395afb4e9c6d8.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/f1505b46a14202099bb342cef2c942ce.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/2783103-India-Mumbai-Premier-League/401519204-RBI-India-on-Track",
+     "eid": 781556771,
+     "tid": 2783103,
      "coupon": {
-      "1": "V4R72",
-      "X": "AKR72",
-      "2": "EKR72"
+      "1": "ATVVD",
+      "X": "DTVVD",
+      "2": "KTVVD"
      },
      "markets": {
       "dc": {
-       "1X": 1.03,
-       "12": 1.105,
-       "X2": 3.04
+       "1X": 1.96,
+       "12": 1.151,
+       "X2": 1.162
       },
       "ou25": {
-       "o": 1.76,
-       "u": 1.92
+       "o": 1.45,
+       "u": 2.41
       },
       "btts": {
-       "y": 2.17,
-       "n": 1.6
+       "y": 1.48,
+       "n": 2.411
       }
+     }
+    },
+    {
+     "tournament": "India. Mumbai. Premier League",
+     "home": "Mumbay FC",
+     "away": "RSF",
+     "start": 1797921000,
+     "odds": {
+      "1": 1.1,
+      "X": 8.5,
+      "2": 13.0
      },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1773583200,
-        "h": "Inter Kashi",
-        "a": "Mumbai City",
-        "s": [
-         1,
-         2
-        ],
-        "t": "India. Super League",
-        "hh": false
-       },
-       {
-        "d": 1745751600,
-        "h": "Inter Kashi",
-        "a": "Mumbai City",
-        "s": [
-         0,
-         1
-        ],
-        "t": "India. Super Cup",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797507000,
-        "o": "Mohun Bagan Super Giant",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1797161400,
-        "o": "East Bengal",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1796470200,
-        "o": "Goa",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795874400,
-        "o": "Chennaiyin",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795183200,
-        "o": "Bengaluru",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797420600,
-        "o": "Chennaiyin",
-        "gf": 0,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1797084000,
-        "o": "North East United",
-        "gf": 0,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1796479200,
-        "o": "Mohun Bagan Super Giant",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795788000,
-        "o": "Churchill Brothers",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1794051000,
-        "o": "Sporting Delhi",
-        "gf": 0,
-        "ga": 3,
-        "dom": true
-       }
-      ]
+     "img1": "https://nimblecd.com/sfiles/logo_teams/d053bf241487532b80c11d9fc834bf04.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/af60e70db65a690d0c4eb062c0cb9ace.PNG",
+     "link": "https://1xlite-15988.pro/en/line/Football/2783103-India-Mumbai-Premier-League/401539423-Mumbay-FC-RSF",
+     "eid": 781510735,
+     "tid": 2783103,
+     "coupon": {
+      "1": "MTVVD",
+      "X": "PTVVD",
+      "2": "TTVVD"
      },
-     "table": {
-      "title": "India. Super League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Bengaluru",
-        "pj": 8,
-        "g": 6,
-        "p": 0,
-        "n": 2,
-        "bp": 16,
-        "bc": 8,
-        "pts": 20
-       },
-       {
-        "pos": 2,
-        "team": "Mohun Bagan Super Giant",
-        "pj": 10,
-        "g": 6,
-        "p": 2,
-        "n": 2,
-        "bp": 15,
-        "bc": 11,
-        "pts": 20
-       },
-       {
-        "pos": 3,
-        "team": "North East United",
-        "pj": 10,
-        "g": 5,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 7,
-        "pts": 18
-       },
-       {
-        "pos": 4,
-        "team": "Chennaiyin",
-        "pj": 10,
-        "g": 5,
-        "p": 2,
-        "n": 3,
-        "bp": 18,
-        "bc": 9,
-        "pts": 18
-       },
-       {
-        "pos": 5,
-        "team": "Goa",
-        "pj": 9,
-        "g": 4,
-        "p": 2,
-        "n": 3,
-        "bp": 17,
-        "bc": 13,
-        "pts": 15
-       },
-       {
-        "pos": 6,
-        "team": "Kerala Blasters",
-        "pj": 9,
-        "g": 3,
-        "p": 1,
-        "n": 5,
-        "bp": 11,
-        "bc": 8,
-        "pts": 14
-       },
-       {
-        "pos": 7,
-        "team": "Sporting Delhi",
-        "pj": 10,
-        "g": 3,
-        "p": 3,
-        "n": 4,
-        "bp": 16,
-        "bc": 14,
-        "pts": 13
-       },
-       {
-        "pos": 8,
-        "team": "Punjab FC",
-        "pj": 8,
-        "g": 3,
-        "p": 2,
-        "n": 3,
-        "bp": 9,
-        "bc": 10,
-        "pts": 12
-       },
-       {
-        "pos": 9,
-        "team": "East Bengal",
-        "pj": 8,
-        "g": 3,
-        "p": 3,
-        "n": 2,
-        "bp": 19,
-        "bc": 13,
-        "pts": 11
-       },
-       {
-        "pos": 10,
-        "team": "Churchill Brothers",
-        "pj": 10,
-        "g": 3,
-        "p": 6,
-        "n": 1,
-        "bp": 11,
-        "bc": 23,
-        "pts": 10
-       },
-       {
-        "pos": 11,
-        "team": "Odisha",
-        "pj": 8,
-        "g": 0,
-        "p": 5,
-        "n": 3,
-        "bp": 8,
-        "bc": 14,
-        "pts": 3
-       },
-       {
-        "pos": 12,
-        "team": "Mumbai City",
-        "pj": 9,
-        "g": 0,
-        "p": 6,
-        "n": 3,
-        "bp": 6,
-        "bc": 16,
-        "pts": 3
-       },
-       {
-        "pos": 13,
-        "team": "Inter Kashi",
-        "pj": 9,
-        "g": 0,
-        "p": 7,
-        "n": 2,
-        "bp": 5,
-        "bc": 22,
-        "pts": 2
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague (Play-off: Round of 4)",
-       "Promotion - Superleague (Play-off: Round of 8)",
-       "Relegation"
-      ]
+     "markets": {
+      "dc": {
+       "1X": 1.02,
+       "12": 1.05,
+       "X2": 6.5
+      },
+      "ou25": {
+       "o": 1.143,
+       "u": 5.0
+      },
+      "btts": {
+       "y": 1.667,
+       "n": 1.998
+      }
      }
     },
     {
@@ -311,9 +93,9 @@
      "eid": 781410370,
      "tid": 1122087,
      "coupon": {
-      "1": "9KR72",
-      "X": "DLR72",
-      "2": "HLR72"
+      "1": "UTVVD",
+      "X": "YTVVD",
+      "2": "9TVVD"
      },
      "markets": {
       "dc": {
@@ -612,6 +394,17 @@
        },
        {
         "pos": 11,
+        "team": "Mumbai City",
+        "pj": 10,
+        "g": 1,
+        "p": 6,
+        "n": 3,
+        "bp": 7,
+        "bc": 16,
+        "pts": 6
+       },
+       {
+        "pos": 12,
         "team": "Odisha",
         "pj": 8,
         "g": 0,
@@ -622,25 +415,14 @@
         "pts": 3
        },
        {
-        "pos": 12,
-        "team": "Mumbai City",
-        "pj": 9,
-        "g": 0,
-        "p": 6,
-        "n": 3,
-        "bp": 6,
-        "bc": 16,
-        "pts": 3
-       },
-       {
         "pos": 13,
         "team": "Inter Kashi",
-        "pj": 9,
+        "pj": 10,
         "g": 0,
-        "p": 7,
+        "p": 8,
         "n": 2,
         "bp": 5,
-        "bc": 22,
+        "bc": 23,
         "pts": 2
        }
       ],
@@ -667,9 +449,9 @@
      "eid": 780343180,
      "tid": 1122087,
      "coupon": {
-      "1": "7LR72",
-      "X": "ZLR72",
-      "2": "2MR72"
+      "1": "G7VVD",
+      "X": "K7VVD",
+      "2": "N7VVD"
      },
      "markets": {
       "dc": {
@@ -968,6 +750,17 @@
        },
        {
         "pos": 11,
+        "team": "Mumbai City",
+        "pj": 10,
+        "g": 1,
+        "p": 6,
+        "n": 3,
+        "bp": 7,
+        "bc": 16,
+        "pts": 6
+       },
+       {
+        "pos": 12,
         "team": "Odisha",
         "pj": 8,
         "g": 0,
@@ -978,25 +771,14 @@
         "pts": 3
        },
        {
-        "pos": 12,
-        "team": "Mumbai City",
-        "pj": 9,
-        "g": 0,
-        "p": 6,
-        "n": 3,
-        "bp": 6,
-        "bc": 16,
-        "pts": 3
-       },
-       {
         "pos": 13,
         "team": "Inter Kashi",
-        "pj": 9,
+        "pj": 10,
         "g": 0,
-        "p": 7,
+        "p": 8,
         "n": 2,
         "bp": 5,
-        "bc": 22,
+        "bc": 23,
         "pts": 2
        }
       ],
