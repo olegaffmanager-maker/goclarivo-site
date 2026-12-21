@@ -1,424 +1,432 @@
 {
- "updated": "2026-12-21T00:52:59+00:00",
+ "updated": "2026-12-21T11:21:52+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Kenyan Premier League",
    "matches": [
     {
-     "tournament": "Kenya. Premier League",
-     "home": "Ulinzi Stars",
-     "away": "APS Bomet",
-     "start": 1797847200,
+     "tournament": "Kenya. Super League",
+     "home": "Naivas",
+     "away": "Spitfire",
+     "start": 1797854400,
      "odds": {
-      "1": 4.385,
-      "X": 2.94,
-      "2": 1.85
+      "1": 1.4,
+      "X": 3.98,
+      "2": 6.97
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/f0894364cd0e74408d012bd90e408f56.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/bb5f6c59a9ac059a4057732c19e6d840.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1174103-Kenya-Premier-League/401368374-Ulinzi-Stars-APS-Bomet",
-     "eid": 781297162,
-     "tid": 1174103,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/200189296ddb7830cff782be7d050d13.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/d2757838db2e0647555c57e19b1a3a3b.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/1786993-Kenya-Super-League/401064388-Naivas-Spitfire",
+     "eid": 781256494,
+     "tid": 1786993,
      "coupon": {
-      "1": "1ZQ32",
-      "X": "CZQ32",
-      "2": "2ZQ32"
+      "1": "T5M72"
      },
      "markets": {
       "dc": {
-       "1X": 1.74,
-       "12": 1.28,
-       "X2": 1.129
+       "1X": 1.031,
+       "12": 1.15,
+       "X2": 2.49
       },
       "ou25": {
-       "o": 2.59,
-       "u": 1.39
+       "o": 1.63,
+       "u": 2.1
       },
       "btts": {
-       "y": 2.27,
-       "n": 1.541
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1775296800,
-        "h": "Ulinzi Stars",
-        "a": "APS Bomet",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1763546400,
-        "h": "APS Bomet",
-        "a": "Ulinzi Stars",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797076800,
-        "o": "Kenya Commercial Bank SC",
-        "gf": 0,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1796558400,
-        "o": "Nairobi United",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795948200,
-        "o": "Shabana",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795609800,
-        "o": "AFC Leopards",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795262400,
-        "o": "Mombasa United",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797508800,
-        "o": "Tusker",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1797166800,
-        "o": "AFC Leopards",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796558400,
-        "o": "Posta Rangers",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1796040000,
-        "o": "Mombasa United",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795608000,
-        "o": "Migori Youth",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "Kenya. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Kenya Commercial Bank SC",
-        "pj": 13,
-        "g": 9,
-        "p": 1,
-        "n": 3,
-        "bp": 24,
-        "bc": 7,
-        "pts": 30
-       },
-       {
-        "pos": 2,
-        "team": "Gor Mahia",
-        "pj": 11,
-        "g": 9,
-        "p": 1,
-        "n": 1,
-        "bp": 19,
-        "bc": 7,
-        "pts": 28
-       },
-       {
-        "pos": 3,
-        "team": "Nairobi United",
-        "pj": 13,
-        "g": 5,
-        "p": 1,
-        "n": 7,
-        "bp": 19,
-        "bc": 12,
-        "pts": 22
-       },
-       {
-        "pos": 4,
-        "team": "APS Bomet",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 12,
-        "bc": 7,
-        "pts": 21
-       },
-       {
-        "pos": 5,
-        "team": "Kenya Police",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 15,
-        "bc": 11,
-        "pts": 21
-       },
-       {
-        "pos": 6,
-        "team": "AFC Leopards",
-        "pj": 14,
-        "g": 5,
-        "p": 3,
-        "n": 6,
-        "bp": 9,
-        "bc": 6,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Shabana",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 13,
-        "bc": 11,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Posta Rangers",
-        "pj": 14,
-        "g": 4,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 16
-       },
-       {
-        "pos": 9,
-        "team": "Tusker",
-        "pj": 10,
-        "g": 4,
-        "p": 4,
-        "n": 2,
-        "bp": 12,
-        "bc": 10,
-        "pts": 14
-       },
-       {
-        "pos": 10,
-        "team": "3K",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 14,
-        "pts": 14
-       },
-       {
-        "pos": 11,
-        "team": "Mara Sugar",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 10,
-        "bc": 15,
-        "pts": 14
-       },
-       {
-        "pos": 12,
-        "team": "Migori Youth",
-        "pj": 12,
-        "g": 2,
-        "p": 3,
-        "n": 7,
-        "bp": 11,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 13,
-        "team": "Kakamega Homeboyz",
-        "pj": 13,
-        "g": 2,
-        "p": 4,
-        "n": 7,
-        "bp": 12,
-        "bc": 15,
-        "pts": 13
-       },
-       {
-        "pos": 14,
-        "team": "Bandari Kenya",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 6,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 15,
-        "team": "Muranga Seal",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 19,
-        "bc": 24,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Mathare United",
-        "pj": 14,
-        "g": 3,
-        "p": 7,
-        "n": 4,
-        "bp": 10,
-        "bc": 16,
-        "pts": 13
-       },
-       {
-        "pos": 17,
-        "team": "Ulinzi Stars",
-        "pj": 12,
-        "g": 1,
-        "p": 4,
-        "n": 7,
-        "bp": 10,
-        "bc": 16,
-        "pts": 10
-       },
-       {
-        "pos": 18,
-        "team": "Mombasa United",
-        "pj": 14,
-        "g": 0,
-        "p": 10,
-        "n": 4,
-        "bp": 6,
-        "bc": 22,
-        "pts": 4
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (Qualification)",
-       "Relegation - Superliga"
-      ]
-     }
-    },
-    {
-     "tournament": "Kenya. Premier League",
-     "home": "Migori Youth",
-     "away": "Bandari Kenya",
-     "start": 1797850800,
-     "odds": {
-      "1": 2.1,
-      "X": 2.74,
-      "2": 3.735
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/f23b564208c3ea8fa9cf8fe4cf75875a.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/a61af4fbcc7c1dae80571c2c24ea38d9.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1174103-Kenya-Premier-League/401360811-Migori-Youth-Bandari-Kenya",
-     "eid": 781212344,
-     "tid": 1174103,
-     "coupon": {
-      "1": "FZQ32",
-      "X": "HZQ32",
-      "2": "JZQ32"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.183,
-       "12": 1.33,
-       "X2": 1.57
-      },
-      "ou25": {
-       "o": 3.04,
-       "u": 1.29
-      },
-      "btts": {
-       "y": 2.46,
-       "n": 1.463
+       "y": 1.78,
+       "n": 1.892
       }
      },
      "stats": {
       "h2h": [],
       "f1": [
        {
-        "d": 1797418800,
-        "o": "Posta Rangers",
+        "d": 1797163200,
+        "o": "Kisumu All Stars",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796558400,
+        "o": "Kabati Youth",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1796040000,
+        "o": "BB Bread",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1795435200,
+        "o": "Kibera Black Stars",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1781348400,
+        "o": "Mombasa United",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797508800,
+        "o": "Kisumu All Stars",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1797163200,
+        "o": "MOFA",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1796472000,
+        "o": "Nairobi City Stars",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1796036400,
+        "o": "Kabati Youth",
+        "gf": 0,
+        "ga": 5,
+        "dom": true
+       },
+       {
+        "d": 1795437000,
+        "o": "BB Bread",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       }
+      ]
+     },
+     "table": {
+      "title": "Kenya. Super League",
+      "group": "",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Kariobangi Sharks",
+        "pj": 6,
+        "g": 5,
+        "p": 1,
+        "n": 0,
+        "bp": 13,
+        "bc": 3,
+        "pts": 15
+       },
+       {
+        "pos": 2,
+        "team": "Nzoia Sugar",
+        "pj": 6,
+        "g": 3,
+        "p": 1,
+        "n": 2,
+        "bp": 6,
+        "bc": 2,
+        "pts": 11
+       },
+       {
+        "pos": 3,
+        "team": "Equity",
+        "pj": 6,
+        "g": 3,
+        "p": 1,
+        "n": 2,
+        "bp": 7,
+        "bc": 5,
+        "pts": 11
+       },
+       {
+        "pos": 4,
+        "team": "Kibera Black Stars",
+        "pj": 6,
+        "g": 3,
+        "p": 2,
+        "n": 1,
+        "bp": 7,
+        "bc": 6,
+        "pts": 10
+       },
+       {
+        "pos": 5,
+        "team": "Mfalme",
+        "pj": 6,
+        "g": 3,
+        "p": 2,
+        "n": 1,
+        "bp": 7,
+        "bc": 4,
+        "pts": 10
+       },
+       {
+        "pos": 6,
+        "team": "Fortune Sacco",
+        "pj": 6,
+        "g": 3,
+        "p": 2,
+        "n": 1,
+        "bp": 9,
+        "bc": 8,
+        "pts": 10
+       },
+       {
+        "pos": 7,
+        "team": "Naivas",
+        "pj": 5,
+        "g": 3,
+        "p": 1,
+        "n": 1,
+        "bp": 8,
+        "bc": 2,
+        "pts": 10
+       },
+       {
+        "pos": 8,
+        "team": "BB Bread",
+        "pj": 6,
+        "g": 2,
+        "p": 1,
+        "n": 3,
+        "bp": 6,
+        "bc": 3,
+        "pts": 9
+       },
+       {
+        "pos": 9,
+        "team": "Soy United",
+        "pj": 6,
+        "g": 2,
+        "p": 2,
+        "n": 2,
+        "bp": 4,
+        "bc": 4,
+        "pts": 8
+       },
+       {
+        "pos": 10,
+        "team": "Kibera",
+        "pj": 6,
+        "g": 1,
+        "p": 1,
+        "n": 4,
+        "bp": 3,
+        "bc": 3,
+        "pts": 7
+       },
+       {
+        "pos": 11,
+        "team": "Kabati Youth",
+        "pj": 6,
+        "g": 2,
+        "p": 3,
+        "n": 1,
+        "bp": 9,
+        "bc": 9,
+        "pts": 7
+       },
+       {
+        "pos": 12,
+        "team": "MOFA",
+        "pj": 5,
+        "g": 2,
+        "p": 2,
+        "n": 1,
+        "bp": 7,
+        "bc": 5,
+        "pts": 7
+       },
+       {
+        "pos": 13,
+        "team": "Sofapaka",
+        "pj": 5,
+        "g": 1,
+        "p": 1,
+        "n": 3,
+        "bp": 5,
+        "bc": 5,
+        "pts": 6
+       },
+       {
+        "pos": 14,
+        "team": "Talanta",
+        "pj": 6,
+        "g": 1,
+        "p": 2,
+        "n": 3,
+        "bp": 8,
+        "bc": 9,
+        "pts": 6
+       },
+       {
+        "pos": 15,
+        "team": "Luanda Villa",
+        "pj": 6,
+        "g": 1,
+        "p": 2,
+        "n": 3,
+        "bp": 6,
+        "bc": 11,
+        "pts": 6
+       },
+       {
+        "pos": 16,
+        "team": "Spitfire",
+        "pj": 5,
+        "g": 1,
+        "p": 2,
+        "n": 2,
+        "bp": 4,
+        "bc": 11,
+        "pts": 5
+       },
+       {
+        "pos": 17,
+        "team": "Kiminini Combined",
+        "pj": 5,
+        "g": 1,
+        "p": 3,
+        "n": 1,
+        "bp": 2,
+        "bc": 4,
+        "pts": 4
+       },
+       {
+        "pos": 18,
+        "team": "Gucha Stars",
+        "pj": 6,
+        "g": 0,
+        "p": 2,
+        "n": 4,
+        "bp": 2,
+        "bc": 6,
+        "pts": 4
+       },
+       {
+        "pos": 19,
+        "team": "Kisumu All Stars",
+        "pj": 5,
+        "g": 1,
+        "p": 4,
+        "n": 0,
+        "bp": 6,
+        "bc": 6,
+        "pts": 3
+       },
+       {
+        "pos": 20,
+        "team": "Nairobi City Stars",
+        "pj": 6,
+        "g": 1,
+        "p": 4,
+        "n": 1,
+        "bp": 3,
+        "bc": 16,
+        "pts": 1
+       }
+      ],
+      "foot": [
+       "Promotion - Premier League",
+       "Relegation"
+      ]
+     }
+    },
+    {
+     "tournament": "Kenya. Super League",
+     "home": "Sofapaka",
+     "away": "Kisumu All Stars",
+     "start": 1797854400,
+     "odds": {
+      "1": 1.73,
+      "X": 3.04,
+      "2": 4.955
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/5f1729ceaa0d7c88586f7699c1bd3175.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/ffe548959bed2c96543c908ad88e7a4b.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/1786993-Kenya-Super-League/401368264-Sofapaka-Kisumu-All-Stars",
+     "eid": 781256497,
+     "tid": 1786993,
+     "coupon": {
+      "1": "LPM72",
+      "2": "TPM72"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.095,
+       "12": 1.27,
+       "X2": 1.87
+      },
+      "ou25": {
+       "o": 2.41,
+       "u": 1.48
+      },
+      "btts": {
+       "y": 2.2,
+       "n": 1.572
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1575979200,
+        "h": "Sofapaka",
+        "a": "Kisumu All Stars",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Kenya. Premier League",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797163200,
+        "o": "Nairobi City Stars",
         "gf": 1,
         "ga": 2,
         "dom": false
        },
        {
-        "d": 1797076800,
-        "o": "Muranga Seal",
-        "gf": 2,
-        "ga": 0,
+        "d": 1796810400,
+        "o": "Kabati Youth",
+        "gf": 1,
+        "ga": 1,
         "dom": true
        },
        {
-        "d": 1796558400,
-        "o": "Kakamega Homeboyz",
+        "d": 1796472000,
+        "o": "BB Bread",
         "gf": 1,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1796209200,
-        "o": "3K",
+        "d": 1795953600,
+        "o": "Kibera Black Stars",
         "gf": 1,
         "ga": 1,
         "dom": true
        },
        {
-        "d": 1795608000,
-        "o": "APS Bomet",
-        "gf": 0,
+        "d": 1795435200,
+        "o": "Gucha Stars",
+        "gf": 1,
         "ga": 0,
         "dom": false
        }
@@ -426,657 +434,269 @@
       "f2": [
        {
         "d": 1797508800,
-        "o": "Mara Sugar",
+        "o": "Spitfire",
         "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1797159600,
-        "o": "Shabana",
-        "gf": 0,
-        "ga": 1,
+        "ga": 2,
         "dom": false
        },
        {
-        "d": 1796558400,
-        "o": "Kenya Police",
+        "d": 1797163200,
+        "o": "Naivas",
         "gf": 0,
         "ga": 1,
         "dom": true
+       },
+       {
+        "d": 1796472000,
+        "o": "MOFA",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
        },
        {
         "d": 1795953600,
-        "o": "Kenya Commercial Bank SC",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795523400,
-        "o": "Mathare United",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "Kenya. Premier League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Kenya Commercial Bank SC",
-        "pj": 13,
-        "g": 9,
-        "p": 1,
-        "n": 3,
-        "bp": 24,
-        "bc": 7,
-        "pts": 30
-       },
-       {
-        "pos": 2,
-        "team": "Gor Mahia",
-        "pj": 11,
-        "g": 9,
-        "p": 1,
-        "n": 1,
-        "bp": 19,
-        "bc": 7,
-        "pts": 28
-       },
-       {
-        "pos": 3,
-        "team": "Nairobi United",
-        "pj": 13,
-        "g": 5,
-        "p": 1,
-        "n": 7,
-        "bp": 19,
-        "bc": 12,
-        "pts": 22
-       },
-       {
-        "pos": 4,
-        "team": "APS Bomet",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 12,
-        "bc": 7,
-        "pts": 21
-       },
-       {
-        "pos": 5,
-        "team": "Kenya Police",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 15,
-        "bc": 11,
-        "pts": 21
-       },
-       {
-        "pos": 6,
-        "team": "AFC Leopards",
-        "pj": 14,
-        "g": 5,
-        "p": 3,
-        "n": 6,
-        "bp": 9,
-        "bc": 6,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Shabana",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 13,
-        "bc": 11,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Posta Rangers",
-        "pj": 14,
-        "g": 4,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 16
-       },
-       {
-        "pos": 9,
-        "team": "Tusker",
-        "pj": 10,
-        "g": 4,
-        "p": 4,
-        "n": 2,
-        "bp": 12,
-        "bc": 10,
-        "pts": 14
-       },
-       {
-        "pos": 10,
-        "team": "3K",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 14,
-        "pts": 14
-       },
-       {
-        "pos": 11,
-        "team": "Mara Sugar",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 10,
-        "bc": 15,
-        "pts": 14
-       },
-       {
-        "pos": 12,
-        "team": "Migori Youth",
-        "pj": 12,
-        "g": 2,
-        "p": 3,
-        "n": 7,
-        "bp": 11,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 13,
-        "team": "Kakamega Homeboyz",
-        "pj": 13,
-        "g": 2,
-        "p": 4,
-        "n": 7,
-        "bp": 12,
-        "bc": 15,
-        "pts": 13
-       },
-       {
-        "pos": 14,
-        "team": "Bandari Kenya",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 6,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 15,
-        "team": "Muranga Seal",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 19,
-        "bc": 24,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Mathare United",
-        "pj": 14,
-        "g": 3,
-        "p": 7,
-        "n": 4,
-        "bp": 10,
-        "bc": 16,
-        "pts": 13
-       },
-       {
-        "pos": 17,
-        "team": "Ulinzi Stars",
-        "pj": 12,
-        "g": 1,
-        "p": 4,
-        "n": 7,
-        "bp": 10,
-        "bc": 16,
-        "pts": 10
-       },
-       {
-        "pos": 18,
-        "team": "Mombasa United",
-        "pj": 14,
-        "g": 0,
-        "p": 10,
-        "n": 4,
-        "bp": 6,
-        "bc": 22,
-        "pts": 4
-       }
-      ],
-      "foot": [
-       "Promotion - Champions League (Qualification)",
-       "Relegation - Superliga"
-      ]
-     }
-    },
-    {
-     "tournament": "Kenya. Premier League",
-     "home": "Shabana",
-     "away": "Kenya Commercial Bank SC",
-     "start": 1797850800,
-     "odds": {
-      "1": 4.23,
-      "X": 2.96,
-      "2": 1.87
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/776691.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/ac42a75df915d024a2c8b9aa8b10fb43.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1174103-Kenya-Premier-League/401368372-Shabana-Kenya-Commercial-Bank-SC",
-     "eid": 781297159,
-     "tid": 1174103,
-     "coupon": {
-      "1": "RZQ32",
-      "X": "7ZQ32",
-      "2": "8ZQ32"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.727,
-       "12": 1.28,
-       "X2": 1.14
-      },
-      "ou25": {
-       "o": 2.56,
-       "u": 1.4
-      },
-      "btts": {
-       "y": 2.24,
-       "n": 1.551
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1780228800,
-        "h": "Shabana",
-        "a": "Kenya Commercial Bank SC",
-        "s": [
-         1,
-         2
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1766228400,
-        "h": "Kenya Commercial Bank SC",
-        "a": "Shabana",
-        "s": [
-         1,
-         3
-        ],
-        "t": "Kenya. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1746792000,
-        "h": "Kenya Commercial Bank SC",
-        "a": "Shabana",
-        "s": [
-         0,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1734260400,
-        "h": "Shabana",
-        "a": "Kenya Commercial Bank SC",
-        "s": [
-         2,
-         0
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1709899200,
-        "h": "Kenya Commercial Bank SC",
-        "a": "Shabana",
-        "s": [
-         3,
-         2
-        ],
-        "t": "Kenya. Premier League",
-        "hh": false
-       },
-       {
-        "d": 1701518400,
-        "h": "Shabana",
-        "a": "Kenya Commercial Bank SC",
-        "s": [
-         1,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       },
-       {
-        "d": 1479110400,
-        "h": "Shabana",
-        "a": "Kenya Commercial Bank SC",
-        "s": [
-         0,
-         2
-        ],
-        "t": "FKL Nationwide One",
-        "hh": true
-       },
-       {
-        "d": 1468753200,
-        "h": "Kenya Commercial Bank SC",
-        "a": "Shabana",
-        "s": [
-         2,
-         1
-        ],
-        "t": "FKL Nationwide One",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797512400,
-        "o": "3K",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1797159600,
-        "o": "Bandari Kenya",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796473800,
-        "o": "Muranga Seal",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795948200,
-        "o": "Ulinzi Stars",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795602600,
-        "o": "Kakamega Homeboyz",
-        "gf": 2,
-        "ga": 3,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797336000,
-        "o": "Kenya Police",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1797076800,
-        "o": "Ulinzi Stars",
-        "gf": 3,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796466600,
-        "o": "Mara Sugar",
+        "o": "Nairobi City Stars",
         "gf": 4,
         "ga": 0,
         "dom": true
        },
        {
-        "d": 1795953600,
-        "o": "Bandari Kenya",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795694400,
-        "o": "Muranga Seal",
-        "gf": 4,
-        "ga": 0,
+        "d": 1795435200,
+        "o": "Kabati Youth",
+        "gf": 0,
+        "ga": 1,
         "dom": false
        }
       ]
      },
      "table": {
-      "title": "Kenya. Premier League",
+      "title": "Kenya. Super League",
       "group": "",
       "rows": [
        {
         "pos": 1,
-        "team": "Kenya Commercial Bank SC",
-        "pj": 13,
-        "g": 9,
+        "team": "Kariobangi Sharks",
+        "pj": 6,
+        "g": 5,
         "p": 1,
-        "n": 3,
-        "bp": 24,
-        "bc": 7,
-        "pts": 30
+        "n": 0,
+        "bp": 13,
+        "bc": 3,
+        "pts": 15
        },
        {
         "pos": 2,
-        "team": "Gor Mahia",
-        "pj": 11,
-        "g": 9,
+        "team": "Nzoia Sugar",
+        "pj": 6,
+        "g": 3,
         "p": 1,
-        "n": 1,
-        "bp": 19,
-        "bc": 7,
-        "pts": 28
+        "n": 2,
+        "bp": 6,
+        "bc": 2,
+        "pts": 11
        },
        {
         "pos": 3,
-        "team": "Nairobi United",
-        "pj": 13,
-        "g": 5,
+        "team": "Equity",
+        "pj": 6,
+        "g": 3,
         "p": 1,
-        "n": 7,
-        "bp": 19,
-        "bc": 12,
-        "pts": 22
+        "n": 2,
+        "bp": 7,
+        "bc": 5,
+        "pts": 11
        },
        {
         "pos": 4,
-        "team": "APS Bomet",
-        "pj": 13,
-        "g": 5,
+        "team": "Kibera Black Stars",
+        "pj": 6,
+        "g": 3,
         "p": 2,
-        "n": 6,
-        "bp": 12,
-        "bc": 7,
-        "pts": 21
-       },
-       {
-        "pos": 5,
-        "team": "Kenya Police",
-        "pj": 13,
-        "g": 5,
-        "p": 2,
-        "n": 6,
-        "bp": 15,
-        "bc": 11,
-        "pts": 21
-       },
-       {
-        "pos": 6,
-        "team": "AFC Leopards",
-        "pj": 14,
-        "g": 5,
-        "p": 3,
-        "n": 6,
-        "bp": 9,
+        "n": 1,
+        "bp": 7,
         "bc": 6,
-        "pts": 21
-       },
-       {
-        "pos": 7,
-        "team": "Shabana",
-        "pj": 12,
-        "g": 5,
-        "p": 3,
-        "n": 4,
-        "bp": 13,
-        "bc": 11,
-        "pts": 19
-       },
-       {
-        "pos": 8,
-        "team": "Posta Rangers",
-        "pj": 14,
-        "g": 4,
-        "p": 6,
-        "n": 4,
-        "bp": 13,
-        "bc": 18,
-        "pts": 16
-       },
-       {
-        "pos": 9,
-        "team": "Tusker",
-        "pj": 10,
-        "g": 4,
-        "p": 4,
-        "n": 2,
-        "bp": 12,
-        "bc": 10,
-        "pts": 14
-       },
-       {
-        "pos": 10,
-        "team": "3K",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 11,
-        "bc": 14,
-        "pts": 14
-       },
-       {
-        "pos": 11,
-        "team": "Mara Sugar",
-        "pj": 12,
-        "g": 3,
-        "p": 4,
-        "n": 5,
-        "bp": 10,
-        "bc": 15,
-        "pts": 14
-       },
-       {
-        "pos": 12,
-        "team": "Migori Youth",
-        "pj": 12,
-        "g": 2,
-        "p": 3,
-        "n": 7,
-        "bp": 11,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 13,
-        "team": "Kakamega Homeboyz",
-        "pj": 13,
-        "g": 2,
-        "p": 4,
-        "n": 7,
-        "bp": 12,
-        "bc": 15,
-        "pts": 13
-       },
-       {
-        "pos": 14,
-        "team": "Bandari Kenya",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 6,
-        "bc": 10,
-        "pts": 13
-       },
-       {
-        "pos": 15,
-        "team": "Muranga Seal",
-        "pj": 13,
-        "g": 3,
-        "p": 6,
-        "n": 4,
-        "bp": 19,
-        "bc": 24,
-        "pts": 13
-       },
-       {
-        "pos": 16,
-        "team": "Mathare United",
-        "pj": 14,
-        "g": 3,
-        "p": 7,
-        "n": 4,
-        "bp": 10,
-        "bc": 16,
-        "pts": 13
-       },
-       {
-        "pos": 17,
-        "team": "Ulinzi Stars",
-        "pj": 12,
-        "g": 1,
-        "p": 4,
-        "n": 7,
-        "bp": 10,
-        "bc": 16,
         "pts": 10
        },
        {
-        "pos": 18,
-        "team": "Mombasa United",
-        "pj": 14,
-        "g": 0,
-        "p": 10,
-        "n": 4,
+        "pos": 5,
+        "team": "Mfalme",
+        "pj": 6,
+        "g": 3,
+        "p": 2,
+        "n": 1,
+        "bp": 7,
+        "bc": 4,
+        "pts": 10
+       },
+       {
+        "pos": 6,
+        "team": "Fortune Sacco",
+        "pj": 6,
+        "g": 3,
+        "p": 2,
+        "n": 1,
+        "bp": 9,
+        "bc": 8,
+        "pts": 10
+       },
+       {
+        "pos": 7,
+        "team": "Naivas",
+        "pj": 5,
+        "g": 3,
+        "p": 1,
+        "n": 1,
+        "bp": 8,
+        "bc": 2,
+        "pts": 10
+       },
+       {
+        "pos": 8,
+        "team": "BB Bread",
+        "pj": 6,
+        "g": 2,
+        "p": 1,
+        "n": 3,
         "bp": 6,
-        "bc": 22,
+        "bc": 3,
+        "pts": 9
+       },
+       {
+        "pos": 9,
+        "team": "Soy United",
+        "pj": 6,
+        "g": 2,
+        "p": 2,
+        "n": 2,
+        "bp": 4,
+        "bc": 4,
+        "pts": 8
+       },
+       {
+        "pos": 10,
+        "team": "Kibera",
+        "pj": 6,
+        "g": 1,
+        "p": 1,
+        "n": 4,
+        "bp": 3,
+        "bc": 3,
+        "pts": 7
+       },
+       {
+        "pos": 11,
+        "team": "Kabati Youth",
+        "pj": 6,
+        "g": 2,
+        "p": 3,
+        "n": 1,
+        "bp": 9,
+        "bc": 9,
+        "pts": 7
+       },
+       {
+        "pos": 12,
+        "team": "MOFA",
+        "pj": 5,
+        "g": 2,
+        "p": 2,
+        "n": 1,
+        "bp": 7,
+        "bc": 5,
+        "pts": 7
+       },
+       {
+        "pos": 13,
+        "team": "Sofapaka",
+        "pj": 5,
+        "g": 1,
+        "p": 1,
+        "n": 3,
+        "bp": 5,
+        "bc": 5,
+        "pts": 6
+       },
+       {
+        "pos": 14,
+        "team": "Talanta",
+        "pj": 6,
+        "g": 1,
+        "p": 2,
+        "n": 3,
+        "bp": 8,
+        "bc": 9,
+        "pts": 6
+       },
+       {
+        "pos": 15,
+        "team": "Luanda Villa",
+        "pj": 6,
+        "g": 1,
+        "p": 2,
+        "n": 3,
+        "bp": 6,
+        "bc": 11,
+        "pts": 6
+       },
+       {
+        "pos": 16,
+        "team": "Spitfire",
+        "pj": 5,
+        "g": 1,
+        "p": 2,
+        "n": 2,
+        "bp": 4,
+        "bc": 11,
+        "pts": 5
+       },
+       {
+        "pos": 17,
+        "team": "Kiminini Combined",
+        "pj": 5,
+        "g": 1,
+        "p": 3,
+        "n": 1,
+        "bp": 2,
+        "bc": 4,
         "pts": 4
+       },
+       {
+        "pos": 18,
+        "team": "Gucha Stars",
+        "pj": 6,
+        "g": 0,
+        "p": 2,
+        "n": 4,
+        "bp": 2,
+        "bc": 6,
+        "pts": 4
+       },
+       {
+        "pos": 19,
+        "team": "Kisumu All Stars",
+        "pj": 5,
+        "g": 1,
+        "p": 4,
+        "n": 0,
+        "bp": 6,
+        "bc": 6,
+        "pts": 3
+       },
+       {
+        "pos": 20,
+        "team": "Nairobi City Stars",
+        "pj": 6,
+        "g": 1,
+        "p": 4,
+        "n": 1,
+        "bp": 3,
+        "bc": 16,
+        "pts": 1
        }
       ],
       "foot": [
-       "Promotion - Champions League (Qualification)",
-       "Relegation - Superliga"
+       "Promotion - Premier League",
+       "Relegation"
       ]
      }
     },
@@ -1086,9 +706,9 @@
      "away": "Muranga Seal",
      "start": 1797854400,
      "odds": {
-      "1": 2.23,
-      "X": 2.85,
-      "2": 3.23
+      "1": 2.26,
+      "X": 2.77,
+      "2": 3.275
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/cc0d360606a62816eff154e9bef9b6e1.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/1124aec70008fc4c4f8bdf38ee6e5d72.png",
@@ -1096,23 +716,23 @@
      "eid": 781297168,
      "tid": 1174103,
      "coupon": {
-      "1": "A9Q32",
-      "X": "C9Q32",
-      "2": "D9Q32"
+      "1": "GQM72",
+      "X": "4QM72",
+      "2": "LQM72"
      },
      "markets": {
       "dc": {
-       "1X": 1.25,
-       "12": 1.3,
-       "X2": 1.5
+       "1X": 1.24,
+       "12": 1.32,
+       "X2": 1.49
       },
       "ou25": {
-       "o": 2.59,
-       "u": 1.39
+       "o": 2.49,
+       "u": 1.42
       },
       "btts": {
-       "y": 2.16,
-       "n": 1.593
+       "y": 2.08,
+       "n": 1.639
       }
      },
      "stats": {
@@ -1491,712 +1111,14 @@
      }
     },
     {
-     "tournament": "Kenya. Super League",
-     "home": "Sofapaka",
-     "away": "Kisumu All Stars",
-     "start": 1797854400,
-     "odds": {
-      "1": 1.54,
-      "X": 3.54,
-      "2": 5.64
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/5f1729ceaa0d7c88586f7699c1bd3175.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/ffe548959bed2c96543c908ad88e7a4b.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1786993-Kenya-Super-League/401368264-Sofapaka-Kisumu-All-Stars",
-     "eid": 781256497,
-     "tid": 1786993,
-     "coupon": {
-      "1": "M9Q32",
-      "X": "Q9Q32",
-      "2": "R9Q32"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.065,
-       "12": 1.192,
-       "X2": 2.16
-      },
-      "ou25": {
-       "o": 2.1,
-       "u": 1.63
-      },
-      "btts": {
-       "y": 2.08,
-       "n": 1.639
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1575979200,
-        "h": "Sofapaka",
-        "a": "Kisumu All Stars",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Kenya. Premier League",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797163200,
-        "o": "Nairobi City Stars",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1796810400,
-        "o": "Kabati Youth",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796472000,
-        "o": "BB Bread",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795953600,
-        "o": "Kibera Black Stars",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795435200,
-        "o": "Gucha Stars",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797508800,
-        "o": "Spitfire",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1797163200,
-        "o": "Naivas",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796472000,
-        "o": "MOFA",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1795953600,
-        "o": "Nairobi City Stars",
-        "gf": 4,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795435200,
-        "o": "Kabati Youth",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "Kenya. Super League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Kariobangi Sharks",
-        "pj": 6,
-        "g": 5,
-        "p": 1,
-        "n": 0,
-        "bp": 13,
-        "bc": 3,
-        "pts": 15
-       },
-       {
-        "pos": 2,
-        "team": "Nzoia Sugar",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 6,
-        "bc": 2,
-        "pts": 11
-       },
-       {
-        "pos": 3,
-        "team": "Equity",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 7,
-        "bc": 5,
-        "pts": 11
-       },
-       {
-        "pos": 4,
-        "team": "Kibera Black Stars",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 6,
-        "pts": 10
-       },
-       {
-        "pos": 5,
-        "team": "Mfalme",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 4,
-        "pts": 10
-       },
-       {
-        "pos": 6,
-        "team": "Fortune Sacco",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 9,
-        "bc": 8,
-        "pts": 10
-       },
-       {
-        "pos": 7,
-        "team": "Naivas",
-        "pj": 5,
-        "g": 3,
-        "p": 1,
-        "n": 1,
-        "bp": 8,
-        "bc": 2,
-        "pts": 10
-       },
-       {
-        "pos": 8,
-        "team": "BB Bread",
-        "pj": 6,
-        "g": 2,
-        "p": 1,
-        "n": 3,
-        "bp": 6,
-        "bc": 3,
-        "pts": 9
-       },
-       {
-        "pos": 9,
-        "team": "Soy United",
-        "pj": 6,
-        "g": 2,
-        "p": 2,
-        "n": 2,
-        "bp": 4,
-        "bc": 4,
-        "pts": 8
-       },
-       {
-        "pos": 10,
-        "team": "Kibera",
-        "pj": 6,
-        "g": 1,
-        "p": 1,
-        "n": 4,
-        "bp": 3,
-        "bc": 3,
-        "pts": 7
-       },
-       {
-        "pos": 11,
-        "team": "Kabati Youth",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 9,
-        "bc": 9,
-        "pts": 7
-       },
-       {
-        "pos": 12,
-        "team": "MOFA",
-        "pj": 5,
-        "g": 2,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 5,
-        "pts": 7
-       },
-       {
-        "pos": 13,
-        "team": "Sofapaka",
-        "pj": 5,
-        "g": 1,
-        "p": 1,
-        "n": 3,
-        "bp": 5,
-        "bc": 5,
-        "pts": 6
-       },
-       {
-        "pos": 14,
-        "team": "Talanta",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 8,
-        "bc": 9,
-        "pts": 6
-       },
-       {
-        "pos": 15,
-        "team": "Luanda Villa",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 6,
-        "bc": 11,
-        "pts": 6
-       },
-       {
-        "pos": 16,
-        "team": "Spitfire",
-        "pj": 5,
-        "g": 1,
-        "p": 2,
-        "n": 2,
-        "bp": 4,
-        "bc": 11,
-        "pts": 5
-       },
-       {
-        "pos": 17,
-        "team": "Kiminini Combined",
-        "pj": 5,
-        "g": 1,
-        "p": 3,
-        "n": 1,
-        "bp": 2,
-        "bc": 4,
-        "pts": 4
-       },
-       {
-        "pos": 18,
-        "team": "Gucha Stars",
-        "pj": 6,
-        "g": 0,
-        "p": 2,
-        "n": 4,
-        "bp": 2,
-        "bc": 6,
-        "pts": 4
-       },
-       {
-        "pos": 19,
-        "team": "Kisumu All Stars",
-        "pj": 5,
-        "g": 1,
-        "p": 4,
-        "n": 0,
-        "bp": 6,
-        "bc": 6,
-        "pts": 3
-       },
-       {
-        "pos": 20,
-        "team": "Nairobi City Stars",
-        "pj": 6,
-        "g": 1,
-        "p": 4,
-        "n": 1,
-        "bp": 3,
-        "bc": 16,
-        "pts": 1
-       }
-      ],
-      "foot": [
-       "Promotion - Premier League",
-       "Relegation"
-      ]
-     }
-    },
-    {
-     "tournament": "Kenya. Super League",
-     "home": "Naivas",
-     "away": "Spitfire",
-     "start": 1797854400,
-     "odds": {
-      "1": 1.44,
-      "X": 3.8,
-      "2": 6.6
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/200189296ddb7830cff782be7d050d13.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/d2757838db2e0647555c57e19b1a3a3b.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/1786993-Kenya-Super-League/401064388-Naivas-Spitfire",
-     "eid": 781256494,
-     "tid": 1786993,
-     "coupon": {
-      "1": "Z9Q32",
-      "X": "A1632",
-      "2": "21632"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.04,
-       "12": 1.165,
-       "X2": 2.375
-      },
-      "ou25": {
-       "o": 2.01,
-       "u": 1.69
-      },
-      "btts": {
-       "y": 2.11,
-       "n": 1.623
-      }
-     },
-     "stats": {
-      "h2h": [],
-      "f1": [
-       {
-        "d": 1797163200,
-        "o": "Kisumu All Stars",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796558400,
-        "o": "Kabati Youth",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796040000,
-        "o": "BB Bread",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1795435200,
-        "o": "Kibera Black Stars",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1781348400,
-        "o": "Mombasa United",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797508800,
-        "o": "Kisumu All Stars",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1797163200,
-        "o": "MOFA",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796472000,
-        "o": "Nairobi City Stars",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1796036400,
-        "o": "Kabati Youth",
-        "gf": 0,
-        "ga": 5,
-        "dom": true
-       },
-       {
-        "d": 1795437000,
-        "o": "BB Bread",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       }
-      ]
-     },
-     "table": {
-      "title": "Kenya. Super League",
-      "group": "",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Kariobangi Sharks",
-        "pj": 6,
-        "g": 5,
-        "p": 1,
-        "n": 0,
-        "bp": 13,
-        "bc": 3,
-        "pts": 15
-       },
-       {
-        "pos": 2,
-        "team": "Nzoia Sugar",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 6,
-        "bc": 2,
-        "pts": 11
-       },
-       {
-        "pos": 3,
-        "team": "Equity",
-        "pj": 6,
-        "g": 3,
-        "p": 1,
-        "n": 2,
-        "bp": 7,
-        "bc": 5,
-        "pts": 11
-       },
-       {
-        "pos": 4,
-        "team": "Kibera Black Stars",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 6,
-        "pts": 10
-       },
-       {
-        "pos": 5,
-        "team": "Mfalme",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 4,
-        "pts": 10
-       },
-       {
-        "pos": 6,
-        "team": "Fortune Sacco",
-        "pj": 6,
-        "g": 3,
-        "p": 2,
-        "n": 1,
-        "bp": 9,
-        "bc": 8,
-        "pts": 10
-       },
-       {
-        "pos": 7,
-        "team": "Naivas",
-        "pj": 5,
-        "g": 3,
-        "p": 1,
-        "n": 1,
-        "bp": 8,
-        "bc": 2,
-        "pts": 10
-       },
-       {
-        "pos": 8,
-        "team": "BB Bread",
-        "pj": 6,
-        "g": 2,
-        "p": 1,
-        "n": 3,
-        "bp": 6,
-        "bc": 3,
-        "pts": 9
-       },
-       {
-        "pos": 9,
-        "team": "Soy United",
-        "pj": 6,
-        "g": 2,
-        "p": 2,
-        "n": 2,
-        "bp": 4,
-        "bc": 4,
-        "pts": 8
-       },
-       {
-        "pos": 10,
-        "team": "Kibera",
-        "pj": 6,
-        "g": 1,
-        "p": 1,
-        "n": 4,
-        "bp": 3,
-        "bc": 3,
-        "pts": 7
-       },
-       {
-        "pos": 11,
-        "team": "Kabati Youth",
-        "pj": 6,
-        "g": 2,
-        "p": 3,
-        "n": 1,
-        "bp": 9,
-        "bc": 9,
-        "pts": 7
-       },
-       {
-        "pos": 12,
-        "team": "MOFA",
-        "pj": 5,
-        "g": 2,
-        "p": 2,
-        "n": 1,
-        "bp": 7,
-        "bc": 5,
-        "pts": 7
-       },
-       {
-        "pos": 13,
-        "team": "Sofapaka",
-        "pj": 5,
-        "g": 1,
-        "p": 1,
-        "n": 3,
-        "bp": 5,
-        "bc": 5,
-        "pts": 6
-       },
-       {
-        "pos": 14,
-        "team": "Talanta",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 8,
-        "bc": 9,
-        "pts": 6
-       },
-       {
-        "pos": 15,
-        "team": "Luanda Villa",
-        "pj": 6,
-        "g": 1,
-        "p": 2,
-        "n": 3,
-        "bp": 6,
-        "bc": 11,
-        "pts": 6
-       },
-       {
-        "pos": 16,
-        "team": "Spitfire",
-        "pj": 5,
-        "g": 1,
-        "p": 2,
-        "n": 2,
-        "bp": 4,
-        "bc": 11,
-        "pts": 5
-       },
-       {
-        "pos": 17,
-        "team": "Kiminini Combined",
-        "pj": 5,
-        "g": 1,
-        "p": 3,
-        "n": 1,
-        "bp": 2,
-        "bc": 4,
-        "pts": 4
-       },
-       {
-        "pos": 18,
-        "team": "Gucha Stars",
-        "pj": 6,
-        "g": 0,
-        "p": 2,
-        "n": 4,
-        "bp": 2,
-        "bc": 6,
-        "pts": 4
-       },
-       {
-        "pos": 19,
-        "team": "Kisumu All Stars",
-        "pj": 5,
-        "g": 1,
-        "p": 4,
-        "n": 0,
-        "bp": 6,
-        "bc": 6,
-        "pts": 3
-       },
-       {
-        "pos": 20,
-        "team": "Nairobi City Stars",
-        "pj": 6,
-        "g": 1,
-        "p": 4,
-        "n": 1,
-        "bp": 3,
-        "bc": 16,
-        "pts": 1
-       }
-      ],
-      "foot": [
-       "Promotion - Premier League",
-       "Relegation"
-      ]
-     }
-    },
-    {
      "tournament": "Kenya. Premier League",
      "home": "Kenya Police",
      "away": "Gor Mahia",
      "start": 1797858000,
      "odds": {
-      "1": 3.19,
-      "X": 2.82,
-      "2": 2.27
+      "1": 3.215,
+      "X": 2.875,
+      "2": 2.22
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/debf0130c0b178b59d5905c1b5b52372.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/97b04b101e489bc3edd1869f814da1ee.png",
@@ -2204,23 +1126,21 @@
      "eid": 781297165,
      "tid": 1174103,
      "coupon": {
-      "1": "L1632",
-      "X": "51632",
-      "2": "P1632"
+      "X": "26M72"
      },
      "markets": {
       "dc": {
-       "1X": 1.48,
-       "12": 1.31,
-       "X2": 1.26
+       "1X": 1.5,
+       "12": 1.3,
+       "X2": 1.25
       },
       "ou25": {
-       "o": 2.74,
-       "u": 1.35
+       "o": 2.43,
+       "u": 1.44
       },
       "btts": {
-       "y": 2.22,
-       "n": 1.562
+       "y": 2.04,
+       "n": 1.665
       }
      },
      "stats": {
@@ -2604,9 +1524,9 @@
      "away": "3K",
      "start": 1797858000,
      "odds": {
-      "1": 1.96,
-      "X": 2.9,
-      "2": 3.94
+      "1": 1.78,
+      "X": 3.04,
+      "2": 4.59
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/3772.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/ccf01d62c4c97c0bd2882795df8f9855.png",
@@ -2614,23 +1534,21 @@
      "eid": 781297156,
      "tid": 1174103,
      "coupon": {
-      "1": "Y1632",
-      "X": "1A632",
-      "2": "BA632"
+      "X": "ZRM72"
      },
      "markets": {
       "dc": {
-       "1X": 1.164,
-       "12": 1.29,
-       "X2": 1.65
+       "1X": 1.115,
+       "12": 1.27,
+       "X2": 1.81
       },
       "ou25": {
-       "o": 2.625,
-       "u": 1.38
+       "o": 2.43,
+       "u": 1.44
       },
       "btts": {
-       "y": 2.24,
-       "n": 1.551
+       "y": 2.2,
+       "n": 1.572
       }
      },
      "stats": {
