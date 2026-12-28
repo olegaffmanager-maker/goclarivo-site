@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:03:58+00:00",
+ "updated": "2026-12-28T01:42:46+00:00",
  "groups": [
   {
    "key": "liga",
@@ -21,9 +21,9 @@
      "eid": 781535494,
      "tid": 2306111,
      "coupon": {
-      "1": "TYFMM",
-      "X": "UYFMM",
-      "2": "VYFMM"
+      "1": "KY2TM",
+      "X": "6Y2TM",
+      "2": "TY2TM"
      },
      "markets": {
       "dc": {
@@ -209,13 +209,215 @@
     },
     {
      "tournament": "México. Liga MX",
+     "home": "Juárez",
+     "away": "Cruz Azul",
+     "start": 1799463600,
+     "odds": {
+      "1": 5.67,
+      "X": 4.4,
+      "2": 1.48
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/216023.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
+     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519719-Juarez-Cruz-Azul",
+     "eid": 781485057,
+     "tid": 2306111,
+     "coupon": {
+      "1": "1Z2TM",
+      "X": "AZ2TM",
+      "2": "KZ2TM"
+     },
+     "markets": {
+      "dc": {
+       "1X": 2.47,
+       "12": 1.166,
+       "X2": 1.103
+      },
+      "ou25": {
+       "o": 1.61,
+       "u": 2.21
+      },
+      "btts": {
+       "y": 1.7,
+       "n": 2.038
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1792293000,
+        "h": "Cruz Azul",
+        "a": "Juárez",
+        "s": [
+         5,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1769828760,
+        "h": "Juárez",
+        "a": "Cruz Azul",
+        "s": [
+         3,
+         4
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1758330000,
+        "h": "Cruz Azul",
+        "a": "Juárez",
+        "s": [
+         3,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1737241200,
+        "h": "Juárez",
+        "a": "Cruz Azul",
+        "s": [
+         1,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1729731600,
+        "h": "Cruz Azul",
+        "a": "Juárez",
+        "s": [
+         4,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1705720200,
+        "h": "Juárez",
+        "a": "Cruz Azul",
+        "s": [
+         0,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1698886800,
+        "h": "Cruz Azul",
+        "a": "Juárez",
+        "s": [
+         2,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1677366000,
+        "h": "Cruz Azul",
+        "a": "Juárez",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Liga MX - Klausura",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797948000,
+        "o": "Tigres de la UANL",
+        "gf": 2,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1797694200,
+        "o": "Dorados",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795230000,
+        "o": "Atlas Guadalajara",
+        "gf": 3,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1794013200,
+        "o": "Atletico San Luis",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793408400,
+        "o": "Queretaro",
+        "gf": 3,
+        "ga": 1,
+        "dom": true
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797214020,
+        "o": "Guadalajara",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796954400,
+        "o": "Guadalajara",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1796526000,
+        "o": "FC Toluca",
+        "gf": 2,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796263200,
+        "o": "FC Toluca",
+        "gf": 1,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1796007600,
+        "o": "Leon",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "México. Liga MX",
      "home": "Atlas Guadalajara",
      "away": "Leon",
      "start": 1799463600,
      "odds": {
-      "1": 2.27,
+      "1": 2.19,
       "X": 3.4,
-      "2": 2.9
+      "2": 3.04
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/4100.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/02895b7d0c0b1e4d4bfb7cef872763e0.png",
@@ -223,15 +425,15 @@
      "eid": 781482699,
      "tid": 2306111,
      "coupon": {
-      "1": "CZFMM",
-      "X": "DZFMM",
-      "2": "3ZFMM"
+      "1": "SZ2TM",
+      "X": "UZ2TM",
+      "2": "VZ2TM"
      },
      "markets": {
       "dc": {
-       "1X": 1.36,
+       "1X": 1.33,
        "12": 1.27,
-       "X2": 1.56
+       "X2": 1.61
       },
       "ou25": {
        "o": 1.7,
@@ -411,208 +613,6 @@
     },
     {
      "tournament": "México. Liga MX",
-     "home": "Juárez",
-     "away": "Cruz Azul",
-     "start": 1799463600,
-     "odds": {
-      "1": 5.2,
-      "X": 4.2,
-      "2": 1.54
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/216023.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/cbfdb11c01ff057254ee21a7d27d1016.png",
-     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519719-Juarez-Cruz-Azul",
-     "eid": 781485057,
-     "tid": 2306111,
-     "coupon": {
-      "1": "NZFMM",
-      "X": "RZFMM",
-      "2": "7ZFMM"
-     },
-     "markets": {
-      "dc": {
-       "1X": 2.34,
-       "12": 1.18,
-       "X2": 1.118
-      },
-      "ou25": {
-       "o": 1.62,
-       "u": 2.19
-      },
-      "btts": {
-       "y": 1.68,
-       "n": 2.06
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1792293000,
-        "h": "Cruz Azul",
-        "a": "Juárez",
-        "s": [
-         5,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1769828760,
-        "h": "Juárez",
-        "a": "Cruz Azul",
-        "s": [
-         3,
-         4
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1758330000,
-        "h": "Cruz Azul",
-        "a": "Juárez",
-        "s": [
-         3,
-         2
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1737241200,
-        "h": "Juárez",
-        "a": "Cruz Azul",
-        "s": [
-         1,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1729731600,
-        "h": "Cruz Azul",
-        "a": "Juárez",
-        "s": [
-         4,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1705720200,
-        "h": "Juárez",
-        "a": "Cruz Azul",
-        "s": [
-         0,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1698886800,
-        "h": "Cruz Azul",
-        "a": "Juárez",
-        "s": [
-         2,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1677366000,
-        "h": "Cruz Azul",
-        "a": "Juárez",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Liga MX - Klausura",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797948000,
-        "o": "Tigres de la UANL",
-        "gf": 2,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1797694200,
-        "o": "Dorados",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795230000,
-        "o": "Atlas Guadalajara",
-        "gf": 3,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1794013200,
-        "o": "Atletico San Luis",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1793408400,
-        "o": "Queretaro",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797214020,
-        "o": "Guadalajara",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1796954400,
-        "o": "Guadalajara",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796526000,
-        "o": "FC Toluca",
-        "gf": 2,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796263200,
-        "o": "FC Toluca",
-        "gf": 1,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1796007600,
-        "o": "Leon",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "México. Liga MX",
      "home": "Atletico San Luis",
      "away": "Pumas UNAM",
      "start": 1799535600,
@@ -627,9 +627,9 @@
      "eid": 781901659,
      "tid": 2306111,
      "coupon": {
-      "1": "YZFMM",
-      "X": "A9FMM",
-      "2": "29FMM"
+      "1": "192TM",
+      "X": "B92TM",
+      "2": "C92TM"
      },
      "markets": {
       "dc": {
@@ -829,9 +829,9 @@
      "eid": 781487174,
      "tid": 2306111,
      "coupon": {
-      "1": "59FMM",
-      "X": "P9FMM",
-      "2": "R9FMM"
+      "1": "G92TM",
+      "X": "J92TM",
+      "2": "K92TM"
      },
      "markets": {
       "dc": {
@@ -1031,9 +1031,9 @@
      "eid": 781485060,
      "tid": 2306111,
      "coupon": {
-      "1": "99FMM",
-      "X": "A13MM",
-      "2": "D13MM"
+      "1": "R92TM",
+      "X": "792TM",
+      "2": "892TM"
      },
      "markets": {
       "dc": {
@@ -1223,9 +1223,9 @@
      "away": "Guadalajara",
      "start": 1799550000,
      "odds": {
-      "1": 3.46,
-      "X": 3.48,
-      "2": 1.99
+      "1": 3.4,
+      "X": 3.38,
+      "2": 2.05
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/4114.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/8e41fcba66e9b6b895099f8668af25d0.png",
@@ -1233,23 +1233,23 @@
      "eid": 781481912,
      "tid": 2306111,
      "coupon": {
-      "1": "M13MM",
-      "X": "Q13MM",
-      "2": "T13MM"
+      "1": "E1DTM",
+      "X": "31DTM",
+      "2": "G1DTM"
      },
      "markets": {
       "dc": {
-       "1X": 1.74,
-       "12": 1.26,
-       "X2": 1.26
+       "1X": 1.69,
+       "12": 1.27,
+       "X2": 1.27
       },
       "ou25": {
-       "o": 1.8,
-       "u": 1.93
+       "o": 1.86,
+       "u": 1.87
       },
       "btts": {
-       "y": 1.666,
-       "n": 2.08
+       "y": 1.69,
+       "n": 2.049
       }
      },
      "stats": {
@@ -1435,9 +1435,9 @@
      "eid": 781486648,
      "tid": 2306111,
      "coupon": {
-      "1": "2B3MM",
-      "X": "PB3MM",
-      "2": "9B3MM"
+      "1": "K1DTM",
+      "X": "M1DTM",
+      "2": "P1DTM"
      },
      "markets": {
       "dc": {
@@ -1637,9 +1637,9 @@
      "eid": 781484520,
      "tid": 2306111,
      "coupon": {
-      "1": "JC3MM",
-      "X": "PC3MM",
-      "2": "TC3MM"
+      "1": "S1DTM",
+      "X": "Z1DTM",
+      "2": "CADTM"
      },
      "markets": {
       "dc": {
