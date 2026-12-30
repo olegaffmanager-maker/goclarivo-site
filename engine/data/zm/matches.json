@@ -1,10 +1,254 @@
 {
- "updated": "2026-12-30T00:07:30+00:00",
+ "updated": "2026-12-30T07:25:26+00:00",
  "groups": [
   {
    "key": "liga",
    "name": "Zambia Super League",
    "matches": [
+    {
+     "tournament": "Zambia. Super League",
+     "home": "Makeni All Stars",
+     "away": "Trident",
+     "start": 1798635600,
+     "odds": {
+      "1": 3.82,
+      "X": 3.36,
+      "2": 1.82
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/2beecaecb2fbf52bf3f713f408f88578.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/362ffc70d19e67524271267c61cf3f81.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/402784229-Makeni-All-Stars-Trident",
+     "eid": 783389433,
+     "tid": 327197,
+     "coupon": {
+      "1": "MGRXP",
+      "X": "QGRXP",
+      "2": "6GRXP"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.77,
+       "12": 1.22,
+       "X2": 1.173
+      },
+      "ou25": {
+       "o": 1.92,
+       "u": 1.76
+      },
+      "btts": {
+       "y": 1.79,
+       "n": 1.881
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1792846800,
+        "h": "Trident",
+        "a": "Makeni All Stars",
+        "s": [
+         6,
+         1
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797771600,
+        "o": "MUZA",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1797426000,
+        "o": "Zanaco",
+        "gf": 1,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1797080400,
+        "o": "Zanaco",
+        "gf": 0,
+        "ga": 6,
+        "dom": false
+       },
+       {
+        "d": 1796562000,
+        "o": "Nkana",
+        "gf": 1,
+        "ga": 4,
+        "dom": true
+       },
+       {
+        "d": 1795957200,
+        "o": "Kansanshi Dynamos",
+        "gf": 0,
+        "ga": 4,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797685200,
+        "o": "Power Dynamos",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1797080400,
+        "o": "Nchanga Rangers",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796475600,
+        "o": "Napsa Stars",
+        "gf": 1,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795870800,
+        "o": "Nkana",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795611600,
+        "o": "MUZA",
+        "gf": 0,
+        "ga": 0,
+        "dom": true
+       }
+      ]
+     },
+     "table": {
+      "title": "Zambia. Super League",
+      "group": "Group A",
+      "rows": [
+       {
+        "pos": 1,
+        "team": "Nkana",
+        "pj": 14,
+        "g": 9,
+        "p": 4,
+        "n": 1,
+        "bp": 16,
+        "bc": 9,
+        "pts": 28
+       },
+       {
+        "pos": 2,
+        "team": "Power Dynamos",
+        "pj": 14,
+        "g": 8,
+        "p": 3,
+        "n": 3,
+        "bp": 14,
+        "bc": 8,
+        "pts": 27
+       },
+       {
+        "pos": 3,
+        "team": "Zanaco",
+        "pj": 14,
+        "g": 7,
+        "p": 3,
+        "n": 4,
+        "bp": 28,
+        "bc": 13,
+        "pts": 25
+       },
+       {
+        "pos": 4,
+        "team": "Konkola",
+        "pj": 14,
+        "g": 7,
+        "p": 3,
+        "n": 4,
+        "bp": 17,
+        "bc": 12,
+        "pts": 25
+       },
+       {
+        "pos": 5,
+        "team": "MUZA",
+        "pj": 14,
+        "g": 6,
+        "p": 3,
+        "n": 5,
+        "bp": 15,
+        "bc": 10,
+        "pts": 23
+       },
+       {
+        "pos": 6,
+        "team": "Kansanshi Dynamos",
+        "pj": 14,
+        "g": 3,
+        "p": 3,
+        "n": 8,
+        "bp": 12,
+        "bc": 13,
+        "pts": 17
+       },
+       {
+        "pos": 7,
+        "team": "Nchanga Rangers",
+        "pj": 14,
+        "g": 5,
+        "p": 7,
+        "n": 2,
+        "bp": 11,
+        "bc": 12,
+        "pts": 17
+       },
+       {
+        "pos": 8,
+        "team": "Trident",
+        "pj": 13,
+        "g": 3,
+        "p": 7,
+        "n": 3,
+        "bp": 14,
+        "bc": 14,
+        "pts": 12
+       },
+       {
+        "pos": 9,
+        "team": "Napsa Stars",
+        "pj": 14,
+        "g": 2,
+        "p": 7,
+        "n": 5,
+        "bp": 8,
+        "bc": 15,
+        "pts": 11
+       },
+       {
+        "pos": 10,
+        "team": "Makeni All Stars",
+        "pj": 13,
+        "g": 1,
+        "p": 11,
+        "n": 1,
+        "bp": 8,
+        "bc": 37,
+        "pts": 4
+       }
+      ],
+      "foot": [
+       "Promotion - Superleague. Play-offs"
+      ]
+     }
+    },
     {
      "tournament": "Zambia. Super League",
      "home": "Green Buffaloes",
@@ -21,9 +265,9 @@
      "eid": 783385487,
      "tid": 327197,
      "coupon": {
-      "1": "GKQ6P",
-      "X": "JKQ6P",
-      "2": "MKQ6P"
+      "1": "AHRXP",
+      "X": "EHRXP",
+      "2": "4HRXP"
      },
      "markets": {
       "dc": {
@@ -332,9 +576,9 @@
      "away": "Red Arrows",
      "start": 1798635600,
      "odds": {
-      "1": 4.54,
-      "X": 2.8,
-      "2": 1.88
+      "1": 3.85,
+      "X": 3.0,
+      "2": 1.93
      },
      "img1": "https://nimblecd.com/sfiles/logo_teams/1a882d885d225700ea63af9c22322651.png",
      "img2": "https://nimblecd.com/sfiles/logo_teams/fa980e7b5dabf5a0755046e03e236136.png",
@@ -342,23 +586,23 @@
      "eid": 783267798,
      "tid": 327197,
      "coupon": {
-      "1": "8KQ6P",
-      "X": "1LQ6P",
-      "2": "CLQ6P"
+      "1": "SHRXP",
+      "X": "7HRXP",
+      "2": "VHRXP"
      },
      "markets": {
       "dc": {
-       "1X": 1.71,
-       "12": 1.31,
-       "X2": 1.12
+       "1X": 1.66,
+       "12": 1.26,
+       "X2": 1.17
       },
       "ou25": {
-       "o": 3.52,
-       "u": 1.24
+       "o": 2.76,
+       "u": 1.37
       },
       "btts": {
-       "y": 2.84,
-       "n": 1.35
+       "y": 2.34,
+       "n": 1.5
       }
      },
      "stats": {
@@ -640,250 +884,6 @@
         "bp": 5,
         "bc": 14,
         "pts": 6
-       }
-      ],
-      "foot": [
-       "Promotion - Superleague. Play-offs"
-      ]
-     }
-    },
-    {
-     "tournament": "Zambia. Super League",
-     "home": "Makeni All Stars",
-     "away": "Trident",
-     "start": 1798635600,
-     "odds": {
-      "1": 3.21,
-      "X": 3.125,
-      "2": 2.1
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/2beecaecb2fbf52bf3f713f408f88578.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/362ffc70d19e67524271267c61cf3f81.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/402784229-Makeni-All-Stars-Trident",
-     "eid": 783389433,
-     "tid": 327197,
-     "coupon": {
-      "1": "JLQ6P",
-      "X": "LLQ6P",
-      "2": "PLQ6P"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.57,
-       "12": 1.25,
-       "X2": 1.25
-      },
-      "ou25": {
-       "o": 2.31,
-       "u": 1.52
-      },
-      "btts": {
-       "y": 1.97,
-       "n": 1.716
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1792846800,
-        "h": "Trident",
-        "a": "Makeni All Stars",
-        "s": [
-         6,
-         1
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797771600,
-        "o": "MUZA",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1797426000,
-        "o": "Zanaco",
-        "gf": 1,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1797080400,
-        "o": "Zanaco",
-        "gf": 0,
-        "ga": 6,
-        "dom": false
-       },
-       {
-        "d": 1796562000,
-        "o": "Nkana",
-        "gf": 1,
-        "ga": 4,
-        "dom": true
-       },
-       {
-        "d": 1795957200,
-        "o": "Kansanshi Dynamos",
-        "gf": 0,
-        "ga": 4,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797685200,
-        "o": "Power Dynamos",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1797080400,
-        "o": "Nchanga Rangers",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796475600,
-        "o": "Napsa Stars",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795870800,
-        "o": "Nkana",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795611600,
-        "o": "MUZA",
-        "gf": 0,
-        "ga": 0,
-        "dom": true
-       }
-      ]
-     },
-     "table": {
-      "title": "Zambia. Super League",
-      "group": "Group A",
-      "rows": [
-       {
-        "pos": 1,
-        "team": "Nkana",
-        "pj": 14,
-        "g": 9,
-        "p": 4,
-        "n": 1,
-        "bp": 16,
-        "bc": 9,
-        "pts": 28
-       },
-       {
-        "pos": 2,
-        "team": "Power Dynamos",
-        "pj": 14,
-        "g": 8,
-        "p": 3,
-        "n": 3,
-        "bp": 14,
-        "bc": 8,
-        "pts": 27
-       },
-       {
-        "pos": 3,
-        "team": "Zanaco",
-        "pj": 14,
-        "g": 7,
-        "p": 3,
-        "n": 4,
-        "bp": 28,
-        "bc": 13,
-        "pts": 25
-       },
-       {
-        "pos": 4,
-        "team": "Konkola",
-        "pj": 14,
-        "g": 7,
-        "p": 3,
-        "n": 4,
-        "bp": 17,
-        "bc": 12,
-        "pts": 25
-       },
-       {
-        "pos": 5,
-        "team": "MUZA",
-        "pj": 14,
-        "g": 6,
-        "p": 3,
-        "n": 5,
-        "bp": 15,
-        "bc": 10,
-        "pts": 23
-       },
-       {
-        "pos": 6,
-        "team": "Kansanshi Dynamos",
-        "pj": 14,
-        "g": 3,
-        "p": 3,
-        "n": 8,
-        "bp": 12,
-        "bc": 13,
-        "pts": 17
-       },
-       {
-        "pos": 7,
-        "team": "Nchanga Rangers",
-        "pj": 14,
-        "g": 5,
-        "p": 7,
-        "n": 2,
-        "bp": 11,
-        "bc": 12,
-        "pts": 17
-       },
-       {
-        "pos": 8,
-        "team": "Trident",
-        "pj": 13,
-        "g": 3,
-        "p": 7,
-        "n": 3,
-        "bp": 14,
-        "bc": 14,
-        "pts": 12
-       },
-       {
-        "pos": 9,
-        "team": "Napsa Stars",
-        "pj": 14,
-        "g": 2,
-        "p": 7,
-        "n": 5,
-        "bp": 8,
-        "bc": 15,
-        "pts": 11
-       },
-       {
-        "pos": 10,
-        "team": "Makeni All Stars",
-        "pj": 13,
-        "g": 1,
-        "p": 11,
-        "n": 1,
-        "bp": 8,
-        "bc": 37,
-        "pts": 4
        }
       ],
       "foot": [
