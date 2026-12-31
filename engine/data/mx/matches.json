@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:04:14+00:00",
+ "updated": "2026-12-31T07:19:57+00:00",
  "groups": [
   {
    "key": "liga",
@@ -21,9 +21,9 @@
      "eid": 781535494,
      "tid": 2306111,
      "coupon": {
-      "1": "27KH6",
-      "X": "J7KH6",
-      "2": "M7KH6"
+      "1": "YH1N6",
+      "X": "AJ1N6",
+      "2": "FJ1N6"
      },
      "markets": {
       "dc": {
@@ -223,9 +223,9 @@
      "eid": 781482699,
      "tid": 2306111,
      "coupon": {
-      "1": "LUKH6",
-      "X": "XUKH6",
-      "2": "3VKH6"
+      "1": "LJ1N6",
+      "X": "QJ1N6",
+      "2": "UJ1N6"
      },
      "markets": {
       "dc": {
@@ -425,9 +425,9 @@
      "eid": 781485057,
      "tid": 2306111,
      "coupon": {
-      "1": "3XKH6",
-      "X": "HXKH6",
-      "2": "KXKH6"
+      "1": "241N6",
+      "X": "F41N6",
+      "2": "H41N6"
      },
      "markets": {
       "dc": {
@@ -537,6 +537,13 @@
       ],
       "f1": [
        {
+        "d": 1798653600,
+        "o": "FC Tijuana",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
         "d": 1797948000,
         "o": "Tigres de la UANL",
         "gf": 2,
@@ -563,13 +570,6 @@
         "gf": 1,
         "ga": 0,
         "dom": false
-       },
-       {
-        "d": 1793408400,
-        "o": "Queretaro",
-        "gf": 3,
-        "ga": 1,
-        "dom": true
        }
       ],
       "f2": [
@@ -627,9 +627,9 @@
      "eid": 781901659,
      "tid": 2306111,
      "coupon": {
-      "1": "B8KH6",
-      "X": "C8KH6",
-      "2": "F8KH6"
+      "1": "Q41N6",
+      "X": "S41N6",
+      "2": "Z41N6"
      },
      "markets": {
       "dc": {
@@ -815,208 +815,6 @@
     },
     {
      "tournament": "México. Liga MX",
-     "home": "Club America",
-     "away": "Necaxa",
-     "start": 1799542800,
-     "odds": {
-      "1": 1.41,
-      "X": 4.7,
-      "2": 6.36
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/80bf07c68f91236dbfacdf8bef0cbbe8.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/76ccab50e0599137df911a2bb3fb1797.png",
-     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519720-Club-America-Club-Necaxa",
-     "eid": 781487174,
-     "tid": 2306111,
-     "coupon": {
-      "1": "N8KH6",
-      "X": "R8KH6",
-      "2": "T8KH6"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.079,
-       "12": 1.146,
-       "X2": 2.7
-      },
-      "ou25": {
-       "o": 1.444,
-       "u": 2.42
-      },
-      "btts": {
-       "y": 1.64,
-       "n": 2.13
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1790565000,
-        "h": "Necaxa",
-        "a": "Club America",
-        "s": [
-         2,
-         4
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1769896800,
-        "h": "Club America",
-        "a": "Necaxa",
-        "s": [
-         2,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1753585500,
-        "h": "Necaxa",
-        "a": "Club America",
-        "s": [
-         1,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1739588400,
-        "h": "Club America",
-        "a": "Necaxa",
-        "s": [
-         2,
-         3
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1726966800,
-        "h": "Necaxa",
-        "a": "Club America",
-        "s": [
-         1,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1706411100,
-        "h": "Necaxa",
-        "a": "Club America",
-        "s": [
-         0,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1692838800,
-        "h": "Club America",
-        "a": "Necaxa",
-        "s": [
-         3,
-         2
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1676156400,
-        "h": "Club America",
-        "a": "Necaxa",
-        "s": [
-         2,
-         1
-        ],
-        "t": "Liga MX - Klausura",
-        "hh": true
-       }
-      ],
-      "f1": [
-       {
-        "d": 1798642800,
-        "o": "Santos Laguna",
-        "gf": 4,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1798074000,
-        "o": "Venados",
-        "gf": 2,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1795921800,
-        "o": "FC Monterrey",
-        "gf": 0,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795662600,
-        "o": "FC Monterrey",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795316400,
-        "o": "Tigres de la UANL",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1798045200,
-        "o": "Puebla FC",
-        "gf": 5,
-        "ga": 4,
-        "dom": false
-       },
-       {
-        "d": 1797688800,
-        "o": "Cruz Azul Hidalgo",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795396200,
-        "o": "Queretaro",
-        "gf": 2,
-        "ga": 2,
-        "dom": false
-       },
-       {
-        "d": 1794013200,
-        "o": "FC Tijuana",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1793574000,
-        "o": "Santos Laguna",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "México. Liga MX",
      "home": "Tigres de la UANL",
      "away": "Santos Laguna",
      "start": 1799542800,
@@ -1031,9 +829,9 @@
      "eid": 781485060,
      "tid": 2306111,
      "coupon": {
-      "1": "EYKH6",
-      "X": "3YKH6",
-      "2": "JYKH6"
+      "1": "5K1N6",
+      "X": "QK1N6",
+      "2": "SK1N6"
      },
      "markets": {
       "dc": {
@@ -1219,6 +1017,208 @@
     },
     {
      "tournament": "México. Liga MX",
+     "home": "Club America",
+     "away": "Necaxa",
+     "start": 1799542800,
+     "odds": {
+      "1": 1.41,
+      "X": 4.7,
+      "2": 6.36
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/80bf07c68f91236dbfacdf8bef0cbbe8.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/76ccab50e0599137df911a2bb3fb1797.png",
+     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519720-Club-America-Club-Necaxa",
+     "eid": 781487174,
+     "tid": 2306111,
+     "coupon": {
+      "1": "BL1N6",
+      "X": "CL1N6",
+      "2": "ML1N6"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.079,
+       "12": 1.146,
+       "X2": 2.7
+      },
+      "ou25": {
+       "o": 1.444,
+       "u": 2.42
+      },
+      "btts": {
+       "y": 1.64,
+       "n": 2.13
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1790565000,
+        "h": "Necaxa",
+        "a": "Club America",
+        "s": [
+         2,
+         4
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1769896800,
+        "h": "Club America",
+        "a": "Necaxa",
+        "s": [
+         2,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1753585500,
+        "h": "Necaxa",
+        "a": "Club America",
+        "s": [
+         1,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1739588400,
+        "h": "Club America",
+        "a": "Necaxa",
+        "s": [
+         2,
+         3
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1726966800,
+        "h": "Necaxa",
+        "a": "Club America",
+        "s": [
+         1,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1706411100,
+        "h": "Necaxa",
+        "a": "Club America",
+        "s": [
+         0,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1692838800,
+        "h": "Club America",
+        "a": "Necaxa",
+        "s": [
+         3,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1676156400,
+        "h": "Club America",
+        "a": "Necaxa",
+        "s": [
+         2,
+         1
+        ],
+        "t": "Liga MX - Klausura",
+        "hh": true
+       }
+      ],
+      "f1": [
+       {
+        "d": 1798642800,
+        "o": "Santos Laguna",
+        "gf": 4,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1798074000,
+        "o": "Venados",
+        "gf": 2,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1795921800,
+        "o": "FC Monterrey",
+        "gf": 0,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795662600,
+        "o": "FC Monterrey",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795316400,
+        "o": "Tigres de la UANL",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1798045200,
+        "o": "Puebla FC",
+        "gf": 5,
+        "ga": 4,
+        "dom": false
+       },
+       {
+        "d": 1797688800,
+        "o": "Cruz Azul Hidalgo",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1795396200,
+        "o": "Queretaro",
+        "gf": 2,
+        "ga": 2,
+        "dom": false
+       },
+       {
+        "d": 1794013200,
+        "o": "FC Tijuana",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1793574000,
+        "o": "Santos Laguna",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "México. Liga MX",
      "home": "FC Tijuana",
      "away": "Guadalajara",
      "start": 1799550000,
@@ -1233,9 +1233,9 @@
      "eid": 781481912,
      "tid": 2306111,
      "coupon": {
-      "1": "YYKH6",
-      "X": "EZKH6",
-      "2": "FZKH6"
+      "1": "6L1N6",
+      "X": "UL1N6",
+      "2": "XL1N6"
      },
      "markets": {
       "dc": {
@@ -1345,6 +1345,13 @@
       ],
       "f1": [
        {
+        "d": 1798653600,
+        "o": "Juárez",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
         "d": 1798491600,
         "o": "Puebla FC",
         "gf": 0,
@@ -1370,13 +1377,6 @@
         "o": "FC Monterrey",
         "gf": 3,
         "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1793242800,
-        "o": "Club America",
-        "gf": 1,
-        "ga": 1,
         "dom": false
        }
       ],
@@ -1435,9 +1435,9 @@
      "eid": 781486648,
      "tid": 2306111,
      "coupon": {
-      "1": "HZKH6",
-      "X": "PZKH6",
-      "2": "RZKH6"
+      "1": "AM1N6",
+      "X": "DM1N6",
+      "2": "FM1N6"
      },
      "markets": {
       "dc": {
@@ -1637,9 +1637,9 @@
      "eid": 781484520,
      "tid": 2306111,
      "coupon": {
-      "1": "B9KH6",
-      "X": "29KH6",
-      "2": "E9KH6"
+      "1": "7M1N6",
+      "X": "YM1N6",
+      "2": "151N6"
      },
      "markets": {
       "dc": {
