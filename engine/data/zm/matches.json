@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:21+00:00",
+ "updated": "2027-01-01T07:45:54+00:00",
  "groups": [
   {
    "key": "liga",
@@ -7,70 +7,125 @@
    "matches": [
     {
      "tournament": "Zambia. Super League",
-     "home": "Zanaco",
-     "away": "Trident",
+     "home": "Napsa Stars",
+     "away": "Kansanshi Dynamos",
      "start": 1798894800,
      "odds": {
-      "1": 1.62,
-      "X": 3.24,
-      "2": 5.46
+      "1": 2.07,
+      "X": 2.77,
+      "2": 3.77
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/6de5b610b6863f3ef97afd54887748d9.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/362ffc70d19e67524271267c61cf3f81.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/403100886-Zanaco-Trident",
-     "eid": 783888554,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/e3af92a0cb7382f4905036d558819ee3.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/564e1955156807d7afd5856092a26de2.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/403093952-Napsa-Stars-Kansanshi-Dynamos",
+     "eid": 783875479,
      "tid": 327197,
      "coupon": {
-      "1": "HDE5R",
-      "X": "JDE5R",
-      "2": "LDE5R"
+      "1": "B5VTR",
+      "X": "25VTR",
+      "2": "G5VTR"
      },
      "markets": {
       "dc": {
-       "1X": 1.072,
-       "12": 1.24,
-       "X2": 2.02
+       "1X": 1.18,
+       "12": 1.32,
+       "X2": 1.58
       },
       "ou25": {
-       "o": 2.24,
-       "u": 1.55
+       "o": 2.81,
+       "u": 1.333
       },
       "btts": {
-       "y": 2.16,
-       "n": 1.593
+       "y": 2.31,
+       "n": 1.52
       }
      },
      "stats": {
       "h2h": [
        {
         "d": 1793451600,
-        "h": "Trident",
-        "a": "Zanaco",
+        "h": "Kansanshi Dynamos",
+        "a": "Napsa Stars",
         "s": [
          2,
-         3
+         2
         ],
         "t": "Zambia. Super League",
         "hh": false
        },
        {
-        "d": 1705237200,
-        "h": "Zanaco",
-        "a": "Trident",
+        "d": 1775048400,
+        "h": "Kansanshi Dynamos",
+        "a": "Napsa Stars",
         "s": [
-         2,
+         3,
+         2
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1760785200,
+        "h": "Napsa Stars",
+        "a": "Kansanshi Dynamos",
+        "s": [
+         1,
          1
         ],
         "t": "Zambia. Super League",
         "hh": true
        },
        {
+        "d": 1705233600,
+        "h": "Kansanshi Dynamos",
+        "a": "Napsa Stars",
+        "s": [
+         1,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
         "d": 1693659600,
-        "h": "Trident",
-        "a": "Zanaco",
+        "h": "Napsa Stars",
+        "a": "Kansanshi Dynamos",
         "s": [
          0,
-         2
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       },
+       {
+        "d": 1677330000,
+        "h": "Napsa Stars",
+        "a": "Kansanshi Dynamos",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": true
+       },
+       {
+        "d": 1665838800,
+        "h": "Kansanshi Dynamos",
+        "a": "Napsa Stars",
+        "s": [
+         0,
+         0
+        ],
+        "t": "Zambia. Super League",
+        "hh": false
+       },
+       {
+        "d": 1579957200,
+        "h": "Kansanshi Dynamos",
+        "a": "Napsa Stars",
+        "s": [
+         2,
+         0
         ],
         "t": "Zambia. Super League",
         "hh": false
@@ -78,73 +133,73 @@
       ],
       "f1": [
        {
-        "d": 1798376400,
-        "o": "Kansanshi Dynamos",
+        "d": 1798290000,
+        "o": "Nchanga Rangers",
         "gf": 1,
-        "ga": 1,
+        "ga": 0,
         "dom": false
        },
        {
         "d": 1797771600,
-        "o": "Napsa Stars",
-        "gf": 3,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1797426000,
-        "o": "Makeni All Stars",
-        "gf": 4,
-        "ga": 1,
-        "dom": false
-       },
-       {
-        "d": 1797080400,
-        "o": "Makeni All Stars",
-        "gf": 6,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796562000,
-        "o": "Konkola",
+        "o": "Zanaco",
         "gf": 0,
-        "ga": 0,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1797685200,
-        "o": "Power Dynamos",
-        "gf": 1,
-        "ga": 2,
+        "ga": 3,
         "dom": true
        },
        {
         "d": 1797080400,
-        "o": "Nchanga Rangers",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1796475600,
-        "o": "Napsa Stars",
-        "gf": 1,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1795870800,
         "o": "Nkana",
         "gf": 0,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1795611600,
+        "d": 1796475600,
+        "o": "Trident",
+        "gf": 0,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1795870800,
         "o": "MUZA",
+        "gf": 0,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1798376400,
+        "o": "Zanaco",
+        "gf": 1,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1797685200,
+        "o": "Konkola",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1797076800,
+        "o": "Power Dynamos",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1796475600,
+        "o": "MUZA",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
+       {
+        "d": 1796299200,
+        "o": "Power Dynamos",
         "gf": 0,
         "ga": 0,
         "dom": true
@@ -287,9 +342,9 @@
      "eid": 783875476,
      "tid": 327197,
      "coupon": {
-      "1": "6DE5R",
-      "X": "SDE5R",
-      "2": "7DE5R"
+      "1": "Q5VTR",
+      "X": "75VTR",
+      "2": "U5VTR"
      },
      "markets": {
       "dc": {
@@ -594,125 +649,70 @@
     },
     {
      "tournament": "Zambia. Super League",
-     "home": "Napsa Stars",
-     "away": "Kansanshi Dynamos",
+     "home": "Zanaco",
+     "away": "Trident",
      "start": 1798894800,
      "odds": {
-      "1": 2.07,
-      "X": 2.77,
-      "2": 3.77
+      "1": 1.62,
+      "X": 3.24,
+      "2": 5.46
      },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/e3af92a0cb7382f4905036d558819ee3.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/564e1955156807d7afd5856092a26de2.png",
-     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/403093952-Napsa-Stars-Kansanshi-Dynamos",
-     "eid": 783875479,
+     "img1": "https://nimblecd.com/sfiles/logo_teams/6de5b610b6863f3ef97afd54887748d9.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/362ffc70d19e67524271267c61cf3f81.png",
+     "link": "https://1xlite-15988.pro/en/line/Football/327197-Zambia-Super-League/403100886-Zanaco-Trident",
+     "eid": 783888554,
      "tid": 327197,
      "coupon": {
-      "1": "AEE5R",
-      "X": "4EE5R",
-      "2": "KEE5R"
+      "1": "DNVTR",
+      "X": "HNVTR",
+      "2": "MNVTR"
      },
      "markets": {
       "dc": {
-       "1X": 1.18,
-       "12": 1.32,
-       "X2": 1.58
+       "1X": 1.072,
+       "12": 1.24,
+       "X2": 2.02
       },
       "ou25": {
-       "o": 2.81,
-       "u": 1.333
+       "o": 2.24,
+       "u": 1.55
       },
       "btts": {
-       "y": 2.31,
-       "n": 1.52
+       "y": 2.16,
+       "n": 1.593
       }
      },
      "stats": {
       "h2h": [
        {
         "d": 1793451600,
-        "h": "Kansanshi Dynamos",
-        "a": "Napsa Stars",
+        "h": "Trident",
+        "a": "Zanaco",
         "s": [
          2,
-         2
+         3
         ],
         "t": "Zambia. Super League",
         "hh": false
        },
        {
-        "d": 1775048400,
-        "h": "Kansanshi Dynamos",
-        "a": "Napsa Stars",
+        "d": 1705237200,
+        "h": "Zanaco",
+        "a": "Trident",
         "s": [
-         3,
-         2
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1760785200,
-        "h": "Napsa Stars",
-        "a": "Kansanshi Dynamos",
-        "s": [
-         1,
+         2,
          1
         ],
         "t": "Zambia. Super League",
         "hh": true
        },
        {
-        "d": 1705233600,
-        "h": "Kansanshi Dynamos",
-        "a": "Napsa Stars",
-        "s": [
-         1,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
         "d": 1693659600,
-        "h": "Napsa Stars",
-        "a": "Kansanshi Dynamos",
+        "h": "Trident",
+        "a": "Zanaco",
         "s": [
          0,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       },
-       {
-        "d": 1677330000,
-        "h": "Napsa Stars",
-        "a": "Kansanshi Dynamos",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": true
-       },
-       {
-        "d": 1665838800,
-        "h": "Kansanshi Dynamos",
-        "a": "Napsa Stars",
-        "s": [
-         0,
-         0
-        ],
-        "t": "Zambia. Super League",
-        "hh": false
-       },
-       {
-        "d": 1579957200,
-        "h": "Kansanshi Dynamos",
-        "a": "Napsa Stars",
-        "s": [
-         2,
-         0
+         2
         ],
         "t": "Zambia. Super League",
         "hh": false
@@ -720,73 +720,73 @@
       ],
       "f1": [
        {
-        "d": 1798290000,
+        "d": 1798376400,
+        "o": "Kansanshi Dynamos",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1797771600,
+        "o": "Napsa Stars",
+        "gf": 3,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1797426000,
+        "o": "Makeni All Stars",
+        "gf": 4,
+        "ga": 1,
+        "dom": false
+       },
+       {
+        "d": 1797080400,
+        "o": "Makeni All Stars",
+        "gf": 6,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796562000,
+        "o": "Konkola",
+        "gf": 0,
+        "ga": 0,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1797685200,
+        "o": "Power Dynamos",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1797080400,
         "o": "Nchanga Rangers",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1796475600,
+        "o": "Napsa Stars",
         "gf": 1,
         "ga": 0,
         "dom": false
        },
        {
-        "d": 1797771600,
-        "o": "Zanaco",
-        "gf": 0,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1797080400,
+        "d": 1795870800,
         "o": "Nkana",
         "gf": 0,
         "ga": 1,
         "dom": false
        },
        {
-        "d": 1796475600,
-        "o": "Trident",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1795870800,
+        "d": 1795611600,
         "o": "MUZA",
-        "gf": 0,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1798376400,
-        "o": "Zanaco",
-        "gf": 1,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1797685200,
-        "o": "Konkola",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1797076800,
-        "o": "Power Dynamos",
-        "gf": 0,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1796475600,
-        "o": "MUZA",
-        "gf": 2,
-        "ga": 1,
-        "dom": true
-       },
-       {
-        "d": 1796299200,
-        "o": "Power Dynamos",
         "gf": 0,
         "ga": 0,
         "dom": true
