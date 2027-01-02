@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:09:16+00:00",
+ "updated": "2027-01-02T07:05:27+00:00",
  "groups": [
   {
    "key": "liga",
@@ -21,9 +21,9 @@
      "eid": 781535494,
      "tid": 2306111,
      "coupon": {
-      "1": "UXKBT",
-      "X": "YXKBT",
-      "2": "A8KBT"
+      "1": "ZK34T",
+      "X": "CL34T",
+      "2": "HL34T"
      },
      "markets": {
       "dc": {
@@ -133,6 +133,13 @@
       ],
       "f1": [
        {
+        "d": 1798729200,
+        "o": "Puebla FC",
+        "gf": 5,
+        "ga": 3,
+        "dom": true
+       },
+       {
         "d": 1797440400,
         "o": "Atletico San Luis",
         "gf": 2,
@@ -159,16 +166,16 @@
         "gf": 2,
         "ga": 4,
         "dom": false
-       },
-       {
-        "d": 1792810800,
-        "o": "Atletico San Luis",
-        "gf": 0,
-        "ga": 1,
-        "dom": true
        }
       ],
       "f2": [
+       {
+        "d": 1798729200,
+        "o": "Necaxa",
+        "gf": 2,
+        "ga": 1,
+        "dom": true
+       },
        {
         "d": 1795396200,
         "o": "Necaxa",
@@ -196,13 +203,6 @@
         "gf": 1,
         "ga": 3,
         "dom": false
-       },
-       {
-        "d": 1792976400,
-        "o": "Cruz Azul",
-        "gf": 1,
-        "ga": 3,
-        "dom": true
        }
       ]
      }
@@ -223,9 +223,9 @@
      "eid": 781482699,
      "tid": 2306111,
      "coupon": {
-      "1": "38KBT",
-      "X": "J8KBT",
-      "2": "L8KBT"
+      "1": "DM34T",
+      "X": "KM34T",
+      "2": "SM34T"
      },
      "markets": {
       "dc": {
@@ -425,9 +425,9 @@
      "eid": 781485057,
      "tid": 2306111,
      "coupon": {
-      "1": "FYKBT",
-      "X": "HYKBT",
-      "2": "LYKBT"
+      "1": "E534T",
+      "X": "4534T",
+      "2": "P534T"
      },
      "markets": {
       "dc": {
@@ -627,9 +627,9 @@
      "eid": 781901659,
      "tid": 2306111,
      "coupon": {
-      "1": "RYKBT",
-      "X": "XYKBT",
-      "2": "9YKBT"
+      "1": "1N34T",
+      "X": "CN34T",
+      "2": "EN34T"
      },
      "markets": {
       "dc": {
@@ -815,208 +815,6 @@
     },
     {
      "tournament": "México. Liga MX",
-     "home": "Tigres de la UANL",
-     "away": "Santos Laguna",
-     "start": 1799542800,
-     "odds": {
-      "1": 1.81,
-      "X": 3.78,
-      "2": 3.81
-     },
-     "img1": "https://nimblecd.com/sfiles/logo_teams/4098.png",
-     "img2": "https://nimblecd.com/sfiles/logo_teams/2aada3040394be2200f8e342f4ab6051.png",
-     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519727-Tigres-de-la-UANL-Santos-Laguna",
-     "eid": 781485060,
-     "tid": 2306111,
-     "coupon": {
-      "1": "KZKBT",
-      "X": "7ZKBT",
-      "2": "VZKBT"
-     },
-     "markets": {
-      "dc": {
-       "1X": 1.22,
-       "12": 1.22,
-       "X2": 1.9
-      },
-      "ou25": {
-       "o": 1.59,
-       "u": 2.25
-      },
-      "btts": {
-       "y": 1.55,
-       "n": 2.297
-      }
-     },
-     "stats": {
-      "h2h": [
-       {
-        "d": 1788059400,
-        "h": "Santos Laguna",
-        "a": "Tigres de la UANL",
-        "s": [
-         0,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1770426000,
-        "h": "Tigres de la UANL",
-        "a": "Santos Laguna",
-        "s": [
-         5,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1756602000,
-        "h": "Santos Laguna",
-        "a": "Tigres de la UANL",
-        "s": [
-         0,
-         1
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1742079600,
-        "h": "Tigres de la UANL",
-        "a": "Santos Laguna",
-        "s": [
-         3,
-         0
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1721523600,
-        "h": "Santos Laguna",
-        "a": "Tigres de la UANL",
-        "s": [
-         0,
-         3
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1707621000,
-        "h": "Santos Laguna",
-        "a": "Tigres de la UANL",
-        "s": [
-         0,
-         3
-        ],
-        "t": "México. Liga MX",
-        "hh": false
-       },
-       {
-        "d": 1693450800,
-        "h": "Tigres de la UANL",
-        "a": "Santos Laguna",
-        "s": [
-         3,
-         2
-        ],
-        "t": "México. Liga MX",
-        "hh": true
-       },
-       {
-        "d": 1673226000,
-        "h": "Santos Laguna",
-        "a": "Tigres de la UANL",
-        "s": [
-         0,
-         3
-        ],
-        "t": "Liga MX - Klausura",
-        "hh": false
-       }
-      ],
-      "f1": [
-       {
-        "d": 1797948000,
-        "o": "Juárez",
-        "gf": 3,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795316400,
-        "o": "Club America",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1794099600,
-        "o": "Cruz Azul",
-        "gf": 2,
-        "ga": 3,
-        "dom": true
-       },
-       {
-        "d": 1793487600,
-        "o": "Pachuca FC",
-        "gf": 0,
-        "ga": 3,
-        "dom": false
-       },
-       {
-        "d": 1792897800,
-        "o": "Pumas UNAM",
-        "gf": 1,
-        "ga": 1,
-        "dom": false
-       }
-      ],
-      "f2": [
-       {
-        "d": 1798048800,
-        "o": "Cruz Azul Hidalgo",
-        "gf": 2,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1795302000,
-        "o": "Leon",
-        "gf": 1,
-        "ga": 2,
-        "dom": true
-       },
-       {
-        "d": 1794020400,
-        "o": "Atlante",
-        "gf": 2,
-        "ga": 0,
-        "dom": false
-       },
-       {
-        "d": 1793574000,
-        "o": "Necaxa",
-        "gf": 1,
-        "ga": 0,
-        "dom": true
-       },
-       {
-        "d": 1792983600,
-        "o": "FC Tijuana",
-        "gf": 1,
-        "ga": 4,
-        "dom": false
-       }
-      ]
-     }
-    },
-    {
-     "tournament": "México. Liga MX",
      "home": "Club America",
      "away": "Necaxa",
      "start": 1799542800,
@@ -1031,9 +829,9 @@
      "eid": 781487174,
      "tid": 2306111,
      "coupon": {
-      "1": "29KBT",
-      "X": "E9KBT",
-      "2": "M9KBT"
+      "1": "QN34T",
+      "X": "6N34T",
+      "2": "8N34T"
      },
      "markets": {
       "dc": {
@@ -1219,6 +1017,208 @@
     },
     {
      "tournament": "México. Liga MX",
+     "home": "Tigres de la UANL",
+     "away": "Santos Laguna",
+     "start": 1799542800,
+     "odds": {
+      "1": 1.81,
+      "X": 3.78,
+      "2": 3.81
+     },
+     "img1": "https://nimblecd.com/sfiles/logo_teams/4098.png",
+     "img2": "https://nimblecd.com/sfiles/logo_teams/2aada3040394be2200f8e342f4ab6051.png",
+     "link": "https://1xlite-15988.pro/es/line/Football/2306111-Mexico-Liga-MX/401519727-Tigres-de-la-UANL-Santos-Laguna",
+     "eid": 781485060,
+     "tid": 2306111,
+     "coupon": {
+      "1": "EP34T",
+      "X": "JP34T",
+      "2": "LP34T"
+     },
+     "markets": {
+      "dc": {
+       "1X": 1.22,
+       "12": 1.22,
+       "X2": 1.9
+      },
+      "ou25": {
+       "o": 1.59,
+       "u": 2.25
+      },
+      "btts": {
+       "y": 1.55,
+       "n": 2.297
+      }
+     },
+     "stats": {
+      "h2h": [
+       {
+        "d": 1788059400,
+        "h": "Santos Laguna",
+        "a": "Tigres de la UANL",
+        "s": [
+         0,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1770426000,
+        "h": "Tigres de la UANL",
+        "a": "Santos Laguna",
+        "s": [
+         5,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1756602000,
+        "h": "Santos Laguna",
+        "a": "Tigres de la UANL",
+        "s": [
+         0,
+         1
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1742079600,
+        "h": "Tigres de la UANL",
+        "a": "Santos Laguna",
+        "s": [
+         3,
+         0
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1721523600,
+        "h": "Santos Laguna",
+        "a": "Tigres de la UANL",
+        "s": [
+         0,
+         3
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1707621000,
+        "h": "Santos Laguna",
+        "a": "Tigres de la UANL",
+        "s": [
+         0,
+         3
+        ],
+        "t": "México. Liga MX",
+        "hh": false
+       },
+       {
+        "d": 1693450800,
+        "h": "Tigres de la UANL",
+        "a": "Santos Laguna",
+        "s": [
+         3,
+         2
+        ],
+        "t": "México. Liga MX",
+        "hh": true
+       },
+       {
+        "d": 1673226000,
+        "h": "Santos Laguna",
+        "a": "Tigres de la UANL",
+        "s": [
+         0,
+         3
+        ],
+        "t": "Liga MX - Klausura",
+        "hh": false
+       }
+      ],
+      "f1": [
+       {
+        "d": 1797948000,
+        "o": "Juárez",
+        "gf": 3,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795316400,
+        "o": "Club America",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1794099600,
+        "o": "Cruz Azul",
+        "gf": 2,
+        "ga": 3,
+        "dom": true
+       },
+       {
+        "d": 1793487600,
+        "o": "Pachuca FC",
+        "gf": 0,
+        "ga": 3,
+        "dom": false
+       },
+       {
+        "d": 1792897800,
+        "o": "Pumas UNAM",
+        "gf": 1,
+        "ga": 1,
+        "dom": false
+       }
+      ],
+      "f2": [
+       {
+        "d": 1798048800,
+        "o": "Cruz Azul Hidalgo",
+        "gf": 2,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1795302000,
+        "o": "Leon",
+        "gf": 1,
+        "ga": 2,
+        "dom": true
+       },
+       {
+        "d": 1794020400,
+        "o": "Atlante",
+        "gf": 2,
+        "ga": 0,
+        "dom": false
+       },
+       {
+        "d": 1793574000,
+        "o": "Necaxa",
+        "gf": 1,
+        "ga": 0,
+        "dom": true
+       },
+       {
+        "d": 1792983600,
+        "o": "FC Tijuana",
+        "gf": 1,
+        "ga": 4,
+        "dom": false
+       }
+      ]
+     }
+    },
+    {
+     "tournament": "México. Liga MX",
      "home": "FC Tijuana",
      "away": "Guadalajara",
      "start": 1799550000,
@@ -1233,9 +1233,9 @@
      "eid": 781481912,
      "tid": 2306111,
      "coupon": {
-      "1": "79KBT",
-      "X": "Y9KBT",
-      "2": "99KBT"
+      "1": "8P34T",
+      "X": "9P34T",
+      "2": "BQ34T"
      },
      "markets": {
       "dc": {
@@ -1435,9 +1435,9 @@
      "eid": 781486648,
      "tid": 2306111,
      "coupon": {
-      "1": "J1LBT",
-      "X": "M1LBT",
-      "2": "S1LBT"
+      "1": "7Q34T",
+      "X": "A634T",
+      "2": "E634T"
      },
      "markets": {
       "dc": {
@@ -1637,9 +1637,9 @@
      "eid": 781484520,
      "tid": 2306111,
      "coupon": {
-      "1": "91LBT",
-      "X": "CALBT",
-      "2": "EALBT"
+      "1": "Y634T",
+      "X": "3R34T",
+      "2": "SR34T"
      },
      "markets": {
       "dc": {
@@ -1845,9 +1845,9 @@
      "eid": 783908982,
      "tid": 125983,
      "coupon": {
-      "1": "6ELBT",
-      "X": "XELBT",
-      "2": "9ELBT"
+      "1": "Z834T",
+      "X": "1Y34T",
+      "2": "CY34T"
      },
      "markets": {
       "ou25": {
